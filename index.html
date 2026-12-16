@@ -224,6 +224,7 @@
     --font-weight-black: 900;
     --tracking-wide: .025em;
     --tracking-wider: .05em;
+    --leading-tight: 1.25;
     --leading-relaxed: 1.625;
     --radius-sm: .25rem;
     --radius-md: .375rem;
@@ -599,6 +600,14 @@
     top: 50%;
   }
 
+  .top-2 {
+    top: calc(var(--spacing) * 2);
+  }
+
+  .top-2\.5 {
+    top: calc(var(--spacing) * 2.5);
+  }
+
   .top-3 {
     top: calc(var(--spacing) * 3);
   }
@@ -637,6 +646,14 @@
 
   .right-0 {
     right: 0;
+  }
+
+  .right-2 {
+    right: calc(var(--spacing) * 2);
+  }
+
+  .right-2\.5 {
+    right: calc(var(--spacing) * 2.5);
   }
 
   .right-3 {
@@ -765,12 +782,12 @@
     }
   }
 
-  .mx-1 {
-    margin-inline: var(--spacing);
+  .mx-0 {
+    margin-inline: 0;
   }
 
-  .mx-1\.5 {
-    margin-inline: calc(var(--spacing) * 1.5);
+  .mx-0\.5 {
+    margin-inline: calc(var(--spacing) * .5);
   }
 
   .mx-auto {
@@ -817,6 +834,18 @@
     margin-top: calc(var(--spacing) * 3);
   }
 
+  .mr-0 {
+    margin-right: 0;
+  }
+
+  .mr-0\.5 {
+    margin-right: calc(var(--spacing) * .5);
+  }
+
+  .mr-2 {
+    margin-right: calc(var(--spacing) * 2);
+  }
+
   .mb-1 {
     margin-bottom: var(--spacing);
   }
@@ -835,6 +864,21 @@
 
   .ml-0\.5 {
     margin-left: calc(var(--spacing) * .5);
+  }
+
+  .ml-1 {
+    margin-left: var(--spacing);
+  }
+
+  .ml-2 {
+    margin-left: calc(var(--spacing) * 2);
+  }
+
+  .line-clamp-2 {
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    display: -webkit-box;
+    overflow: hidden;
   }
 
   .block {
@@ -1013,12 +1057,12 @@
     min-height: 96px;
   }
 
-  .min-h-\[154px\] {
-    min-height: 154px;
+  .min-h-\[108px\] {
+    min-height: 108px;
   }
 
-  .min-h-\[178px\] {
-    min-height: 178px;
+  .min-h-\[112px\] {
+    min-height: 112px;
   }
 
   .min-h-\[300px\] {
@@ -1145,8 +1189,8 @@
     max-width: var(--container-6xl);
   }
 
-  .max-w-\[230px\] {
-    max-width: 230px;
+  .max-w-\[176px\] {
+    max-width: 176px;
   }
 
   .max-w-full {
@@ -1177,16 +1221,16 @@
     min-width: 16px;
   }
 
-  .min-w-\[74px\] {
-    min-width: 74px;
+  .min-w-\[68px\] {
+    min-width: 68px;
   }
 
-  .min-w-\[96px\] {
-    min-width: 96px;
+  .min-w-\[84px\] {
+    min-width: 84px;
   }
 
-  .min-w-\[170px\] {
-    min-width: 170px;
+  .min-w-\[140px\] {
+    min-width: 140px;
   }
 
   .flex-1 {
@@ -1484,6 +1528,10 @@
 
   .gap-y-1 {
     row-gap: var(--spacing);
+  }
+
+  .gap-y-2 {
+    row-gap: calc(var(--spacing) * 2);
   }
 
   :where(.divide-y > :not(:last-child)) {
@@ -3594,6 +3642,11 @@
     line-height: var(--leading-relaxed);
   }
 
+  .leading-tight {
+    --tw-leading: var(--leading-tight);
+    line-height: var(--leading-tight);
+  }
+
   .font-black {
     --tw-font-weight: var(--font-weight-black);
     font-weight: var(--font-weight-black);
@@ -4733,6 +4786,30 @@
       height: calc(var(--spacing) * 44);
     }
 
+    .sm\:h-\[88px\] {
+      height: 88px;
+    }
+
+    .sm\:h-\[94px\] {
+      height: 94px;
+    }
+
+    .sm\:h-\[96px\] {
+      height: 96px;
+    }
+
+    .sm\:h-\[104px\] {
+      height: 104px;
+    }
+
+    .sm\:min-h-\[148px\] {
+      min-height: 148px;
+    }
+
+    .sm\:min-h-\[172px\] {
+      min-height: 172px;
+    }
+
     .sm\:w-44 {
       width: calc(var(--spacing) * 44);
     }
@@ -4741,12 +4818,32 @@
       width: calc(var(--spacing) * 48);
     }
 
-    .sm\:w-60 {
-      width: calc(var(--spacing) * 60);
+    .sm\:w-56 {
+      width: calc(var(--spacing) * 56);
+    }
+
+    .sm\:w-\[88px\] {
+      width: 88px;
+    }
+
+    .sm\:w-\[94px\] {
+      width: 94px;
+    }
+
+    .sm\:w-\[96px\] {
+      width: 96px;
+    }
+
+    .sm\:w-\[104px\] {
+      width: 104px;
     }
 
     .sm\:w-auto {
       width: auto;
+    }
+
+    .sm\:max-w-\[220px\] {
+      max-width: 220px;
     }
 
     .sm\:flex-initial {
@@ -4755,10 +4852,6 @@
 
     .sm\:grid-cols-2 {
       grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .sm\:grid-cols-3 {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
     .sm\:grid-cols-6 {
@@ -4777,6 +4870,10 @@
       align-items: flex-end;
     }
 
+    .sm\:justify-between {
+      justify-content: space-between;
+    }
+
     .sm\:justify-start {
       justify-content: flex-start;
     }
@@ -4785,12 +4882,48 @@
       gap: var(--spacing);
     }
 
+    .sm\:gap-2 {
+      gap: calc(var(--spacing) * 2);
+    }
+
+    .sm\:gap-2\.5 {
+      gap: calc(var(--spacing) * 2.5);
+    }
+
+    .sm\:gap-3 {
+      gap: calc(var(--spacing) * 3);
+    }
+
+    .sm\:gap-3\.5 {
+      gap: calc(var(--spacing) * 3.5);
+    }
+
     .sm\:gap-4 {
       gap: calc(var(--spacing) * 4);
     }
 
+    :where(.sm\:space-y-4 > :not(:last-child)) {
+      --tw-space-y-reverse: 0;
+      margin-block-start: calc(calc(var(--spacing) * 4) * var(--tw-space-y-reverse));
+      margin-block-end: calc(calc(var(--spacing) * 4) * calc(1 - var(--tw-space-y-reverse)));
+    }
+
+    :where(.sm\:space-y-5 > :not(:last-child)) {
+      --tw-space-y-reverse: 0;
+      margin-block-start: calc(calc(var(--spacing) * 5) * var(--tw-space-y-reverse));
+      margin-block-end: calc(calc(var(--spacing) * 5) * calc(1 - var(--tw-space-y-reverse)));
+    }
+
+    .sm\:rounded-3xl {
+      border-radius: var(--radius-3xl);
+    }
+
     .sm\:p-3 {
       padding: calc(var(--spacing) * 3);
+    }
+
+    .sm\:p-4 {
+      padding: calc(var(--spacing) * 4);
     }
 
     .sm\:p-5 {
@@ -4829,6 +4962,26 @@
       padding-inline: calc(var(--spacing) * 10);
     }
 
+    .sm\:py-1 {
+      padding-block: var(--spacing);
+    }
+
+    .sm\:py-2\.5 {
+      padding-block: calc(var(--spacing) * 2.5);
+    }
+
+    .sm\:py-4 {
+      padding-block: calc(var(--spacing) * 4);
+    }
+
+    .sm\:pt-4 {
+      padding-top: calc(var(--spacing) * 4);
+    }
+
+    .sm\:pb-2 {
+      padding-bottom: calc(var(--spacing) * 2);
+    }
+
     .sm\:text-left {
       text-align: left;
     }
@@ -4861,6 +5014,11 @@
     .sm\:text-xl {
       font-size: var(--text-xl);
       line-height: var(--tw-leading, var(--text-xl--line-height));
+    }
+
+    .sm\:text-xs {
+      font-size: var(--text-xs);
+      line-height: var(--tw-leading, var(--text-xs--line-height));
     }
 
     .sm\:text-\[11px\] {
@@ -36028,7 +36186,7 @@ var NODE_THEMES = [
 		mascot: "fox"
 	},
 	{
-		suffix: "Nhận diện hình ảnh & Âm thanh",
+		suffix: "Nghe hiểu & Từ vựng theo ngữ cảnh",
 		kind: "listen",
 		xpReward: 30
 	},
@@ -36091,6 +36249,107 @@ var FALLBACK_ILLUSTRATIONS = [
 	"bag",
 	"ticket"
 ];
+var CONCRETE_PICTURE_TYPING_KEYS = /* @__PURE__ */ new Set([
+	"frau",
+	"mann",
+	"maedchen",
+	"junge",
+	"kaffee",
+	"tee",
+	"wasser",
+	"brot",
+	"apfel",
+	"kaese",
+	"milch",
+	"kuchen",
+	"katze",
+	"baer",
+	"fuchs",
+	"buch",
+	"stift",
+	"haus",
+	"uhr",
+	"sonne",
+	"ball",
+	"zug",
+	"bahnhof",
+	"museum",
+	"hotel",
+	"tasche",
+	"fahrkarte",
+	"gitarre",
+	"coffee",
+	"tea",
+	"pen",
+	"book",
+	"bag",
+	"water",
+	"apple",
+	"bread",
+	"station",
+	"museum",
+	"hotel",
+	"ticket",
+	"house",
+	"clock",
+	"volleyball",
+	"soccer",
+	"ball",
+	"guitar",
+	"cheese",
+	"milk",
+	"cake",
+	"pawn",
+	"knight",
+	"bishop",
+	"rook",
+	"queen",
+	"king",
+	"treble"
+]);
+function cleanSpeechText(raw, lang) {
+	if (!raw) return void 0;
+	if (lang !== "vi-VN") return raw.replace(/_/g, " ").replace(/\s+/g, " ").trim();
+	return raw.replace(/\|-9\|/g, "giá trị tuyệt đối của âm 9").replace(/\|x\|/gi, "giá trị tuyệt đối của ích").replace(/\(a\s*\+\s*b\)²/gi, "a cộng b tất cả bình phương").replace(/\(x\s*-\s*3\)\(x\s*\+\s*3\)/gi, "ích trừ 3 nhân ích cộng 3").replace(/\(x\s*\+\s*3\)/gi, "ích cộng 3").replace(/O\(0,\s*0\)/gi, "gốc tọa độ O").replace(/O\(0,0\)/gi, "gốc tọa độ O").replace(/m₁\s*×\s*m₂\s*=\s*-1/gi, "tích hai hệ số góc bằng âm 1").replace(/u₁v₁\s*\+\s*u₂v₂\s*=\s*0/gi, "tích vô hướng bằng 0").replace(/f'\(x\)\s*=\s*0/gi, "đạo hàm bằng 0").replace(/f'\(x\)/gi, "đạo hàm").replace(/∫\s*f\(x\)\s*dx/gi, "tích phân").replace(/log_a\s*\(?b\)?/gi, "Logarit").replace(/log₂\(16\)\s*=\s*4/gi, "lốc cơ số 2 của 16 bằng 4").replace(/√(\d+)/g, "căn bậc hai của $1").replace(/√([a-zA-Z(])/g, "căn $1").replace(/(\d+)π/g, "$1 pi").replace(/2πr/g, "hai pi rờ").replace(/πr²/g, "pi rờ bình phương").replace(/\ba\^n\b/gi, "a mũ n").replace(/\bx\^(\d+)/gi, "ích mũ $1").replace(/(\d+)\^0/g, "$1 mũ 0").replace(/(\d+)\^(\d+)/g, "$1 mũ $2").replace(/²/g, " bình phương").replace(/³/g, " lập phương").replace(/×/g, " nhân ").replace(/÷/g, " chia ").replace(/≠/g, " khác ").replace(/≥/g, " lớn hơn hoặc bằng ").replace(/≤/g, " nhỏ hơn hoặc bằng ").replace(/°/g, " độ").replace(/\bC#/g, "Đô thăng").replace(/\bF#/g, "Pha thăng").replace(/\bG#/g, "Sol thăng").replace(/\b([A-G])♭/g, "$1 giáng").replace(/Bxh7\+/g, "Tượng ăn hát 7 chiếu").replace(/\([^)]*\)/g, " ").replace(/[𝄞𝄢𝄐|∫#_<>♭♮]/g, " ").replace(/\s+/g, " ").trim() || raw.replace(/[()_#♭♮𝄞𝄢𝄐<>|∫]/g, " ").replace(/\s+/g, " ").trim();
+}
+function isConcreteWordCard(card) {
+	return CONCRETE_PICTURE_TYPING_KEYS.has(card.key);
+}
+function hasDistinctAudioPitches(unitId, group) {
+	if (unitId !== "music-u1") return false;
+	const freqs = group.map((g) => g.noteFreq).filter((f) => typeof f === "number");
+	return freqs.length === group.length && new Set(freqs).size === group.length;
+}
+function gcd(a, b) {
+	let x = Math.abs(a);
+	let y = Math.abs(b);
+	while (y !== 0) {
+		const t = y;
+		y = x % y;
+		x = t;
+	}
+	return x || 1;
+}
+function buildLessonOrder(len, nodeIndex, lessonIdx) {
+	if (len <= 1) return [0];
+	const coprimes = [];
+	for (let s = 1; s < len; s++) if (gcd(s, len) === 1) coprimes.push(s);
+	const stride = coprimes[(nodeIndex + lessonIdx) % coprimes.length] || 1;
+	const start = (nodeIndex * 3 + lessonIdx * 5) % len;
+	return Array.from({ length: len }, (_, k) => (start + k * stride) % len);
+}
+function questionSignature(q) {
+	const ans = q.correctOptionId ? q.options?.find((o) => o.id === q.correctOptionId)?.label : q.correctChoiceId ? q.choices?.find((c) => c.id === q.correctChoiceId)?.text || q.audioChoices?.find((c) => c.id === q.correctChoiceId)?.text : q.correctTokens?.join(" ") || q.acceptedAnswers?.[0] || q.pairs?.map((p) => p.left).join("|");
+	return [
+		q.type,
+		q.visualVariant || "",
+		q.prompt,
+		q.sourceSentence || "",
+		q.blankPrefix || "",
+		q.sentencePrefix || "",
+		ans || ""
+	].join("::");
+}
 function pickDistinctVocabItems(vocab, targetIdx, count) {
 	const target = vocab[targetIdx];
 	const usedIllustrations = /* @__PURE__ */ new Set([target.illustration]);
@@ -36124,9 +36383,10 @@ function pickDistinctVocabItems(vocab, targetIdx, count) {
 	}
 	return picked;
 }
-function makePictureRow3Question(id, vocab, targetIdx, isNewWord) {
+function makePictureRow3Question(unitId, id, vocab, targetIdx, isNewWord) {
 	const group = pickDistinctVocabItems(vocab, targetIdx, 3);
 	const target = group[0];
+	const usePitch = hasDistinctAudioPitches(unitId, group);
 	const options = group.map((g, i) => ({
 		id: `p3-${i}`,
 		label: g.word,
@@ -36141,17 +36401,18 @@ function makePictureRow3Question(id, vocab, targetIdx, isNewWord) {
 		badgeText: isNewWord ? "TỪ MỚI" : "CHỌN HÌNH ẢNH",
 		prompt: `Đâu là "${target.meaning}"?`,
 		highlightWord: target.meaning,
-		speechText: target.speechText,
+		speechText: cleanSpeechText(target.speechText, target.speechLang),
 		speechLang: target.speechLang,
-		noteFreq: target.noteFreq,
+		noteFreq: usePitch ? target.noteFreq : void 0,
 		options,
 		correctOptionId: "p3-0",
 		grammarNote: target.note
 	};
 }
-function makePictureGridQuestion(id, vocab, targetIdx, isNewWord) {
+function makePictureGridQuestion(unitId, id, vocab, targetIdx, isNewWord) {
 	const group = pickDistinctVocabItems(vocab, targetIdx, 4);
 	const target = group[0];
+	const usePitch = hasDistinctAudioPitches(unitId, group);
 	const options = group.map((g, i) => ({
 		id: `p4-${i}`,
 		label: g.word,
@@ -36167,17 +36428,18 @@ function makePictureGridQuestion(id, vocab, targetIdx, isNewWord) {
 		sourceSentence: target.word,
 		highlightWord: target.word,
 		interactiveGerman: target.speechLang === "de-DE",
-		speechText: target.speechText,
+		speechText: cleanSpeechText(target.speechText, target.speechLang),
 		speechLang: target.speechLang,
-		noteFreq: target.noteFreq,
+		noteFreq: usePitch ? target.noteFreq : void 0,
 		options,
 		correctOptionId: "p4-0",
 		grammarNote: target.note
 	};
 }
-function makeSpeechChoiceQuestion(id, vocab, targetIdx, askVietnameseToTarget, isNewWord, mascot) {
+function makeSpeechChoiceQuestion(unitId, id, vocab, targetIdx, askVietnameseToTarget, isNewWord, mascot) {
 	const group = pickDistinctVocabItems(vocab, targetIdx, 3);
 	const target = group[0];
+	const usePitch = unitId === "music-u1" && typeof target.noteFreq === "number";
 	return {
 		id,
 		type: "grammar",
@@ -36185,13 +36447,13 @@ function makeSpeechChoiceQuestion(id, vocab, targetIdx, askVietnameseToTarget, i
 		isNewWord,
 		mascot,
 		badgeText: isNewWord ? "TỪ MỚI" : "CHỌN BẢN DỊCH",
-		prompt: "Chọn bản dịch đúng",
+		prompt: askVietnameseToTarget ? "Chọn từ có nghĩa tương ứng" : "Chọn nghĩa giống với từ sau",
 		sourceSentence: askVietnameseToTarget ? target.meaning : target.word,
 		highlightWord: askVietnameseToTarget ? target.meaning : target.word,
 		interactiveGerman: !askVietnameseToTarget && target.speechLang === "de-DE",
-		speechText: askVietnameseToTarget ? void 0 : target.speechText,
+		speechText: askVietnameseToTarget ? void 0 : cleanSpeechText(target.speechText, target.speechLang),
 		speechLang: askVietnameseToTarget ? void 0 : target.speechLang,
-		noteFreq: askVietnameseToTarget ? void 0 : target.noteFreq,
+		noteFreq: askVietnameseToTarget ? void 0 : usePitch ? target.noteFreq : void 0,
 		choices: group.map((g, i) => ({
 			id: `sc-${i}`,
 			text: askVietnameseToTarget ? g.word : g.meaning,
@@ -36201,28 +36463,29 @@ function makeSpeechChoiceQuestion(id, vocab, targetIdx, askVietnameseToTarget, i
 		grammarNote: target.note
 	};
 }
-function makeAudioChoiceQuestion(id, vocab, targetIdx, isNewWord, withSentenceBlank = true) {
+function makeAudioChoiceQuestion(unitId, id, vocab, targetIdx, isNewWord, withSentenceBlank = true) {
 	const group = pickDistinctVocabItems(vocab, targetIdx, 3);
 	const target = group[0];
+	const usePitch = hasDistinctAudioPitches(unitId, group);
 	const audioChoices = group.map((g, i) => ({
 		id: `ac-${i}`,
 		text: g.word,
-		speechText: g.speechText,
+		speechText: cleanSpeechText(g.speechText, g.speechLang) || g.word,
 		speechLang: g.speechLang,
-		noteFreq: g.noteFreq
+		noteFreq: usePitch ? g.noteFreq : void 0
 	}));
 	return {
 		id,
 		type: "audio_choice",
 		isNewWord,
 		badgeText: isNewWord ? "TỪ MỚI · NGHE CHỌN TỪ" : "NGHE VÀ CHỌN TỪ TƯƠNG ỨNG",
-		prompt: withSentenceBlank ? "Nghe các từ và chọn từ còn thiếu phù hợp" : `Nghe từng lựa chọn rồi chọn từ nghĩa là "${target.meaning}"`,
+		prompt: withSentenceBlank ? "Nghe các từ và chọn từ còn thiếu phù hợp" : `Nghe từng lựa chọn rồi chọn từ có nghĩa "${target.meaning}"`,
 		highlightWord: withSentenceBlank ? void 0 : target.meaning,
 		blankPrefix: withSentenceBlank ? target.blankPrefix : void 0,
 		blankSuffix: withSentenceBlank ? target.blankSuffix : void 0,
-		speechText: withSentenceBlank ? target.sentenceFull : void 0,
+		speechText: withSentenceBlank ? cleanSpeechText(target.sentenceFull, target.speechLang) : void 0,
 		speechLang: target.speechLang,
-		noteFreq: target.noteFreq,
+		noteFreq: usePitch ? target.noteFreq : void 0,
 		audioChoices,
 		correctChoiceId: "ac-0",
 		grammarNote: `${target.word} — ${target.meaning}. ${target.note}`
@@ -36235,12 +36498,12 @@ function makeSentenceBlankQuestion(id, vocab, targetIdx, isNewWord) {
 		id,
 		type: "sentence_blank",
 		isNewWord,
-		badgeText: isNewWord ? "TỪ MỚI · HOÀN THÀNH CÂU" : "HOÀN THÀNH CÂU",
-		prompt: "Hoàn thành câu sau",
+		badgeText: isNewWord ? "TỪ MỚI · HOÀN THÀNH CÂU" : "ĐIỀN TỪ CÒN THIẾU",
+		prompt: "Chọn từ thích hợp điền vào chỗ trống",
 		illustration: target.illustration,
 		blankPrefix: target.blankPrefix,
 		blankSuffix: target.blankSuffix,
-		speechText: target.sentenceFull,
+		speechText: cleanSpeechText(target.sentenceFull, target.speechLang),
 		speechLang: target.speechLang,
 		choices: group.map((g, i) => ({
 			id: `sb-${i}`,
@@ -36258,35 +36521,16 @@ function makeTranslateNewWordQuestion(id, vocab, targetIdx, isNewWord, mascot) {
 		type: "translate",
 		isNewWord,
 		mascot,
-		badgeText: isNewWord ? "TỪ MỚI" : "DỊCH CÂU",
-		prompt: "Dịch câu này",
+		badgeText: isNewWord ? "TỪ MỚI" : "DỊCH & GHÉP CÂU",
+		prompt: "Ghép hoặc dịch câu sau",
 		sourceSentence: target.sentenceFull,
 		highlightWord: target.blankAnswer || target.word,
 		interactiveGerman: target.speechLang === "de-DE",
-		speechText: target.sentenceFull,
+		speechText: cleanSpeechText(target.sentenceFull, target.speechLang),
 		speechLang: target.speechLang,
 		wordBank: [...target.sentenceTokens, ...target.sentenceDistractors],
 		correctTokens: target.sentenceTokens,
 		grammarNote: target.note
-	};
-}
-function makeWordCardTypingQuestion(id, vocab, targetIdx, isHard) {
-	const target = vocab[targetIdx];
-	return {
-		id,
-		type: "typing",
-		visualVariant: "word_card_typing",
-		isHardChallenge: isHard,
-		badgeText: isHard ? "THỬ THÁCH GÕ TỪ" : "DỊCH TỪ NÀY",
-		prompt: "Dịch hoặc gõ lại từ này chính xác",
-		sourceSentence: target.word,
-		illustration: target.illustration,
-		speechText: target.speechText,
-		speechLang: target.speechLang,
-		noteFreq: target.noteFreq,
-		acceptedAnswers: target.acceptedTyping,
-		typingPlaceholder: "Gõ đáp án bằng tiếng Việt hoặc từ gốc...",
-		grammarNote: `${target.word} = ${target.meaning}. ${target.note}`
 	};
 }
 function makeFillTypingQuestion(id, vocab, targetIdx, isHard) {
@@ -36295,31 +36539,53 @@ function makeFillTypingQuestion(id, vocab, targetIdx, isHard) {
 		id,
 		type: "typing",
 		isHardChallenge: isHard,
-		badgeText: isHard ? "THỬ THÁCH CUỐI BÀI" : "ĐIỀN TỪ TỪ BÀN PHÍM",
+		badgeText: isHard ? "THỬ THÁCH GÕ TỪ" : "ĐIỀN TỪ TỪ BÀN PHÍM",
 		prompt: `Điền từ còn thiếu (${target.meaning})`,
 		sentencePrefix: target.blankPrefix,
 		sentenceSuffix: target.blankSuffix,
-		acceptedAnswers: [
+		interactiveGerman: target.speechLang === "de-DE",
+		acceptedAnswers: Array.from(/* @__PURE__ */ new Set([
 			target.blankAnswer,
 			target.word,
 			...target.acceptedTyping
-		],
-		speechText: target.sentenceFull,
+		])),
+		speechText: cleanSpeechText(target.sentenceFull, target.speechLang),
 		speechLang: target.speechLang,
 		grammarNote: target.note
 	};
 }
-function makeListenQuestion(id, vocab, targetIdx) {
+function makeWordCardTypingQuestion(id, vocab, targetIdx, isHard) {
+	const target = vocab[targetIdx];
+	if (!isConcreteWordCard(target)) return makeFillTypingQuestion(id, vocab, targetIdx, isHard);
+	return {
+		id,
+		type: "typing",
+		visualVariant: "word_card_typing",
+		isHardChallenge: isHard,
+		badgeText: isHard ? "THỬ THÁCH GÕ TỪ" : "NHÌN HÌNH GÕ TỪ",
+		prompt: "Nhìn hình minh họa và gõ từ đúng",
+		sourceSentence: target.word,
+		illustration: target.illustration,
+		interactiveGerman: target.speechLang === "de-DE",
+		speechText: cleanSpeechText(target.speechText, target.speechLang),
+		speechLang: target.speechLang,
+		acceptedAnswers: target.acceptedTyping,
+		typingPlaceholder: "Gõ từ tương ứng với hình hoặc nghĩa...",
+		grammarNote: `${target.word} = ${target.meaning}. ${target.note}`
+	};
+}
+function makeListenQuestion(unitId, id, vocab, targetIdx) {
 	const group = pickDistinctVocabItems(vocab, targetIdx, 3);
 	const target = group[0];
+	const usePitch = hasDistinctAudioPitches(unitId, group);
 	return {
 		id,
 		type: "listen",
 		badgeText: "LUYỆN NGHE",
 		prompt: "Nghe và chọn từ hoặc cụm từ bạn nghe được",
-		speechText: target.speechText,
+		speechText: cleanSpeechText(target.speechText, target.speechLang),
 		speechLang: target.speechLang,
-		noteFreq: target.noteFreq,
+		noteFreq: usePitch ? target.noteFreq : void 0,
 		choices: group.map((g, i) => ({
 			id: `ls-${i}`,
 			text: g.word,
@@ -36343,6 +36609,18 @@ function makeMatchQuestion(id, vocab, startIdx) {
 		grammarNote: "Ghi nhớ cặp từ và nghĩa giúp phản xạ đọc hiểu nhanh hơn."
 	};
 }
+function sanitizeExtraQuestion(q, id, hard = false) {
+	return {
+		...q,
+		id,
+		isHardChallenge: hard || q.isHardChallenge,
+		speechText: cleanSpeechText(q.speechText, q.speechLang),
+		audioChoices: q.audioChoices?.map((ac) => ({
+			...ac,
+			speechText: cleanSpeechText(ac.speechText, ac.speechLang) || ac.text
+		}))
+	};
+}
 function buildNewWordNodeLessons(unitId, vocab) {
 	const mascots = [
 		"fox",
@@ -36350,24 +36628,49 @@ function buildNewWordNodeLessons(unitId, vocab) {
 		"owl"
 	];
 	const lessons = [];
+	const usedInNode = /* @__PURE__ */ new Set();
 	for (let lessonIdx = 0; lessonIdx < 3; lessonIdx++) {
-		const offset = lessonIdx * 3;
-		const idx = (step) => (offset + step) % vocab.length;
+		const order = buildLessonOrder(vocab.length, 0, lessonIdx);
+		const idx = (step) => order[step % order.length];
 		const m = mascots[lessonIdx % mascots.length];
 		const qPrefix = `${unitId}-n1-L${lessonIdx + 1}`;
-		const qList = [
-			makePictureRow3Question(`${qPrefix}-q1`, vocab, idx(0), true),
-			makeSpeechChoiceQuestion(`${qPrefix}-q2`, vocab, idx(1), true, true, m),
-			makePictureGridQuestion(`${qPrefix}-q3`, vocab, idx(2), true),
-			makeAudioChoiceQuestion(`${qPrefix}-q4`, vocab, idx(3), true, false),
-			makeSpeechChoiceQuestion(`${qPrefix}-q5`, vocab, idx(4), false, true, "owl"),
+		const usedInLesson = /* @__PURE__ */ new Set();
+		const candidates = [
+			makePictureRow3Question(unitId, `${qPrefix}-q1`, vocab, idx(0), true),
+			makeSpeechChoiceQuestion(unitId, `${qPrefix}-q2`, vocab, idx(1), true, true, m),
+			makePictureGridQuestion(unitId, `${qPrefix}-q3`, vocab, idx(2), true),
+			makeAudioChoiceQuestion(unitId, `${qPrefix}-q4`, vocab, idx(3), true, false),
+			makeSpeechChoiceQuestion(unitId, `${qPrefix}-q5`, vocab, idx(4), false, true, "owl"),
 			makeTranslateNewWordQuestion(`${qPrefix}-q6`, vocab, idx(5), true, "bear"),
 			makeSentenceBlankQuestion(`${qPrefix}-q7`, vocab, idx(6), true),
-			{
-				...makePictureRow3Question(`${qPrefix}-q8`, vocab, idx(7), true),
-				isHardChallenge: false
-			}
+			makePictureRow3Question(unitId, `${qPrefix}-q8`, vocab, idx(7), true)
 		];
+		const qList = [];
+		for (let slot = 0; slot < candidates.length; slot++) {
+			let chosen = candidates[slot];
+			let sig = questionSignature(chosen);
+			if (usedInLesson.has(sig) || usedInNode.has(sig)) for (let tryIdx = 0; tryIdx < vocab.length; tryIdx++) {
+				const uniqueAlt = [
+					makePictureRow3Question(unitId, chosen.id, vocab, tryIdx, true),
+					makePictureGridQuestion(unitId, chosen.id, vocab, tryIdx, true),
+					makeSpeechChoiceQuestion(unitId, chosen.id, vocab, tryIdx, true, true, m),
+					makeSpeechChoiceQuestion(unitId, chosen.id, vocab, tryIdx, false, true, "owl"),
+					makeAudioChoiceQuestion(unitId, chosen.id, vocab, tryIdx, true, false),
+					makeSentenceBlankQuestion(chosen.id, vocab, tryIdx, true)
+				].find((alt) => {
+					const altSig = questionSignature(alt);
+					return !usedInLesson.has(altSig) && !usedInNode.has(altSig);
+				});
+				if (uniqueAlt) {
+					chosen = uniqueAlt;
+					sig = questionSignature(chosen);
+					break;
+				}
+			}
+			usedInLesson.add(sig);
+			usedInNode.add(sig);
+			qList.push(chosen);
+		}
 		lessons.push(qList);
 	}
 	return lessons;
@@ -36379,41 +36682,76 @@ function buildPracticeNodeLessons(unitId, nodeIndex, vocab, extraPool) {
 		"bear",
 		"owl"
 	];
-	const poolLen = extraPool.length;
-	const cloneCurated = (q, id, hard = false) => ({
-		...q,
-		id,
-		isHardChallenge: hard || q.isHardChallenge
-	});
+	const nonPictureExtras = extraPool.filter((q) => q.type !== "picture");
+	const usedInNode = /* @__PURE__ */ new Set();
 	for (let lessonIdx = 0; lessonIdx < 3; lessonIdx++) {
-		const base = nodeIndex * 5 + lessonIdx * 3;
-		const idx = (k) => (base + k) % vocab.length;
+		const order = buildLessonOrder(vocab.length, nodeIndex, lessonIdx);
+		const idx = (k) => order[k % order.length];
 		const m = mascots[(nodeIndex + lessonIdx) % mascots.length];
 		const qPrefix = `${unitId}-n${nodeIndex + 1}-L${lessonIdx + 1}`;
-		const takeExtra = (slotOffset) => {
-			if (poolLen === 0) return null;
-			return extraPool[(nodeIndex * 3 + lessonIdx * 2 + slotOffset) % poolLen];
+		const usedInLesson = /* @__PURE__ */ new Set();
+		const makeSlot = (slot, vocabIdx, id) => {
+			switch ((nodeIndex + lessonIdx + slot) % 8) {
+				case 0: return makeSpeechChoiceQuestion(unitId, id, vocab, vocabIdx, true, false, m);
+				case 1: return makeSentenceBlankQuestion(id, vocab, vocabIdx, false);
+				case 2: return makeAudioChoiceQuestion(unitId, id, vocab, vocabIdx, false, slot % 2 === 0);
+				case 3: return makeSpeechChoiceQuestion(unitId, id, vocab, vocabIdx, false, false, "bear");
+				case 4: return makeListenQuestion(unitId, id, vocab, vocabIdx);
+				case 5: return makeTranslateNewWordQuestion(id, vocab, vocabIdx, false, m);
+				case 6: return makeFillTypingQuestion(id, vocab, vocabIdx, slot >= 6);
+				default: return slot >= 6 ? makeWordCardTypingQuestion(id, vocab, vocabIdx, true) : makeMatchQuestion(id, vocab, vocabIdx);
+			}
 		};
-		const q1 = nodeIndex % 3 === 1 ? makePictureRow3Question(`${qPrefix}-q1`, vocab, idx(0), false) : nodeIndex % 3 === 2 ? makeSentenceBlankQuestion(`${qPrefix}-q1`, vocab, idx(0), false) : makeSpeechChoiceQuestion(`${qPrefix}-q1`, vocab, idx(0), true, false, m);
-		const extraA = takeExtra(0);
-		const q2 = extraA ? cloneCurated(extraA, `${qPrefix}-q2`, false) : makePictureGridQuestion(`${qPrefix}-q2`, vocab, idx(1), false);
-		const q3 = makeAudioChoiceQuestion(`${qPrefix}-q3`, vocab, idx(2), false, nodeIndex % 2 === 0);
-		const extraB = takeExtra(1);
-		const q4 = extraB ? cloneCurated(extraB, `${qPrefix}-q4`, false) : makeSpeechChoiceQuestion(`${qPrefix}-q4`, vocab, idx(3), false, false, "bear");
-		const q5 = makeSentenceBlankQuestion(`${qPrefix}-q5`, vocab, idx(4), false);
-		const q6 = nodeIndex % 2 === 0 ? makeTranslateNewWordQuestion(`${qPrefix}-q6`, vocab, idx(5), false, m) : makeListenQuestion(`${qPrefix}-q6`, vocab, idx(5));
-		const q7 = (nodeIndex + lessonIdx) % 2 === 0 ? makeMatchQuestion(`${qPrefix}-q7`, vocab, idx(6)) : makeWordCardTypingQuestion(`${qPrefix}-q7`, vocab, idx(6), false);
-		const q8 = nodeIndex === 4 || nodeIndex === 9 || (nodeIndex + lessonIdx) % 2 === 1 ? makeWordCardTypingQuestion(`${qPrefix}-q8`, vocab, idx(7), true) : makeFillTypingQuestion(`${qPrefix}-q8`, vocab, idx(7), true);
-		lessons.push([
-			q1,
-			q2,
-			q3,
-			q4,
-			q5,
-			q6,
-			q7,
-			q8
-		]);
+		const qList = [];
+		for (let slot = 0; slot < 8; slot++) {
+			const id = `${qPrefix}-q${slot + 1}`;
+			let candidate = null;
+			if ((slot === 1 || slot === 3) && nonPictureExtras.length > 0) for (let k = 0; k < nonPictureExtras.length; k++) {
+				const sanitized = sanitizeExtraQuestion(nonPictureExtras[(nodeIndex * 3 + lessonIdx * 2 + slot + k) % nonPictureExtras.length], id, false);
+				const sig = questionSignature(sanitized);
+				if (!usedInLesson.has(sig) && !usedInNode.has(sig)) {
+					candidate = sanitized;
+					break;
+				}
+			}
+			if (!candidate) {
+				if (slot === 6) candidate = (nodeIndex + lessonIdx) % 2 === 0 ? makeMatchQuestion(id, vocab, idx(6)) : makeFillTypingQuestion(id, vocab, idx(6), false);
+				else if (slot === 7) candidate = nodeIndex === 4 || nodeIndex === 9 || (nodeIndex + lessonIdx) % 2 === 1 ? makeWordCardTypingQuestion(id, vocab, idx(7), true) : makeFillTypingQuestion(id, vocab, idx(7), true);
+				else candidate = makeSlot(slot, idx(slot), id);
+			}
+			let sig = questionSignature(candidate);
+			if (usedInLesson.has(sig) || usedInNode.has(sig)) {
+				let resolved = null;
+				for (let vShift = 0; vShift < vocab.length && !resolved; vShift++) {
+					const tryVocabIdx = idx(slot + vShift);
+					const generators = [
+						() => makeSentenceBlankQuestion(id, vocab, tryVocabIdx, false),
+						() => makeSpeechChoiceQuestion(unitId, id, vocab, tryVocabIdx, true, false, m),
+						() => makeSpeechChoiceQuestion(unitId, id, vocab, tryVocabIdx, false, false, "owl"),
+						() => makeAudioChoiceQuestion(unitId, id, vocab, tryVocabIdx, false, true),
+						() => makeAudioChoiceQuestion(unitId, id, vocab, tryVocabIdx, false, false),
+						() => makeListenQuestion(unitId, id, vocab, tryVocabIdx),
+						() => makeTranslateNewWordQuestion(id, vocab, tryVocabIdx, false, "bear"),
+						() => makeFillTypingQuestion(id, vocab, tryVocabIdx, slot === 7),
+						() => makeMatchQuestion(id, vocab, tryVocabIdx)
+					];
+					for (const gen of generators) {
+						const alt = gen();
+						const altSig = questionSignature(alt);
+						if (!usedInLesson.has(altSig) && !usedInNode.has(altSig)) {
+							resolved = alt;
+							sig = altSig;
+							break;
+						}
+					}
+				}
+				if (resolved) candidate = resolved;
+			}
+			usedInLesson.add(sig);
+			usedInNode.add(sig);
+			qList.push(candidate);
+		}
+		lessons.push(qList);
 	}
 	return lessons;
 }
@@ -36434,14 +36772,31 @@ function buildUnitFromBlueprint(bp) {
 			lessons
 		};
 	});
-	const jumpTestQuestions = [
+	const jumpCandidates = [
 		nodes[0].lessons[0][0],
-		nodes[0].lessons[0][2],
+		nodes[0].lessons[1][2],
 		nodes[1].lessons[0][2],
 		nodes[2].lessons[0][4],
 		nodes[4].lessons[0][7],
 		nodes[9].lessons[2][7]
 	];
+	const jumpSeen = /* @__PURE__ */ new Set();
+	const jumpTestQuestions = [];
+	for (const q of jumpCandidates) {
+		const sig = questionSignature(q);
+		if (!jumpSeen.has(sig)) {
+			jumpSeen.add(sig);
+			jumpTestQuestions.push(q);
+		}
+	}
+	for (let ni = 1; ni < nodes.length && jumpTestQuestions.length < 6; ni++) for (const q of nodes[ni].lessons[1]) {
+		const sig = questionSignature(q);
+		if (!jumpSeen.has(sig)) {
+			jumpSeen.add(sig);
+			jumpTestQuestions.push(q);
+			if (jumpTestQuestions.length >= 6) break;
+		}
+	}
 	return {
 		id: bp.id,
 		courseId: bp.courseId,
@@ -38373,11 +38728,13 @@ var GERMAN_UNIT_VOCAB_DECKS = {
 				"lịch sự",
 				"lich su",
 				"höflich",
-				"hoflich"
+				"hoflich",
+				"höflicher",
+				"hoflicher"
 			],
 			blankPrefix: "Mit Konjunktiv II klingt die Bitte viel ",
-			blankSuffix: "er.",
-			blankAnswer: "höflich",
+			blankSuffix: ".",
+			blankAnswer: "höflicher",
 			sentenceFull: "Er antwortet immer sehr höflich",
 			sentenceTokens: [
 				"Anh ấy",
@@ -38917,28 +39274,39 @@ var GERMAN_UNIT_VOCAB_DECKS = {
 	]
 };
 // src/data/subjectUnits.ts
+function toSpeakableText(raw, speechLang) {
+	if (speechLang === "en-US") return raw.replace(/_/g, " ").replace(/\s+/g, " ").trim();
+	const text = raw.replace(/log_a\s*\(?b\)?/gi, "Logarit").replace(/log₂/gi, "lốc cơ số 2").replace(/∫\s*f\s*\(\s*x\s*\)\s*dx/gi, "tích phân").replace(/∫\s*f\s*dx/gi, "tích phân").replace(/f'\s*\(\s*x\s*\)/gi, "đạo hàm").replace(/\([^)]*\)/g, " ").replace(/[𝄞𝄢𝄐|∫]/g, " ").replace(/\ba\^n\b/gi, "a mũ n").replace(/\bx\^n\b/gi, "ích mũ n").replace(/([a-zA-Z0-9])\^0/g, "$1 mũ 0").replace(/([a-zA-Z0-9])\^([a-zA-Z0-9]+)/g, "$1 mũ $2").replace(/²/g, " bình phương").replace(/³/g, " lập phương").replace(/√(\d+)/g, "căn $1").replace(/√([a-zA-Z])/g, "căn $1").replace(/×/g, " nhân ").replace(/÷/g, " chia ").replace(/≠/g, " khác ").replace(/≥/g, " lớn hơn hoặc bằng ").replace(/≤/g, " nhỏ hơn hoặc bằng ").replace(/·/g, " nhân ").replace(/°/g, " độ").replace(/\bF#/g, "Pha thăng").replace(/\bG#/g, "Sol thăng").replace(/\bC#/g, "Đô thăng").replace(/\b([A-G])♭/g, "$1 giáng").replace(/\bI\s*-\s*V\s*-\s*vi\s*-\s*IV\b/g, "1 5 6 4").replace(/&/g, " và ").replace(/\bvs\b/gi, "và").replace(/[#♭♮_<>]/g, " ").replace(/\s+/g, " ").trim();
+	if (!text) return raw.replace(/[()_#♭♮𝄞𝄢𝄐<>]/g, " ").replace(/\s+/g, " ").trim();
+	return text;
+}
 function toVocab(specs, speechLang) {
-	return specs.map(([key, word, meaning, illustration, blankPrefix, blankSuffix, blankAnswer, sentenceFull, sentenceTokens, sentenceDistractors, note, noteFreq]) => ({
-		key,
-		word,
-		meaning,
-		illustration,
-		speechText: speechLang === "en-US" ? word : `${word}`,
-		speechLang,
-		noteFreq,
-		acceptedTyping: [
-			meaning.toLowerCase(),
-			word.toLowerCase(),
-			blankAnswer.toLowerCase()
-		],
-		blankPrefix,
-		blankSuffix,
-		blankAnswer,
-		sentenceFull,
-		sentenceTokens,
-		sentenceDistractors,
-		note
-	}));
+	return specs.map(([key, word, meaning, illustration, blankPrefix, blankSuffix, blankAnswer, sentenceFull, sentenceTokens, sentenceDistractors, note, noteFreq, extraAccepted]) => {
+		const cleanSpoken = toSpeakableText(word, speechLang);
+		return {
+			key,
+			word,
+			meaning,
+			illustration,
+			speechText: cleanSpoken,
+			speechLang,
+			noteFreq,
+			acceptedTyping: Array.from(new Set([
+				meaning.toLowerCase(),
+				word.toLowerCase(),
+				cleanSpoken.toLowerCase(),
+				blankAnswer.toLowerCase(),
+				...(extraAccepted || []).map((s) => s.toLowerCase())
+			].filter(Boolean))),
+			blankPrefix,
+			blankSuffix,
+			blankAnswer,
+			sentenceFull,
+			sentenceTokens,
+			sentenceDistractors,
+			note
+		};
+	});
 }
 var EN_UNIT_DEFS = [
 	{
@@ -41459,8 +41827,8 @@ var MATH_UNIT_DEFS = [
 				"Hiệu hai bình phương",
 				"a² - b² = (a - b)(a + b)",
 				"chess_rook",
-				"Phân tích x² - 9 thành (x - 3)(",
-				").",
+				"Phân tích x² - 9 gồm hai nhân tử: (x - 3) và ",
+				".",
 				"x + 3",
 				"x² trừ 9 bằng (x-3)(x+3)",
 				[
@@ -41473,7 +41841,9 @@ var MATH_UNIT_DEFS = [
 					"(x + 9)",
 					"x - 3"
 				],
-				"Rất hữu ích để tính nhẩm nhanh 51 × 49 = 50² - 1²."
+				"Rất hữu ích để tính nhẩm nhanh 51 × 49 = 50² - 1².",
+				void 0,
+				["(x + 3)"]
 			],
 			[
 				"system",
@@ -41731,8 +42101,8 @@ var MATH_UNIT_DEFS = [
 				"C = 2πr = πd",
 				"math_circle",
 				"Đường tròn bán kính 5 có chu vi ",
-				"π.",
-				"10",
+				".",
+				"10π",
 				"Chu vi hình tròn bằng 2πr",
 				[
 					"Chu vi",
@@ -41745,7 +42115,9 @@ var MATH_UNIT_DEFS = [
 					"4πr",
 					"5π"
 				],
-				"Số π ≈ 3.14159."
+				"Số π ≈ 3.14159.",
+				void 0,
+				["10", "10pi"]
 			],
 			[
 				"circle_area",
@@ -41753,8 +42125,8 @@ var MATH_UNIT_DEFS = [
 				"S = πr²",
 				"math_circle",
 				"Hình tròn bán kính 4 có diện tích ",
-				"π.",
-				"16",
+				".",
+				"16π",
 				"Diện tích hình tròn tính bằng πr²",
 				[
 					"Diện tích",
@@ -41767,7 +42139,9 @@ var MATH_UNIT_DEFS = [
 					"8π",
 					"4π"
 				],
-				"4² × π = 16π."
+				"4² × π = 16π.",
+				void 0,
+				["16", "16pi"]
 			],
 			[
 				"perimeter",
@@ -41868,9 +42242,9 @@ var MATH_UNIT_DEFS = [
 				"Gốc tọa độ O(0, 0)",
 				"giao điểm trục hoành và trục tung",
 				"clock",
-				"Điểm ",
-				" nằm tại giao điểm hai trục Ox, Oy.",
-				"O(0, 0)",
+				"Điểm gốc O nằm tại giao điểm giữa trục Ox và ",
+				".",
+				"Oy",
 				"Trục Ox nằm ngang, Oy thẳng đứng",
 				[
 					"Trục Ox",
@@ -41883,7 +42257,9 @@ var MATH_UNIT_DEFS = [
 					"(1, 1)",
 					"chéo"
 				],
-				"Tọa độ viết theo thứ tự (hoành độ x, tung độ y)."
+				"Tọa độ viết theo thứ tự (hoành độ x, tung độ y).",
+				void 0,
+				["O(0, 0)", "trục tung"]
 			],
 			[
 				"slope",
@@ -41932,9 +42308,9 @@ var MATH_UNIT_DEFS = [
 				"Đồ thị Parabol y = ax²",
 				"đường cong đối xứng qua trục Oy",
 				"sun",
-				"Đồ thị hàm bậc hai y = x² có đỉnh tại ",
+				"Đồ thị hàm bậc hai y = x² có đỉnh tại gốc ",
 				".",
-				"O(0, 0)",
+				"tọa độ O",
 				"Parabol y = x² quay bề lõm lên trên",
 				[
 					"Parabol y = x²",
@@ -41946,16 +42322,18 @@ var MATH_UNIT_DEFS = [
 					"đường thẳng",
 					"hình tròn"
 				],
-				"Khi a > 0 parabol hướng lên; a < 0 hướng xuống."
+				"Khi a > 0 parabol hướng lên; a < 0 hướng xuống.",
+				void 0,
+				["O(0, 0)", "O"]
 			],
 			[
 				"midpoint",
 				"Trung điểm đoạn thẳng",
 				"trung bình cộng hai tọa độ đầu mút",
 				"chess_pawn",
-				"Trung điểm của (2, 4) và (6, 8) là ",
+				"Trung điểm của (2, 4) và (6, 8) có hoành độ bằng ",
 				".",
-				"(4, 6)",
+				"4",
 				"Cộng tọa độ rồi chia 2 để tìm trung điểm",
 				[
 					"Cộng tọa độ",
@@ -41967,7 +42345,9 @@ var MATH_UNIT_DEFS = [
 					"(2, 2)",
 					"trừ đi"
 				],
-				"((2+6)/2, (4+8)/2) = (4, 6)."
+				"((2+6)/2, (4+8)/2) = (4, 6).",
+				void 0,
+				["(4, 6)"]
 			],
 			[
 				"distance",
@@ -43994,7 +44374,7 @@ var CHESS_UNIT_DEFS = [
 				"chess_rook",
 				"Để cầm hòa Xe + Tốt, phòng thủ bằng cách giữ Xe ở hàng ",
 				".",
-				"3 (hoặc 6)",
+				"3",
 				"Philidor ngăn Vua đối phương bước lên hàng 6",
 				[
 					"Phòng thủ Philidor",
@@ -44006,7 +44386,13 @@ var CHESS_UNIT_DEFS = [
 					"thí Xe",
 					"đứng hàng đáy"
 				],
-				"Khi Tốt tiến lên hàng 6, Xe lùi xuống hàng đáy chiếu sau lưng!"
+				"Khi Tốt tiến lên hàng 6, Xe lùi xuống hàng đáy chiếu sau lưng!",
+				void 0,
+				[
+					"6",
+					"hàng 3",
+					"hàng 6"
+				]
 			],
 			[
 				"seventh_rank",
@@ -44099,7 +44485,7 @@ var CHESS_UNIT_DEFS = [
 				"clock",
 				"Không nên sa đà tính cạn ở khai cuộc để bị ",
 				" cuối ván.",
-				"rụng kim (hết giờ)",
+				"hết giờ",
 				"Giữ thời gian dự phòng cho thế cờ phức tạp",
 				[
 					"Giữ thời gian",
@@ -44111,7 +44497,9 @@ var CHESS_UNIT_DEFS = [
 					"không nhìn đồng hồ",
 					"bỏ giờ"
 				],
-				"Đi nhanh các nước lý thuyết quen thuộc để tiết kiệm phút."
+				"Đi nhanh các nước lý thuyết quen thuộc để tiết kiệm phút.",
+				void 0,
+				["rụng kim", "rụng kim (hết giờ)"]
 			],
 			[
 				"calculation",
@@ -44337,8 +44725,7 @@ var MUSIC_UNIT_DEFS = [
 					"dòng kẻ 5",
 					"nhịp"
 				],
-				"Khuông nhạc có 5 dòng kẻ và 4 khe tính từ dưới lên.",
-				392
+				"Khuông nhạc có 5 dòng kẻ và 4 khe tính từ dưới lên."
 			],
 			[
 				"note_c4",
@@ -44347,7 +44734,7 @@ var MUSIC_UNIT_DEFS = [
 				"music_quarter",
 				"Âm chuẩn của nốt ",
 				" nằm ở dòng kẻ phụ dưới đầu tiên.",
-				"Đô (C4)",
+				"Đô",
 				"Đô Rê Mi Pha Sol La Si",
 				[
 					"Đô Rê Mi",
@@ -44360,7 +44747,8 @@ var MUSIC_UNIT_DEFS = [
 					"phách"
 				],
 				"C4 còn gọi là Middle C ở chính giữa đàn piano.",
-				261.63
+				261.63,
+				["C4", "Đô (C4)"]
 			],
 			[
 				"note_d4",
@@ -44369,7 +44757,7 @@ var MUSIC_UNIT_DEFS = [
 				"music_quarter",
 				"Nốt nằm kẹp ngay dưới dòng kẻ 1 của khóa Sol là ",
 				".",
-				"Rê (D4)",
+				"Rê",
 				"Nốt Rê cao hơn Đô một cung",
 				[
 					"Nốt Rê",
@@ -44382,7 +44770,8 @@ var MUSIC_UNIT_DEFS = [
 					"nửa cung"
 				],
 				"Dãy 7 tên nốt chuẩn quốc tế: C D E F G A B.",
-				293.66
+				293.66,
+				["D4", "Rê (D4)"]
 			],
 			[
 				"note_e4",
@@ -44391,7 +44780,7 @@ var MUSIC_UNIT_DEFS = [
 				"music_quarter",
 				"Nốt đứng ngay trên dòng kẻ 1 là nốt ",
 				".",
-				"Mi (E4)",
+				"Mi",
 				"Mi nằm trên dòng kẻ số một",
 				[
 					"Nốt Mi",
@@ -44404,7 +44793,8 @@ var MUSIC_UNIT_DEFS = [
 					"Fa"
 				],
 				"Khoảng cách từ Mi lên Pha chỉ là nửa cung tự nhiên.",
-				329.63
+				329.63,
+				["E4", "Mi (E4)"]
 			],
 			[
 				"note_f4",
@@ -44413,7 +44803,7 @@ var MUSIC_UNIT_DEFS = [
 				"music_quarter",
 				"4 khe từ dưới lên tạo thành chữ FACE, khe 1 là ",
 				".",
-				"Pha (F4)",
+				"Pha",
 				"Bốn khe khóa Sol là F A C E",
 				[
 					"Bốn khe",
@@ -44426,7 +44816,8 @@ var MUSIC_UNIT_DEFS = [
 					"Sol"
 				],
 				"Mẹo nhớ khe khóa Sol: F-A-C-E!",
-				349.23
+				349.23,
+				["F4", "Pha (F4)"]
 			],
 			[
 				"note_g4",
@@ -44435,7 +44826,7 @@ var MUSIC_UNIT_DEFS = [
 				"music_quarter",
 				"Tên gọi Khóa Sol bắt nguồn từ chính nốt ",
 				" ở dòng 2.",
-				"Sol (G4)",
+				"Sol",
 				"Sol nằm trên dòng kẻ số hai",
 				[
 					"Nốt Sol",
@@ -44448,7 +44839,8 @@ var MUSIC_UNIT_DEFS = [
 					"La"
 				],
 				"5 dòng kẻ khóa Sol: E - G - B - D - F.",
-				392
+				392,
+				["G4", "Sol (G4)"]
 			],
 			[
 				"note_a4",
@@ -44457,7 +44849,7 @@ var MUSIC_UNIT_DEFS = [
 				"music_eighth",
 				"Các dàn nhạc giao hưởng lên dây theo tần số 440 Hz của nốt ",
 				".",
-				"La (A4)",
+				"La",
 				"Nốt La chuẩn có tần số 440 Hz",
 				[
 					"Nốt La chuẩn",
@@ -44470,7 +44862,8 @@ var MUSIC_UNIT_DEFS = [
 					"100 Hz"
 				],
 				"La4 nằm ở khe thứ hai của khóa Sol.",
-				440
+				440,
+				["A4", "La (A4)"]
 			],
 			[
 				"note_b4",
@@ -44479,7 +44872,7 @@ var MUSIC_UNIT_DEFS = [
 				"music_eighth",
 				"Từ dòng kẻ 3 trở lên, đuôi nốt thường quay xuống, đó là nốt ",
 				".",
-				"Si (B4)",
+				"Si",
 				"Si nằm ở dòng kẻ giữa số ba",
 				[
 					"Nốt Si",
@@ -44492,7 +44885,8 @@ var MUSIC_UNIT_DEFS = [
 					"Đô"
 				],
 				"Khoảng cách từ Si lên Đô kế tiếp là nửa cung tự nhiên.",
-				493.88
+				493.88,
+				["B4", "Si (B4)"]
 			]
 		]
 	},
@@ -44874,7 +45268,7 @@ var MUSIC_UNIT_DEFS = [
 				"music_treble",
 				"Ký hiệu ",
 				" làm nốt nhạc cao hơn nửa cung.",
-				"dấu Thăng (#)",
+				"dấu Thăng",
 				"Thăng nâng cao độ lên nửa cung",
 				[
 					"Dấu Thăng",
@@ -44887,7 +45281,8 @@ var MUSIC_UNIT_DEFS = [
 					"giữ nguyên"
 				],
 				"Ví dụ: F# cao hơn F nửa cung.",
-				369.99
+				369.99,
+				["#", "dấu thăng (#)"]
 			],
 			[
 				"flat",
@@ -44896,7 +45291,7 @@ var MUSIC_UNIT_DEFS = [
 				"music_quarter",
 				"Ký hiệu ",
 				" hạ thấp nốt nhạc đi nửa cung.",
-				"dấu Giáng (♭)",
+				"dấu Giáng",
 				"Giáng hạ cao độ xuống nửa cung",
 				[
 					"Dấu Giáng",
@@ -44909,7 +45304,12 @@ var MUSIC_UNIT_DEFS = [
 					"gấp đôi"
 				],
 				"B♭ đứng giữa A và B.",
-				466.16
+				466.16,
+				[
+					"♭",
+					"b",
+					"dấu giáng (♭)"
+				]
 			],
 			[
 				"natural",
@@ -44918,7 +45318,7 @@ var MUSIC_UNIT_DEFS = [
 				"math_square",
 				"Gặp ",
 				", nốt nhạc quay về cao độ tự nhiên ban đầu.",
-				"dấu Bình (♮)",
+				"dấu Bình",
 				"Dấu Bình xóa dấu hóa trước đó trong ô nhịp",
 				[
 					"Dấu Bình",
@@ -44931,7 +45331,8 @@ var MUSIC_UNIT_DEFS = [
 					"lặng"
 				],
 				"Tác dụng của dấu hóa bất thường hết hiệu lực qua vạch nhịp.",
-				440
+				440,
+				["♮", "dấu bình (♮)"]
 			],
 			[
 				"enharmonic",
@@ -45006,7 +45407,7 @@ var MUSIC_UNIT_DEFS = [
 				"book",
 				"Giọng Sol Trưởng (G Major) có hóa biểu gồm một dấu ",
 				".",
-				"F#",
+				"Pha thăng",
 				"Hóa biểu áp dụng cho cả bản nhạc",
 				[
 					"Hóa biểu",
@@ -45019,7 +45420,8 @@ var MUSIC_UNIT_DEFS = [
 					"cường độ"
 				],
 				"Giọng Đô Trưởng (C Major) không có dấu thăng/giáng nào.",
-				392
+				392,
+				["f#"]
 			],
 			[
 				"circle_fifths",
@@ -45284,7 +45686,7 @@ var MUSIC_UNIT_DEFS = [
 				"apple",
 				"Giọng song song thứ của Đô Trưởng (C Major) là ",
 				".",
-				"La Thứ (Am)",
+				"La Thứ",
 				"Hạ 3 nửa cung từ giọng Trưởng ra giọng Thứ song song",
 				[
 					"Giọng song song",
@@ -45297,7 +45699,8 @@ var MUSIC_UNIT_DEFS = [
 					"cách 5 cung"
 				],
 				"Ví dụ: G Major song song với E Minor (cùng 1 dấu F#).",
-				440
+				440,
+				["Am", "La Thứ (Am)"]
 			],
 			[
 				"harm_minor",
@@ -45306,7 +45709,7 @@ var MUSIC_UNIT_DEFS = [
 				"fox",
 				"Trong A Thứ Hòa thanh, nốt G được nâng thành ",
 				" để tạo lực hút về A.",
-				"G#",
+				"Sol thăng",
 				"Nâng bậc 7 lên nửa cung tạo nốt dẫn",
 				[
 					"Nâng bậc 7",
@@ -45319,7 +45722,8 @@ var MUSIC_UNIT_DEFS = [
 					"bỏ bậc 5"
 				],
 				"Tạo khoảng quãng 2 tăng đặc trưng phương Đông / cổ điển.",
-				415.3
+				415.3,
+				["G#"]
 			],
 			[
 				"pentatonic",
@@ -45350,7 +45754,7 @@ var MUSIC_UNIT_DEFS = [
 				"guitar",
 				"Thêm nốt ",
 				" tạo nét ma mị đặc trưng của nhạc Blues.",
-				"Blue Note (♭5)",
+				"Blue Note",
 				"Blue Note tạo sắc thái da diết rất riêng",
 				[
 					"Blue Note",
@@ -45363,7 +45767,12 @@ var MUSIC_UNIT_DEFS = [
 					"đều đặn"
 				],
 				"Rất tuyệt khi luyện ngón solo trên nền hợp âm 7.",
-				311.13
+				311.13,
+				[
+					"b5",
+					"♭5",
+					"Blue Note (♭5)"
+				]
 			],
 			[
 				"tonic",
@@ -45372,7 +45781,7 @@ var MUSIC_UNIT_DEFS = [
 				"house",
 				"Trong giọng Đô Trưởng, nốt ",
 				" là chủ âm mang cảm giác kết thúc trọn vẹn.",
-				"Đô (C)",
+				"Đô",
 				"Chủ âm là ngôi nhà của cả âm giai",
 				[
 					"Chủ âm",
@@ -45385,7 +45794,8 @@ var MUSIC_UNIT_DEFS = [
 					"hóa biểu"
 				],
 				"Phần lớn bài hát kết thúc tại chính nốt chủ âm.",
-				261.63
+				261.63,
+				["C", "Đô (C)"]
 			],
 			[
 				"leading_tone",
@@ -45394,7 +45804,7 @@ var MUSIC_UNIT_DEFS = [
 				"train",
 				"Trong C Major, nốt ",
 				" đóng vai trò nốt dẫn hút mạnh lên Đô.",
-				"Si (B)",
+				"Si",
 				"Nốt dẫn chỉ cách chủ âm nửa cung",
 				[
 					"Nốt dẫn",
@@ -45407,7 +45817,8 @@ var MUSIC_UNIT_DEFS = [
 					"bốn cung"
 				],
 				"Thử hát Đô-Rê-Mi-Pha-Sol-La-Si rồi dừng lại, tai bạn sẽ đòi Đô!",
-				493.88
+				493.88,
+				["B", "Si (B)"]
 			]
 		]
 	},
@@ -45445,7 +45856,7 @@ var MUSIC_UNIT_DEFS = [
 				"water",
 				"Hạ bậc 3 của hợp âm C (E thành E♭) sẽ thành ",
 				".",
-				"Cm (Đô Thứ)",
+				"Đô Thứ",
 				"Hạ bậc 3 nửa cung đổi Trưởng sang Thứ",
 				[
 					"Hạ bậc 3",
@@ -45458,7 +45869,8 @@ var MUSIC_UNIT_DEFS = [
 					"tăng tốc"
 				],
 				"Hợp âm Am gồm A - C - E.",
-				220
+				220,
+				["Cm", "Cm (Đô Thứ)"]
 			],
 			[
 				"dim_triad",
@@ -45467,7 +45879,7 @@ var MUSIC_UNIT_DEFS = [
 				"fox",
 				"Trong C Trưởng, hợp âm trên bậc VII (B-D-F) là ",
 				".",
-				"hợp âm Giảm (Bdim)",
+				"hợp âm Giảm",
 				"Hợp âm Giảm tạo cảm giác hồi hộp",
 				[
 					"Hợp âm Giảm",
@@ -45480,7 +45892,8 @@ var MUSIC_UNIT_DEFS = [
 					"hòa bình"
 				],
 				"Rất hay dùng để dẫn chuyển sang hợp âm tiếp theo.",
-				493.88
+				493.88,
+				["Bdim", "hợp âm Giảm (Bdim)"]
 			],
 			[
 				"aug_triad",
@@ -45489,7 +45902,7 @@ var MUSIC_UNIT_DEFS = [
 				"apple",
 				"Hợp âm Đô Tăng (Caug) gồm C - E - ",
 				".",
-				"G#",
+				"Sol thăng",
 				"Hợp âm Tăng nâng bậc 5 lên nửa cung",
 				[
 					"Hợp âm Tăng",
@@ -45502,7 +45915,8 @@ var MUSIC_UNIT_DEFS = [
 					"giữ nguyên"
 				],
 				"Thường dùng làm cầu nối hướng lên.",
-				415.3
+				415.3,
+				["G#"]
 			],
 			[
 				"sus4",
@@ -45511,7 +45925,7 @@ var MUSIC_UNIT_DEFS = [
 				"clock",
 				"Hợp âm Csus4 thay nốt Mi (bậc 3) bằng nốt ",
 				".",
-				"Pha (bậc 4)",
+				"Pha",
 				"Hợp âm Sus không có bậc 3 nên lơ lửng",
 				[
 					"Hợp âm Sus",
@@ -45524,7 +45938,12 @@ var MUSIC_UNIT_DEFS = [
 					"hòa âm tối"
 				],
 				"Giải quyết Csus4 -> C nghe cực kỳ thỏa mãn!",
-				349.23
+				349.23,
+				[
+					"Pha (bậc 4)",
+					"bậc 4",
+					"F"
+				]
 			],
 			[
 				"inversion1",
@@ -45650,7 +46069,7 @@ var MUSIC_UNIT_DEFS = [
 				"train",
 				"Hợp âm ",
 				" có sức hút mạnh nhất để kết thúc về C.",
-				"G7 (Sol 7)",
+				"Sol 7",
 				"Hợp âm V7 tạo lực đẩy về chủ âm I",
 				[
 					"Hợp âm V7",
@@ -45663,7 +46082,8 @@ var MUSIC_UNIT_DEFS = [
 					"không đổi"
 				],
 				"Gồm 4 nốt G - B - D - F (nốt B và F tạo tam toàn!).",
-				392
+				392,
+				["G7", "G7 (Sol 7)"]
 			],
 			[
 				"auth_cad",
@@ -45758,9 +46178,9 @@ var MUSIC_UNIT_DEFS = [
 				"Hợp âm mượn (Modal Interchange)",
 				"mượn hợp âm bậc iv từ giọng Thứ cùng tên (Fm -> C)",
 				"sun",
-				"Dùng ",
+				"Dùng hợp âm ",
 				" trong giọng Đô Trưởng tạo màu sắc hoài niệm sâu sắc.",
-				"Fm (iv)",
+				"Pha Thứ",
 				"Mượn hợp âm iv tạo khoảnh khắc lắng đọng",
 				[
 					"Mượn hợp âm iv",
@@ -45773,7 +46193,12 @@ var MUSIC_UNIT_DEFS = [
 					"thô cứng"
 				],
 				"Nốt La♭ trong Fm trượt êm ái xuống Sol của C!",
-				349.23
+				349.23,
+				[
+					"Fm",
+					"Fm (iv)",
+					"iv"
+				]
 			]
 		]
 	},
@@ -45789,7 +46214,7 @@ var MUSIC_UNIT_DEFS = [
 				"bear",
 				"Ký hiệu ",
 				" yêu cầu nghệ sĩ diễn tấu khẽ khàng, còn f là mạnh mẽ.",
-				"p (Piano)",
+				"Piano",
 				"Cặp Piano - Forte tạo tương phản âm lượng rõ nét",
 				[
 					"Piano nhỏ nhẹ",
@@ -45802,7 +46227,8 @@ var MUSIC_UNIT_DEFS = [
 					"ngắt nhịp"
 				],
 				"pp = rất nhỏ; ff = rất to; mf = to vừa phải.",
-				261.63
+				261.63,
+				["p", "p (Piano)"]
 			],
 			[
 				"crescendo",
@@ -45972,7 +46398,7 @@ var MUSIC_UNIT_DEFS = [
 				"house",
 				"Phần dễ nhớ và lặp lại với cao trào cảm xúc nhất bài hát là ",
 				".",
-				"Điệp khúc (Chorus)",
+				"Điệp khúc",
 				"Verse phát triển câu chuyện dẫn vào Chorus",
 				[
 					"Verse dẫn dắt",
@@ -45985,7 +46411,8 @@ var MUSIC_UNIT_DEFS = [
 					"hóa biểu"
 				],
 				"Bridge (Cầu nối) tạo sự đổi mới trước điệp khúc cuối.",
-				261.63
+				261.63,
+				["Chorus", "Điệp khúc (Chorus)"]
 			],
 			[
 				"modulation",
@@ -46082,7 +46509,7 @@ var MUSIC_UNIT_DEFS = [
 				"museum",
 				"Ca khúc hát kèm piano đệm thuộc kết cấu ",
 				".",
-				"Chủ điệu (Homophony)",
+				"Chủ điệu",
 				"Một giai điệu chính kèm hợp âm đệm rất quen thuộc",
 				[
 					"Giai điệu chính",
@@ -46095,7 +46522,8 @@ var MUSIC_UNIT_DEFS = [
 					"vô thanh"
 				],
 				"Đơn âm (Monophony) chỉ có một đường giai điệu duy nhất.",
-				349.23
+				349.23,
+				["Homophony", "Chủ điệu (Homophony)"]
 			],
 			[
 				"eq_mix",
@@ -46719,6 +47147,7 @@ var SoundEngine = class {
 		this.ctx = null;
 		this.soundEnabled = true;
 		this.hapticsEnabled = true;
+		this.speakTimer = null;
 	}
 	getContext() {
 		if (typeof window === "undefined") return null;
@@ -47106,18 +47535,32 @@ var SoundEngine = class {
 		});
 	}
 	speak(text, lang = "de-DE", slow = false) {
-		this.playPop(80);
+		this.vibrate(8);
 		if (!this.soundEnabled) return;
 		if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+		const cleaned = text.replace(/_+/g, " ").replace(/\s+/g, " ").trim();
+		if (!cleaned) return;
 		try {
+			if (this.speakTimer) {
+				clearTimeout(this.speakTimer);
+				this.speakTimer = null;
+			}
 			window.speechSynthesis.cancel();
-			const utterance = new SpeechSynthesisUtterance(text);
-			utterance.lang = lang;
-			utterance.rate = slow ? .68 : .96;
-			utterance.pitch = 1.02;
-			const matched = window.speechSynthesis.getVoices().find((v) => v.lang.toLowerCase().startsWith(lang.slice(0, 2).toLowerCase()));
-			if (matched) utterance.voice = matched;
-			window.speechSynthesis.speak(utterance);
+			this.speakTimer = setTimeout(() => {
+				this.speakTimer = null;
+				try {
+					if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+					const utterance = new SpeechSynthesisUtterance(cleaned);
+					utterance.lang = lang;
+					utterance.rate = slow ? .68 : .96;
+					utterance.pitch = 1;
+					const voices = window.speechSynthesis.getVoices();
+					const langPrefix = lang.slice(0, 2).toLowerCase();
+					const matched = voices.find((v) => v.lang.toLowerCase() === lang.toLowerCase()) || voices.find((v) => v.lang.toLowerCase().startsWith(langPrefix));
+					if (matched) utterance.voice = matched;
+					window.speechSynthesis.speak(utterance);
+				} catch {}
+			}, 45);
 		} catch {}
 	}
 };
@@ -47709,12 +48152,13 @@ var MascotCharacter = ({ type = "fox", size = 84, className = "" }) => {
 		]
 	});
 };
-var CartoonIllustration = ({ kind, size = 84 }) => {
+var CartoonIllustration = ({ kind, size = 84, className = "" }) => {
 	switch (kind) {
 		case "woman": return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("svg", {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "die Frau",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
@@ -47786,6 +48230,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "der Mann",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
@@ -47856,6 +48301,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "das Mädchen",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
@@ -47933,6 +48379,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "der Junge",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
@@ -48002,6 +48449,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "der Kaffee",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", {
@@ -48051,6 +48499,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "der Tee",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", {
@@ -48094,6 +48543,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "das Wasser",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", {
@@ -48126,6 +48576,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "das Brot",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", {
@@ -48148,6 +48599,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "der Apfel",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", {
@@ -48178,6 +48630,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "der Käse",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", {
@@ -48212,6 +48665,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "der Bahnhof",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
@@ -48254,6 +48708,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "das Museum",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", {
@@ -48302,6 +48757,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "das Hotel",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
@@ -48374,6 +48830,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "die Katze",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", {
@@ -48486,16 +48943,19 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 		});
 		case "bear": return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(MascotCharacter, {
 			type: "bear",
-			size
+			size,
+			className
 		});
 		case "fox": return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(MascotCharacter, {
 			type: "fox",
-			size
+			size,
+			className
 		});
 		case "chess_knight": return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("svg", {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Quân Mã",
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", {
 				d: "M32 80 H68 L62 66 C66 52 72 40 60 24 L48 16 L46 24 L30 34 L36 44 L48 42 C46 52 38 60 32 80 Z",
@@ -48513,6 +48973,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Quân Xe",
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", {
 				d: "M30 22 H38 V30 H46 V22 H54 V30 H62 V22 H70 V40 L64 46 V76 H36 V46 L30 40 Z",
@@ -48530,6 +48991,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Quân Tượng",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
@@ -48556,6 +49018,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Quân Hậu",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", {
@@ -48594,6 +49057,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Quân Vua",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
@@ -48630,6 +49094,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Quân Tốt",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
@@ -48656,6 +49121,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Khóa Sol",
 			children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("text", {
 				x: "50",
@@ -48671,6 +49137,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Nốt đen",
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("ellipse", {
 				cx: "42",
@@ -48692,6 +49159,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Nốt móc đơn",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("ellipse", {
@@ -48736,6 +49204,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Tam giác",
 			children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", {
 				points: "50,18 82,78 18,78",
@@ -48749,6 +49218,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Hình tròn",
 			children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
 				cx: "50",
@@ -48763,6 +49233,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Hình vuông",
 			children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
 				x: "22",
@@ -48779,6 +49250,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Quyển sách",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
@@ -48829,6 +49301,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Cây bút",
 			children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("g", {
 				transform: "rotate(42 50 50)",
@@ -48868,6 +49341,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Ngôi nhà",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", {
@@ -48904,6 +49378,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Đồng hồ",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
@@ -48944,6 +49419,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Mặt trời",
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
 				cx: "50",
@@ -48961,6 +49437,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Quả bóng",
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
 				cx: "50",
@@ -48981,6 +49458,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Bóng chuyền",
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
 				cx: "50",
@@ -49000,6 +49478,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Bóng đá",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
@@ -49032,6 +49511,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Cái túi",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", {
@@ -49063,6 +49543,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Bánh ngọt",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
@@ -49097,6 +49578,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Sữa",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", {
@@ -49126,6 +49608,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Đàn guitar",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
@@ -49161,6 +49644,7 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 			width: size,
 			height: size,
 			viewBox: "0 0 100 100",
+			className,
 			"aria-label": "Vé tàu",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
@@ -49212,7 +49696,8 @@ var CartoonIllustration = ({ kind, size = 84 }) => {
 		});
 		default: return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(MascotCharacter, {
 			type: "fox",
-			size
+			size,
+			className
 		});
 	}
 };
@@ -90603,17 +91088,44 @@ async function getLeaderboardProfiles(maxLimit = 30) {
 		handleFirestoreError(err, "list", "publicProfiles");
 	}
 }
-async function searchLearnersByName(searchTerm, myUid) {
-	const clean = searchTerm.trim().toLowerCase();
+function formatFirestoreActionError(err, fallback = "Không thể thực hiện thao tác trên Firebase lúc này.") {
+	const raw = err instanceof Error ? err.message : String(err);
+	let detail = raw;
 	try {
-		const snap = await getDocs(query(collection(db, "publicProfiles"), limit(50)));
-		const all = [];
+		const parsed = JSON.parse(raw);
+		if (parsed && typeof parsed.error === "string") detail = parsed.error;
+	} catch {}
+	const lower = detail.toLowerCase();
+	if (lower.includes("permission-denied") || lower.includes("missing or insufficient permissions")) return "Tài khoản chưa đủ quyền truy cập Firebase Rules hoặc phiên đăng nhập vừa hết hạn. Hãy đăng xuất rồi đăng nhập lại.";
+	if (lower.includes("unauthenticated")) return "Vui lòng đăng nhập tài khoản trước khi kết bạn.";
+	if (lower.includes("offline") || lower.includes("unavailable") || lower.includes("network")) return "Kết nối mạng tới Firebase bị gián đoạn. Hãy kiểm tra Internet rồi thử lại.";
+	return fallback;
+}
+async function searchLearnersByName(searchTerm, myUid) {
+	const clean = searchTerm.trim().toLowerCase().replace(/^@+/, "");
+	const byUid = /* @__PURE__ */ new Map();
+	const collect = (snap) => {
 		snap.forEach((docSnap) => {
 			const data = docSnap.data();
-			if (data.uid && data.uid !== myUid) all.push(data);
+			if (data && data.uid && data.uid !== myUid && !byUid.has(data.uid)) byUid.set(data.uid, data);
 		});
-		if (!clean) return all.slice(0, 12);
-		return all.filter((p) => p.displayNameLower.includes(clean) || p.displayName.toLowerCase().includes(clean) || p.handle.toLowerCase().includes(clean) || (p.username ? p.username.toLowerCase().includes(clean) : false)).slice(0, 15);
+	};
+	try {
+		if (clean) {
+			const cleanUsername = normalizeUsername(clean);
+			const queries = [getDocs(query(collection(db, "publicProfiles"), orderBy("updatedAt", "desc"), limit(120))).then(collect).catch(() => void 0), getDocs(query(collection(db, "publicProfiles"), where("displayNameLower", ">=", clean), where("displayNameLower", "<=", `${clean}\uf8ff`), limit(25))).then(collect).catch(() => void 0)];
+			if (cleanUsername) queries.push(getDocs(query(collection(db, "publicProfiles"), where("username", ">=", cleanUsername), where("username", "<=", `${cleanUsername}\uf8ff`), limit(25))).then(collect).catch(() => void 0));
+			await Promise.all(queries);
+			if (byUid.size === 0) collect(await getDocs(query(collection(db, "publicProfiles"), limit(120))));
+			return Array.from(byUid.values()).filter((p) => {
+				const nameLower = (p.displayNameLower || p.displayName || "").toLowerCase();
+				const handleLower = (p.handle || "").toLowerCase();
+				const usernameLower = (p.username || "").toLowerCase();
+				return nameLower.includes(clean) || handleLower.includes(clean) || usernameLower.includes(clean) || (cleanUsername ? usernameLower.includes(cleanUsername) : false);
+			}).slice(0, 20);
+		}
+		collect(await getDocs(query(collection(db, "publicProfiles"), orderBy("updatedAt", "desc"), limit(60))).catch(async () => getDocs(query(collection(db, "publicProfiles"), limit(60)))));
+		return Array.from(byUid.values()).slice(0, 16);
 	} catch (err) {
 		handleFirestoreError(err, "list", "publicProfiles");
 	}
@@ -90634,48 +91146,70 @@ function subscribeMyFriendLinks(myUid, onUpdate, onError) {
 	});
 }
 async function sendFriendInvite(myProfile, target, includeDuoInvite = false) {
+	if (!myProfile.uid || !target.uid || myProfile.uid === target.uid) return "already_sent";
 	const linkId = makeDeterministicLinkId(myProfile.uid, target.uid);
 	const linkRef = Ye(db, "friendLinks", linkId);
+	const createFreshLink = async () => {
+		await setDoc(linkRef, {
+			id: linkId,
+			participants: [myProfile.uid, target.uid].sort(),
+			fromUid: myProfile.uid,
+			fromName: sanitizeDisplayName(myProfile.displayName),
+			fromStreak: Math.max(0, Math.floor(myProfile.streak)),
+			fromXp: Math.max(0, Math.floor(myProfile.xp)),
+			toUid: target.uid,
+			toName: sanitizeDisplayName(target.displayName),
+			toStreak: Math.max(0, Math.floor(target.streak)),
+			toXp: Math.max(0, Math.floor(target.xp)),
+			status: "pending",
+			duoStatus: includeDuoInvite ? "pending" : "none",
+			duoRequesterUid: includeDuoInvite ? myProfile.uid : "",
+			duoStreakDays: includeDuoInvite ? 1 : 0,
+			fromClaimedTier: 0,
+			toClaimedTier: 0,
+			createdAt: serverTimestamp(),
+			updatedAt: serverTimestamp()
+		});
+	};
 	try {
 		const existing = await getDoc(linkRef);
 		if (!existing.exists()) {
-			await setDoc(linkRef, {
-				id: linkId,
-				participants: [myProfile.uid, target.uid].sort(),
-				fromUid: myProfile.uid,
-				fromName: sanitizeDisplayName(myProfile.displayName),
-				fromStreak: Math.max(0, Math.floor(myProfile.streak)),
-				fromXp: Math.max(0, Math.floor(myProfile.xp)),
-				toUid: target.uid,
-				toName: sanitizeDisplayName(target.displayName),
-				toStreak: Math.max(0, Math.floor(target.streak)),
-				toXp: Math.max(0, Math.floor(target.xp)),
-				status: "pending",
-				duoStatus: includeDuoInvite ? "pending" : "none",
-				duoRequesterUid: includeDuoInvite ? myProfile.uid : "",
-				duoStreakDays: includeDuoInvite ? 1 : 0,
-				fromClaimedTier: 0,
-				toClaimedTier: 0,
-				createdAt: serverTimestamp(),
-				updatedAt: serverTimestamp()
-			});
-			return;
+			await createFreshLink();
+			return "sent";
 		}
 		const cur = existing.data();
 		if (cur.status === "declined") {
-			await updateDoc(linkRef, {
-				status: "pending",
-				duoStatus: includeDuoInvite ? "pending" : cur.duoStatus,
-				duoRequesterUid: includeDuoInvite ? myProfile.uid : cur.duoRequesterUid,
-				updatedAt: serverTimestamp()
-			});
-			return;
+			await deleteDoc(linkRef);
+			await createFreshLink();
+			return "sent";
 		}
-		if (cur.status === "accepted" && includeDuoInvite && cur.duoStatus === "none") await updateDoc(linkRef, {
-			duoStatus: "pending",
-			duoRequesterUid: myProfile.uid,
-			updatedAt: serverTimestamp()
-		});
+		if (cur.status === "pending") {
+			if (cur.toUid === myProfile.uid) {
+				await respondToFriendInvite(cur, myProfile.uid, true, myProfile);
+				return "accepted_mutual";
+			}
+			if (includeDuoInvite && cur.duoStatus === "none" && cur.fromUid === myProfile.uid) {
+				await updateDoc(linkRef, {
+					duoStatus: "pending",
+					duoRequesterUid: myProfile.uid,
+					updatedAt: serverTimestamp()
+				});
+				return "duo_sent";
+			}
+			return "already_sent";
+		}
+		if (cur.status === "accepted") {
+			if (includeDuoInvite && cur.duoStatus === "none") {
+				await updateDoc(linkRef, {
+					duoStatus: "pending",
+					duoRequesterUid: myProfile.uid,
+					updatedAt: serverTimestamp()
+				});
+				return "duo_sent";
+			}
+			return "already_friends";
+		}
+		return "already_sent";
 	} catch (err) {
 		handleFirestoreError(err, "write", `friendLinks/${linkId}`);
 	}
@@ -91899,12 +92433,29 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 			const results = await searchLearnersByName(cloudSearchQuery, authUser.uid);
 			setCloudSearchResults(results);
 			soundEngine.playPop(40);
-		} catch {
-			onNotify("Không tìm được danh sách bạn bè lúc này.");
+		} catch (err) {
+			soundEngine.playWrong();
+			onNotify(formatFirestoreActionError(err, "Không tìm được danh sách bạn bè lúc này."));
 		} finally {
 			setCloudSearching(false);
 		}
 	};
+	(0, import_react$1.useEffect)(() => {
+		if (!authUser) {
+			setCloudSearchResults(null);
+			return;
+		}
+		let cancelled = false;
+		setCloudSearching(true);
+		searchLearnersByName("", authUser.uid).then((results) => {
+			if (!cancelled) setCloudSearchResults(results);
+		}).catch(() => {}).finally(() => {
+			if (!cancelled) setCloudSearching(false);
+		});
+		return () => {
+			cancelled = true;
+		};
+	}, [authUser]);
 	const generateSyncCode = () => {
 		try {
 			const json = JSON.stringify(user);
@@ -92525,23 +93076,59 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 												}), existing?.status === "accepted" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 													className: "text-xs font-bold text-emerald-600 dark:text-emerald-400",
 													children: "Đã kết bạn"
+												}) : existing?.status === "pending" && existing.toUid === myUid ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+													type: "button",
+													disabled: busyLinkAction === existing.id,
+													onClick: async () => {
+														setBusyLinkAction(existing.id);
+														try {
+															await respondToFriendInvite(existing, myUid, true, {
+																displayName: user.userName,
+																streak: user.streak,
+																xp: user.xp
+															});
+															soundEngine.playFanfare();
+															onNotify(`Đã trở thành bạn bè với ${profile.displayName}!`);
+														} catch (err) {
+															soundEngine.playWrong();
+															onNotify(formatFirestoreActionError(err, "Không thể chấp nhận lời mời kết bạn."));
+														} finally {
+															setBusyLinkAction(null);
+														}
+													},
+													className: "px-2.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold cursor-pointer",
+													children: "Chấp nhận"
 												}) : existing?.status === "pending" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 													className: "text-xs font-bold text-amber-600 dark:text-amber-400",
-													children: "Đang chờ"
+													children: "Đã gửi lời mời"
 												}) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 													type: "button",
 													disabled: busyLinkAction === profile.uid,
 													onClick: async () => {
 														setBusyLinkAction(profile.uid);
 														try {
-															await sendFriendInvite({
+															const outcome = await sendFriendInvite({
 																uid: authUser.uid,
 																displayName: user.userName,
 																streak: user.streak,
 																xp: user.xp
 															}, profile, false);
-															soundEngine.playCorrect();
-															onNotify(`Đã gửi lời mời kết bạn tới ${profile.displayName}!`);
+															if (outcome === "accepted_mutual") {
+																soundEngine.playFanfare();
+																onNotify(`Hai bạn đã có lời mời chờ — đã tự động kết bạn với ${profile.displayName}!`);
+															} else if (outcome === "already_friends") {
+																soundEngine.playPop();
+																onNotify(`Bạn và ${profile.displayName} đã là bạn bè.`);
+															} else if (outcome === "already_sent") {
+																soundEngine.playPop();
+																onNotify(`Lời mời kết bạn tới ${profile.displayName} đang chờ phản hồi.`);
+															} else {
+																soundEngine.playCorrect();
+																onNotify(`Đã gửi lời mời kết bạn tới ${profile.displayName}!`);
+															}
+														} catch (err) {
+															soundEngine.playWrong();
+															onNotify(formatFirestoreActionError(err, "Không gửi được lời mời kết bạn."));
 														} finally {
 															setBusyLinkAction(null);
 														}
@@ -92554,14 +93141,25 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 													onClick: async () => {
 														setBusyLinkAction(profile.uid);
 														try {
-															await sendFriendInvite({
+															const outcome = await sendFriendInvite({
 																uid: authUser.uid,
 																displayName: user.userName,
 																streak: user.streak,
 																xp: user.xp
 															}, profile, true);
-															soundEngine.playChest();
-															onNotify(`Đã gửi lời mời kết bạn + giữ chuỗi cùng ${profile.displayName}!`);
+															if (outcome === "accepted_mutual") {
+																soundEngine.playFanfare();
+																onNotify(`Đã kết bạn & bật giữ chuỗi cùng ${profile.displayName}!`);
+															} else if (outcome === "duo_sent") {
+																soundEngine.playChest();
+																onNotify(`Đã gửi lời mời giữ chuỗi tới ${profile.displayName}!`);
+															} else {
+																soundEngine.playChest();
+																onNotify(`Đã gửi lời mời kết bạn + giữ chuỗi cùng ${profile.displayName}!`);
+															}
+														} catch (err) {
+															soundEngine.playWrong();
+															onNotify(formatFirestoreActionError(err, "Không gửi được lời mời kết bạn & giữ chuỗi."));
 														} finally {
 															setBusyLinkAction(null);
 														}
@@ -92608,6 +93206,9 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 														});
 														soundEngine.playFanfare();
 														onNotify(`Đã trở thành bạn bè với ${req.fromName}!`);
+													} catch (err) {
+														soundEngine.playWrong();
+														onNotify(formatFirestoreActionError(err, "Không thể chấp nhận lời mời kết bạn."));
 													} finally {
 														setBusyLinkAction(null);
 													}
@@ -92626,6 +93227,10 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 															xp: user.xp
 														});
 														soundEngine.playPop();
+														onNotify("Đã từ chối lời mời.");
+													} catch (err) {
+														soundEngine.playWrong();
+														onNotify(formatFirestoreActionError(err, "Không thể từ chối lời mời lúc này."));
 													} finally {
 														setBusyLinkAction(null);
 													}
@@ -92659,6 +93264,9 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 															await respondToDuoInvite(link, myUid, true);
 															soundEngine.playFanfare();
 															onNotify(`Đã bật Giữ Chuỗi Cùng Nhau với ${partnerName}! Hãy bấm Nhận thưởng!`);
+														} catch (err) {
+															soundEngine.playWrong();
+															onNotify(formatFirestoreActionError(err, "Không thể bật giữ chuỗi cùng nhau."));
 														} finally {
 															setBusyLinkAction(null);
 														}
@@ -92672,6 +93280,9 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 														setBusyLinkAction(link.id);
 														try {
 															await respondToDuoInvite(link, myUid, false);
+														} catch (err) {
+															soundEngine.playWrong();
+															onNotify(formatFirestoreActionError(err, "Không thể cập nhật lời mời giữ chuỗi."));
 														} finally {
 															setBusyLinkAction(null);
 														}
@@ -92685,15 +93296,31 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 								]
 							}),
 							outgoingFriendRequests.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "text-xs text-slate-500 dark:text-slate-400",
-								children: [
-									"Đang chờ phản hồi kết bạn từ:",
-									" ",
-									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", {
-										className: "text-slate-700 dark:text-slate-200",
-										children: outgoingFriendRequests.map((r) => r.toName).join(", ")
-									})
-								]
+								className: "flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Đang chờ phản hồi kết bạn:" }), outgoingFriendRequests.map((r) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+									className: "inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-white/70 dark:bg-slate-800/70 font-bold text-slate-700 dark:text-slate-200",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: r.toName }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+										type: "button",
+										disabled: busyLinkAction === r.id,
+										onClick: async () => {
+											setBusyLinkAction(r.id);
+											try {
+												await deleteFriendLinkById(r.id);
+												soundEngine.playPop();
+												onNotify(`Đã hủy lời mời gửi tới ${r.toName}.`);
+											} catch (err) {
+												soundEngine.playWrong();
+												onNotify(formatFirestoreActionError(err, "Không thể hủy lời mời."));
+											} finally {
+												setBusyLinkAction(null);
+											}
+										},
+										title: "Hủy lời mời",
+										"aria-label": `Hủy lời mời gửi tới ${r.toName}`,
+										className: "text-slate-400 hover:text-rose-500 cursor-pointer",
+										children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(X$1, { className: "w-3.5 h-3.5" })
+									})]
+								}, r.id))]
 							})
 						]
 					}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
@@ -92787,7 +93414,20 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 													children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Eye, { className: "w-3.5 h-3.5" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Hồ sơ" })]
 												}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 													type: "button",
-													onClick: () => deleteFriendLinkById(link.id),
+													disabled: busyLinkAction === link.id,
+													onClick: async () => {
+														setBusyLinkAction(link.id);
+														try {
+															await deleteFriendLinkById(link.id);
+															soundEngine.playPop();
+															onNotify(`Đã hủy kết bạn với ${partnerName}.`);
+														} catch (err) {
+															soundEngine.playWrong();
+															onNotify(formatFirestoreActionError(err, "Không thể hủy kết bạn lúc này."));
+														} finally {
+															setBusyLinkAction(null);
+														}
+													},
 													title: "Hủy kết bạn",
 													"aria-label": "Hủy kết bạn",
 													className: "w-8 h-8 rounded-xl hover:bg-rose-500/15 text-slate-400 hover:text-rose-500 flex items-center justify-center cursor-pointer",
@@ -92804,6 +93444,9 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 													await sendDuoStreakInvite(link, myUid);
 													soundEngine.playChest();
 													onNotify(`Đã gửi lời mời giữ chuỗi tới ${partnerName}!`);
+												} catch (err) {
+													soundEngine.playWrong();
+													onNotify(formatFirestoreActionError(err, "Không gửi được lời mời giữ chuỗi."));
 												} finally {
 													setBusyLinkAction(null);
 												}
@@ -92850,6 +93493,9 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 														await claimDuoStreakRewardTier(link, myUid, nextTier.tier);
 														soundEngine.playFanfare();
 														onClaimDuoReward(nextTier.kc, nextTier.xp, `Thưởng giữ chuỗi cùng ${partnerName}: +${nextTier.kc} KC & +${nextTier.xp} XP!`);
+													} catch (err) {
+														soundEngine.playWrong();
+														onNotify(formatFirestoreActionError(err, "Không thể nhận thưởng giữ chuỗi lúc này."));
 													} finally {
 														setBusyLinkAction(null);
 													}
@@ -93299,6 +93945,16 @@ var AUDIO_WAVEFORM_HEIGHTS = [
 	18,
 	12
 ];
+function formatBlankPrefix(prefix) {
+	if (!prefix) return "";
+	if (/[\s([]$/.test(prefix)) return prefix;
+	return `${prefix} `;
+}
+function formatBlankSuffix(suffix) {
+	if (!suffix) return "";
+	if (/^[\s.,!?;:)\]]/.test(suffix)) return suffix;
+	return ` ${suffix}`;
+}
 function renderHighlightedSentence(sentence, highlightWord, isPlusPlan, interactiveGerman) {
 	const underlineClass = isPlusPlan ? "text-pink-600 dark:text-pink-300 border-b-2 border-dotted border-pink-500 pb-0.5 font-extrabold" : "text-violet-600 dark:text-violet-300 border-b-2 border-dotted border-violet-500 pb-0.5 font-extrabold";
 	if (highlightWord && highlightWord.trim()) {
@@ -93400,6 +94056,7 @@ var LessonModal = ({ title, isJumpTest = false, lessonNumber = 1, totalLessons =
 	]);
 	(0, import_react$1.useEffect)(() => {
 		if (!question || finished) return;
+		if (question.visualVariant === "word_card_typing") return;
 		if (question.speechText) {
 			const t = setTimeout(() => {
 				soundEngine.speak(question.speechText, question.speechLang || "de-DE", false);
@@ -93948,7 +94605,7 @@ var LessonModal = ({ title, isJumpTest = false, lessonNumber = 1, totalLessons =
 				] })]
 			}, comboBurst.id) }),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "px-4 sm:px-8 pt-4 pb-2",
+				className: "px-3 sm:px-8 pt-3 sm:pt-4 pb-1.5 sm:pb-2",
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 					className: "max-w-3xl mx-auto flex items-center gap-3 sm:gap-4",
 					children: [
@@ -94017,7 +94674,7 @@ var LessonModal = ({ title, isJumpTest = false, lessonNumber = 1, totalLessons =
 				})]
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("main", {
-				className: "flex-1 overflow-y-auto px-4 sm:px-8 py-4 flex items-center justify-center",
+				className: "flex-1 overflow-y-auto px-3 sm:px-8 py-2.5 sm:py-4 flex items-center justify-center",
 				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(AnimatePresence, {
 					mode: "wait",
 					children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(motion.div, {
@@ -94034,7 +94691,7 @@ var LessonModal = ({ title, isJumpTest = false, lessonNumber = 1, totalLessons =
 							x: -20
 						},
 						transition: { duration: .16 },
-						className: "max-w-2xl w-full space-y-5",
+						className: "max-w-2xl w-full space-y-3.5 sm:space-y-5",
 						children: [
 							currentItem.isRetry && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 								className: "rounded-2xl bg-rose-500/15 border border-rose-400/45 px-4 py-2.5 flex items-center gap-2 text-xs sm:text-sm font-display font-extrabold text-rose-700 dark:text-rose-300",
@@ -94068,7 +94725,7 @@ var LessonModal = ({ title, isJumpTest = false, lessonNumber = 1, totalLessons =
 										children: "Di chuột lên từ tiếng Đức để xem nghĩa"
 									})]
 								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
-									className: "font-display text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white text-balance",
+									className: "font-display text-lg sm:text-2xl font-extrabold text-slate-900 dark:text-white text-balance",
 									children: question.type === "audio_choice" && !question.blankPrefix && question.highlightWord ? renderHighlightedSentence(question.prompt, question.highlightWord, isPlusPlan, false) : question.prompt
 								})]
 							}),
@@ -94099,7 +94756,7 @@ var LessonModal = ({ title, isJumpTest = false, lessonNumber = 1, totalLessons =
 								})]
 							}),
 							question.type === "picture" && question.visualVariant === "picture_row3" && shuffledOptions.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-								className: "grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-2",
+								className: "grid grid-cols-3 gap-2 sm:gap-3.5 pt-1",
 								children: shuffledOptions.slice(0, 3).map((opt, idx) => {
 									const active = selectedId === opt.id;
 									const showReveal = status !== "idle";
@@ -94118,26 +94775,27 @@ var LessonModal = ({ title, isJumpTest = false, lessonNumber = 1, totalLessons =
 											if (question.noteFreq && isCorrectOpt) soundEngine.playMusicNote(question.noteFreq);
 											else if (question.speechLang && opt.label) soundEngine.speak(opt.label, question.speechLang, false);
 										},
-										className: `liquid-glass rounded-3xl p-4 sm:p-5 min-h-[178px] flex flex-col items-center justify-between gap-3 cursor-pointer answer-3d ${showReveal ? isCorrectOpt ? "ring-3 ring-emerald-500 bg-emerald-500/15" : active ? "ring-3 ring-rose-500 bg-rose-500/15" : "opacity-75" : active ? selectedRing : "hover:bg-white/85 dark:hover:bg-slate-800/85"}`,
+										className: `liquid-glass rounded-2xl sm:rounded-3xl p-2 sm:p-5 min-h-[112px] sm:min-h-[172px] flex flex-col items-center justify-between gap-1.5 sm:gap-3 cursor-pointer answer-3d ${showReveal ? isCorrectOpt ? "ring-3 ring-emerald-500 bg-emerald-500/15" : active ? "ring-3 ring-rose-500 bg-rose-500/15" : "opacity-75" : active ? selectedRing : "hover:bg-white/85 dark:hover:bg-slate-800/85"}`,
 										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-											className: "flex-1 flex items-center justify-center py-1",
+											className: "flex-1 flex items-center justify-center py-0.5 sm:py-1",
 											children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CartoonIllustration, {
 												kind: opt.illustration,
-												size: 92
+												size: 88,
+												className: "w-12 h-12 sm:w-[88px] sm:h-[88px]"
 											})
 										}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-											className: "w-full flex items-end justify-between gap-2 text-left",
+											className: "w-full flex items-end justify-center sm:justify-between gap-1.5 sm:gap-2 text-center sm:text-left",
 											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 												className: "min-w-0",
 												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-													className: "font-display font-bold text-sm sm:text-base text-slate-900 dark:text-white truncate",
+													className: "font-display font-bold text-xs sm:text-base text-slate-900 dark:text-white leading-tight line-clamp-2",
 													children: opt.label
 												}), showReveal && opt.sublabel && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-													className: "text-[11px] font-semibold text-slate-500 dark:text-slate-400 truncate",
+													className: "text-[10px] sm:text-[11px] font-semibold text-slate-500 dark:text-slate-400 truncate mt-0.5",
 													children: opt.sublabel
 												})]
 											}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-												className: `w-7 h-7 rounded-lg border font-mono-num text-xs font-bold flex items-center justify-center shrink-0 transition-colors ${active ? question.isNewWord ? isPlusPlan ? "bg-pink-500 border-pink-500 text-white" : "bg-violet-600 border-violet-600 text-white" : "bg-sky-500 border-sky-500 text-white" : "border-slate-300/80 dark:border-slate-600/80 text-slate-500 dark:text-slate-300 bg-white/60 dark:bg-slate-800/60"}`,
+												className: `hidden sm:flex w-7 h-7 rounded-lg border font-mono-num text-xs font-bold items-center justify-center shrink-0 transition-colors ${active ? question.isNewWord ? isPlusPlan ? "bg-pink-500 border-pink-500 text-white" : "bg-violet-600 border-violet-600 text-white" : "bg-sky-500 border-sky-500 text-white" : "border-slate-300/80 dark:border-slate-600/80 text-slate-500 dark:text-slate-300 bg-white/60 dark:bg-slate-800/60"}`,
 												children: idx + 1
 											})]
 										})]
@@ -94145,7 +94803,7 @@ var LessonModal = ({ title, isJumpTest = false, lessonNumber = 1, totalLessons =
 								})
 							}),
 							question.type === "picture" && question.visualVariant !== "picture_row3" && shuffledOptions.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-								className: "grid grid-cols-2 gap-3.5 sm:gap-4",
+								className: "grid grid-cols-2 gap-2.5 sm:gap-4",
 								children: shuffledOptions.map((opt) => {
 									const active = selectedId === opt.id;
 									const showReveal = status !== "idle";
@@ -94162,36 +94820,38 @@ var LessonModal = ({ title, isJumpTest = false, lessonNumber = 1, totalLessons =
 											triggerTapFeedback(e, 40);
 											setSelectedId(opt.id);
 										},
-										className: `liquid-glass rounded-3xl p-5 sm:p-6 min-h-[154px] flex flex-col items-center justify-center gap-2.5 cursor-pointer answer-3d ${showReveal ? isCorrectOpt ? "ring-3 ring-emerald-500 bg-emerald-500/15" : active ? "ring-3 ring-rose-500 bg-rose-500/15" : "opacity-75" : active ? activeRing : "hover:bg-white/85 dark:hover:bg-slate-800/85"}`,
+										className: `liquid-glass rounded-2xl sm:rounded-3xl p-3 sm:p-5 min-h-[108px] sm:min-h-[148px] flex flex-col items-center justify-center gap-1.5 sm:gap-2.5 cursor-pointer answer-3d ${showReveal ? isCorrectOpt ? "ring-3 ring-emerald-500 bg-emerald-500/15" : active ? "ring-3 ring-rose-500 bg-rose-500/15" : "opacity-75" : active ? activeRing : "hover:bg-white/85 dark:hover:bg-slate-800/85"}`,
 										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CartoonIllustration, {
 											kind: opt.illustration,
-											size: 94
+											size: 88,
+											className: "w-14 h-14 sm:w-[88px] sm:h-[88px]"
 										}), showReveal ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 											className: "text-center",
 											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-												className: "font-display font-bold text-sm sm:text-base text-slate-900 dark:text-white",
+												className: "font-display font-bold text-xs sm:text-base text-slate-900 dark:text-white leading-tight",
 												children: opt.label
 											}), opt.sublabel && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-												className: "text-xs text-slate-500 dark:text-slate-400",
+												className: "text-[11px] sm:text-xs text-slate-500 dark:text-slate-400",
 												children: opt.sublabel
 											})]
 										}) : question.isNewWord && opt.sublabel && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-											className: "text-center font-display font-bold text-sm sm:text-base text-slate-800 dark:text-slate-100",
+											className: "text-center font-display font-bold text-xs sm:text-base text-slate-800 dark:text-slate-100 leading-tight",
 											children: opt.sublabel
 										})]
 									}, opt.id);
 								})
 							}),
 							question.type === "translate" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "space-y-5",
+								className: "space-y-4 sm:space-y-5",
 								children: [
 									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-										className: "flex items-center gap-4",
+										className: "flex items-center gap-3 sm:gap-4",
 										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 											className: "shrink-0",
 											children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(MascotCharacter, {
 												type: question.mascot || "bear",
-												size: 98
+												size: 94,
+												className: "w-16 h-16 sm:w-[94px] sm:h-[94px]"
 											})
 										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 											className: "liquid-glass rounded-2xl p-4 flex-1 relative border border-slate-300/60 dark:border-white/15",
@@ -94264,14 +94924,15 @@ var LessonModal = ({ title, isJumpTest = false, lessonNumber = 1, totalLessons =
 								]
 							}),
 							question.type === "grammar" && question.visualVariant === "speech_choice" && shuffledChoices.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "space-y-5",
+								className: "space-y-3.5 sm:space-y-5",
 								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "flex items-center gap-4",
+									className: "flex items-center gap-3 sm:gap-4",
 									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 										className: "shrink-0",
 										children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(MascotCharacter, {
 											type: question.mascot || "owl",
-											size: 102
+											size: 96,
+											className: "w-16 h-16 sm:w-[96px] sm:h-[96px]"
 										})
 									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 										className: "liquid-glass rounded-2xl px-4 py-3.5 border border-slate-300/70 dark:border-white/15 inline-flex items-center gap-2.5 max-w-full",
@@ -94333,14 +94994,14 @@ var LessonModal = ({ title, isJumpTest = false, lessonNumber = 1, totalLessons =
 										"aria-label": "Nghe cả câu",
 										children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Volume2, { className: "w-5 h-5" })
 									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-										className: "font-display font-bold text-lg text-slate-900 dark:text-white leading-relaxed",
+										className: "font-display font-bold text-base sm:text-lg text-slate-900 dark:text-white leading-relaxed",
 										children: [
-											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: question.blankPrefix }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: formatBlankPrefix(question.blankPrefix) }),
 											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-												className: `inline-flex min-w-[74px] justify-center border-b-2 mx-1.5 px-2 pb-0.5 ${status === "correct" ? "border-emerald-500 text-emerald-600 dark:text-emerald-300" : status === "wrong" ? "border-rose-500 text-rose-600 dark:text-rose-300" : question.isNewWord ? isPlusPlan ? "border-pink-500 text-pink-600 dark:text-pink-300" : "border-violet-500 text-violet-600 dark:text-violet-300" : "border-sky-500 text-sky-600 dark:text-sky-300"}`,
+												className: `inline-flex min-w-[68px] justify-center border-b-2 mx-0.5 px-2 pb-0.5 ${status === "correct" ? "border-emerald-500 text-emerald-600 dark:text-emerald-300" : status === "wrong" ? "border-rose-500 text-rose-600 dark:text-rose-300" : question.isNewWord ? isPlusPlan ? "border-pink-500 text-pink-600 dark:text-pink-300" : "border-violet-500 text-violet-600 dark:text-violet-300" : "border-sky-500 text-sky-600 dark:text-sky-300"}`,
 												children: status !== "idle" ? question.audioChoices?.find((a) => a.id === question.correctChoiceId)?.text : selectedId ? "••••" : "_____"
 											}),
-											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: question.blankSuffix || "" })
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: formatBlankSuffix(question.blankSuffix) })
 										]
 									})]
 								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
@@ -94390,27 +95051,28 @@ var LessonModal = ({ title, isJumpTest = false, lessonNumber = 1, totalLessons =
 								})]
 							}),
 							question.type === "sentence_blank" && shuffledChoices.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "space-y-6",
+								className: "space-y-4 sm:space-y-5",
 								children: [
 									question.illustration && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-										className: "flex justify-center pt-1",
+										className: "flex justify-center pt-0.5",
 										children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-											className: "liquid-glass rounded-3xl p-4 inline-flex items-center justify-center",
+											className: "liquid-glass rounded-2xl sm:rounded-3xl p-2.5 sm:p-4 inline-flex items-center justify-center",
 											children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CartoonIllustration, {
 												kind: question.illustration,
-												size: 116
+												size: 104,
+												className: "w-16 h-16 sm:w-[104px] sm:h-[104px]"
 											})
 										})
 									}),
 									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-										className: "liquid-glass rounded-2xl p-4 sm:p-5 text-center font-display text-lg sm:text-xl font-bold text-slate-900 dark:text-white leading-relaxed",
+										className: "liquid-glass rounded-2xl p-3.5 sm:p-5 text-center font-display text-base sm:text-xl font-bold text-slate-900 dark:text-white leading-relaxed",
 										children: [
-											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: question.blankPrefix || "" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: formatBlankPrefix(question.blankPrefix) }),
 											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-												className: `inline-flex min-w-[96px] justify-center border-b-2 mx-1.5 px-2.5 pb-0.5 font-extrabold transition-colors ${status === "correct" ? "border-emerald-500 text-emerald-600 dark:text-emerald-300" : status === "wrong" ? "border-rose-500 text-rose-600 dark:text-rose-300" : question.isNewWord ? isPlusPlan ? "border-pink-500 text-pink-600 dark:text-pink-300" : "border-violet-500 text-violet-600 dark:text-violet-300" : "border-sky-500 text-sky-600 dark:text-sky-300"}`,
+												className: `inline-flex min-w-[84px] justify-center border-b-2 mx-0.5 px-2 pb-0.5 font-extrabold transition-colors ${status === "correct" ? "border-emerald-500 text-emerald-600 dark:text-emerald-300" : status === "wrong" ? "border-rose-500 text-rose-600 dark:text-rose-300" : question.isNewWord ? isPlusPlan ? "border-pink-500 text-pink-600 dark:text-pink-300" : "border-violet-500 text-violet-600 dark:text-violet-300" : "border-sky-500 text-sky-600 dark:text-sky-300"}`,
 												children: shuffledChoices.find((c) => c.id === selectedId)?.text || "________"
 											}),
-											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: question.blankSuffix || "" })
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: formatBlankSuffix(question.blankSuffix) })
 										]
 									}),
 									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
@@ -94472,79 +95134,95 @@ var LessonModal = ({ title, isJumpTest = false, lessonNumber = 1, totalLessons =
 									}, choice.id);
 								})
 							}),
-							question.type === "typing" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "space-y-4",
-								children: [question.visualVariant === "word_card_typing" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "max-w-[230px] mx-auto liquid-glass rounded-3xl p-5 border-2 border-slate-300/60 dark:border-white/15 flex flex-col items-center gap-3 relative",
-									children: [
-										(question.speechText || question.noteFreq) && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-											type: "button",
-											onClick: () => {
-												if (question.noteFreq) soundEngine.playMusicNote(question.noteFreq);
-												else if (question.speechText) soundEngine.speak(question.speechText, question.speechLang || "de-DE", false);
-											},
-											className: "absolute top-3 right-3 w-8 h-8 rounded-xl bg-sky-500 text-white flex items-center justify-center shadow-[0_3px_0_#0284c7] cursor-pointer",
-											"aria-label": "Nghe từ",
-											children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Volume2, { className: "w-4 h-4" })
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CartoonIllustration, {
-											kind: question.illustration || "pen",
-											size: 106
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-											className: "font-display font-extrabold text-lg text-slate-900 dark:text-white text-center",
-											children: question.sourceSentence
-										})
-									]
-								}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "liquid-glass rounded-3xl p-5 sm:p-6 space-y-4",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-										className: "flex flex-wrap items-center gap-2.5 font-display text-lg sm:text-xl font-bold text-slate-900 dark:text-white leading-relaxed",
+							question.type === "typing" && (() => {
+								const isGermanTyping = Boolean(question.interactiveGerman || question.speechLang === "de-DE");
+								const prefix = question.sentencePrefix?.trim() || "";
+								const suffix = question.sentenceSuffix?.trim() || "";
+								const suffixIsPunctOnly = Boolean(suffix && /^[.,!?;:)\]]+$/.test(suffix));
+								return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "space-y-3.5 sm:space-y-4",
+									children: [question.visualVariant === "word_card_typing" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "max-w-[176px] sm:max-w-[220px] mx-auto liquid-glass rounded-2xl sm:rounded-3xl p-3.5 sm:p-5 border-2 border-slate-300/60 dark:border-white/15 flex flex-col items-center gap-2 sm:gap-3 relative",
 										children: [
-											question.sentencePrefix && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(GermanSentenceInteractive, { sentence: question.sentencePrefix }),
-											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
-												ref: typingInputRef,
-												type: "text",
-												value: typedAnswer,
-												disabled: status !== "idle",
-												onChange: (e) => setTypedAnswer(e.target.value),
-												onKeyDown: (e) => {
-													if (e.key === "Enter") {
-														e.preventDefault();
-														if (status === "idle" && canCheck) handleCheck();
-														else if (status !== "idle") handleNext();
-													}
+											status !== "idle" && (question.speechText || question.noteFreq) && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+												type: "button",
+												onClick: () => {
+													if (question.noteFreq) soundEngine.playMusicNote(question.noteFreq);
+													else if (question.speechText) soundEngine.speak(question.speechText, question.speechLang || "de-DE", false);
 												},
-												placeholder: question.typingPlaceholder || "Gõ đáp án của bạn...",
-												autoComplete: "off",
-												autoCapitalize: "none",
-												spellCheck: false,
-												className: `min-w-[170px] ${question.visualVariant === "word_card_typing" ? "w-full" : "flex-1 sm:flex-initial sm:w-60"} px-4 py-2.5 rounded-2xl border-2 font-display font-extrabold text-base sm:text-lg outline-none transition-all ${status === "correct" ? "bg-emerald-500/15 border-emerald-500 text-emerald-700 dark:text-emerald-300" : status === "wrong" ? "bg-rose-500/15 border-rose-500 text-rose-700 dark:text-rose-300" : "bg-white/85 dark:bg-slate-900/85 border-sky-400/70 focus:border-sky-500 focus:ring-3 focus:ring-sky-500/20 text-slate-900 dark:text-white"}`
+												className: "absolute top-2.5 right-2.5 w-8 h-8 rounded-xl bg-sky-500 text-white flex items-center justify-center shadow-[0_3px_0_#0284c7] cursor-pointer",
+												"aria-label": "Nghe từ",
+												children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Volume2, { className: "w-4 h-4" })
 											}),
-											question.sentenceSuffix && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(GermanSentenceInteractive, { sentence: question.sentenceSuffix })
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CartoonIllustration, {
+												kind: question.illustration || "pen",
+												size: 96,
+												className: "w-16 h-16 sm:w-[96px] sm:h-[96px]"
+											}),
+											status !== "idle" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+												className: "font-display font-extrabold text-base sm:text-lg text-slate-900 dark:text-white text-center",
+												children: question.sourceSentence
+											}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+												className: "text-[11px] font-semibold text-slate-500 dark:text-slate-400 text-center",
+												children: "Nhìn hình và gõ đáp án bên dưới"
+											})
 										]
 									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-										className: "pt-2 border-t border-slate-200/70 dark:border-white/10 flex flex-wrap items-center justify-between gap-2",
-										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-											className: "text-xs font-semibold text-slate-500 dark:text-slate-400",
-											children: "Chèn nhanh ký tự Đức:"
-										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-											className: "flex flex-wrap items-center gap-1.5",
-											children: GERMAN_KEYS.map((ch) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(motion.button, {
-												type: "button",
-												disabled: status !== "idle",
-												whileTap: status === "idle" ? {
-													y: 3,
-													scale: .94
-												} : void 0,
-												onClick: () => handleInsertGermanChar(ch),
-												className: "w-9 h-9 rounded-xl liquid-glass answer-3d font-display font-extrabold text-sm text-slate-800 dark:text-white flex items-center justify-center cursor-pointer disabled:opacity-50",
-												children: ch
-											}, ch))
+										className: "liquid-glass rounded-2xl sm:rounded-3xl p-4 sm:p-6 space-y-3.5 sm:space-y-4",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+											className: "flex flex-wrap items-center gap-y-2 font-display text-base sm:text-xl font-bold text-slate-900 dark:text-white leading-relaxed",
+											children: [
+												prefix && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+													className: prefix.endsWith("(") ? "mr-0.5" : "mr-2",
+													children: isGermanTyping ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(GermanSentenceInteractive, { sentence: prefix }) : prefix
+												}),
+												/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+													ref: typingInputRef,
+													type: "text",
+													value: typedAnswer,
+													disabled: status !== "idle",
+													onChange: (e) => setTypedAnswer(e.target.value),
+													onKeyDown: (e) => {
+														if (e.key === "Enter") {
+															e.preventDefault();
+															if (status === "idle" && canCheck) handleCheck();
+															else if (status !== "idle") handleNext();
+														}
+													},
+													placeholder: question.typingPlaceholder || "Gõ đáp án của bạn...",
+													autoComplete: "off",
+													autoCapitalize: "none",
+													spellCheck: false,
+													className: `min-w-[140px] ${question.visualVariant === "word_card_typing" || !prefix && !suffix ? "w-full" : "flex-1 sm:flex-initial sm:w-56"} px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-2xl border-2 font-display font-extrabold text-base sm:text-lg outline-none transition-all ${status === "correct" ? "bg-emerald-500/15 border-emerald-500 text-emerald-700 dark:text-emerald-300" : status === "wrong" ? "bg-rose-500/15 border-rose-500 text-rose-700 dark:text-rose-300" : "bg-white/85 dark:bg-slate-900/85 border-sky-400/70 focus:border-sky-500 focus:ring-3 focus:ring-sky-500/20 text-slate-900 dark:text-white"}`
+												}),
+												suffix && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+													className: suffixIsPunctOnly ? "ml-1" : "ml-2",
+													children: isGermanTyping && !suffixIsPunctOnly ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(GermanSentenceInteractive, { sentence: suffix }) : suffix
+												})
+											]
+										}), isGermanTyping && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+											className: "pt-2 border-t border-slate-200/70 dark:border-white/10 flex flex-wrap items-center justify-between gap-2",
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+												className: "text-xs font-semibold text-slate-500 dark:text-slate-400",
+												children: "Chèn nhanh ký tự Đức:"
+											}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+												className: "flex flex-wrap items-center gap-1.5",
+												children: GERMAN_KEYS.map((ch) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(motion.button, {
+													type: "button",
+													disabled: status !== "idle",
+													whileTap: status === "idle" ? {
+														y: 3,
+														scale: .94
+													} : void 0,
+													onClick: () => handleInsertGermanChar(ch),
+													className: "w-9 h-9 rounded-xl liquid-glass answer-3d font-display font-extrabold text-sm text-slate-800 dark:text-white flex items-center justify-center cursor-pointer disabled:opacity-50",
+													children: ch
+												}, ch))
+											})]
 										})]
 									})]
-								})]
-							}),
+								});
+							})(),
 							question.type === "match" && shuffledLeftPairs.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 								className: "grid grid-cols-2 gap-3.5",
 								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
@@ -94588,7 +95266,7 @@ var LessonModal = ({ title, isJumpTest = false, lessonNumber = 1, totalLessons =
 				})
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("footer", {
-				className: `p-4 sm:p-6 border-t transition-colors ${status === "correct" ? "bg-emerald-500/20 backdrop-blur-md border-emerald-400/40" : status === "wrong" ? "bg-rose-500/20 backdrop-blur-md border-rose-400/40" : "liquid-glass border-white/60 dark:border-white/10"}`,
+				className: `p-3 sm:p-6 border-t transition-colors ${status === "correct" ? "bg-emerald-500/20 backdrop-blur-md border-emerald-400/40" : status === "wrong" ? "bg-rose-500/20 backdrop-blur-md border-rose-400/40" : "liquid-glass border-white/60 dark:border-white/10"}`,
 				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 					className: "max-w-2xl mx-auto flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3",
 					children: status === "idle" ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
@@ -94843,14 +95521,19 @@ function App() {
 			setFriendLinks([]);
 			return;
 		}
-		const unsubLinks = subscribeMyFriendLinks(authUser.uid, (links) => setFriendLinks(links), () => {});
+		const unsubLinks = subscribeMyFriendLinks(authUser.uid, (links) => setFriendLinks(links), (err) => {
+			showToast(formatFirestoreActionError(err, "Không thể tải danh sách bạn bè từ Firebase."));
+		});
 		return () => unsubLinks();
-	}, [authUser]);
+	}, [authUser, showToast]);
 	const serializedPetEquipped = JSON.stringify(user.pet.equipped || {});
 	(0, import_react$1.useEffect)(() => {
 		if (!authUser) return;
 		const timer = setTimeout(() => {
-			syncUserProfilesToFirestore(authUser, user).catch(() => {});
+			syncUserProfilesToFirestore(authUser, user).catch((err) => {
+				const msg = formatFirestoreActionError(err, "");
+				if (msg && !msg.includes("mạng")) showToast(msg);
+			});
 		}, 450);
 		return () => clearTimeout(timer);
 	}, [
@@ -95345,28 +96028,35 @@ function App() {
 						try {
 							const signedUser = await loginWithUsernamePassword(username, password);
 							const [cloudPublic, cloudPrivate] = await Promise.all([getPublicProfileByUid(signedUser.uid).catch(() => null), getPrivateUserSummary(signedUser.uid).catch(() => null)]);
-							if (cloudPublic || cloudPrivate) setUser((prev) => ({
-								...prev,
-								userName: (cloudPublic?.displayName || cloudPrivate?.displayName || username).slice(0, 24),
-								xp: Math.max(prev.xp, cloudPrivate?.xp ?? cloudPublic?.xp ?? 0),
-								gems: Math.max(prev.gems, cloudPrivate?.gems ?? 0),
-								streak: Math.max(prev.streak, cloudPrivate?.streak ?? cloudPublic?.streak ?? 0),
-								lastActiveDate: prev.lastActiveDate || cloudPrivate?.lastActiveDate || cloudPublic?.lastActiveDate || "",
-								wordsLearnedCount: Math.max(prev.wordsLearnedCount, cloudPublic?.wordsLearnedCount ?? 0),
-								completedLessonsCount: Math.max(prev.completedLessonsCount, cloudPublic?.completedLessonsCount ?? 0),
-								perfectLessonsCount: Math.max(prev.perfectLessonsCount, cloudPublic?.perfectLessonsCount ?? 0),
-								unitJumpsCount: Math.max(prev.unitJumpsCount, cloudPublic?.unitJumpsCount ?? 0),
-								pet: cloudPublic ? {
-									...prev.pet,
-									species: cloudPublic.petSpecies || prev.pet.species,
-									name: cloudPublic.petName || prev.pet.name,
-									equipped: cloudPublic.petEquipped && Object.keys(cloudPublic.petEquipped).length > 0 ? cloudPublic.petEquipped : prev.pet.equipped
-								} : prev.pet
-							}));
-							else setUser((prev) => ({
-								...prev,
-								userName: username.trim().slice(0, 24)
-							}));
+							if (cloudPublic || cloudPrivate) {
+								const mergedState = {
+									...user,
+									userName: (cloudPublic?.displayName || cloudPrivate?.displayName || username).slice(0, 24),
+									xp: Math.max(user.xp, cloudPrivate?.xp ?? cloudPublic?.xp ?? 0),
+									gems: Math.max(user.gems, cloudPrivate?.gems ?? 0),
+									streak: Math.max(user.streak, cloudPrivate?.streak ?? cloudPublic?.streak ?? 0),
+									lastActiveDate: user.lastActiveDate || cloudPrivate?.lastActiveDate || cloudPublic?.lastActiveDate || "",
+									wordsLearnedCount: Math.max(user.wordsLearnedCount, cloudPublic?.wordsLearnedCount ?? 0),
+									completedLessonsCount: Math.max(user.completedLessonsCount, cloudPublic?.completedLessonsCount ?? 0),
+									perfectLessonsCount: Math.max(user.perfectLessonsCount, cloudPublic?.perfectLessonsCount ?? 0),
+									unitJumpsCount: Math.max(user.unitJumpsCount, cloudPublic?.unitJumpsCount ?? 0),
+									pet: cloudPublic ? {
+										...user.pet,
+										species: cloudPublic.petSpecies || user.pet.species,
+										name: cloudPublic.petName || user.pet.name,
+										equipped: cloudPublic.petEquipped && Object.keys(cloudPublic.petEquipped).length > 0 ? cloudPublic.petEquipped : user.pet.equipped
+									} : user.pet
+								};
+								setUser(mergedState);
+								await syncUserProfilesToFirestore(signedUser, mergedState).catch(() => {});
+							} else {
+								const nextState = {
+									...user,
+									userName: username.trim().slice(0, 24)
+								};
+								setUser(nextState);
+								await syncUserProfilesToFirestore(signedUser, nextState).catch(() => {});
+							}
 							soundEngine.playFanfare();
 							showToast(`Đăng nhập thành công! Chào ${username}!`);
 						} catch (err) {
