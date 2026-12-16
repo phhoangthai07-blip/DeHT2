@@ -195,7 +195,6 @@
     --color-white: #fff;
     --spacing: .25rem;
     --container-xs: 20rem;
-    --container-sm: 24rem;
     --container-md: 28rem;
     --container-lg: 32rem;
     --container-xl: 36rem;
@@ -226,7 +225,6 @@
     --tracking-wide: .025em;
     --tracking-wider: .05em;
     --leading-tight: 1.25;
-    --leading-snug: 1.375;
     --leading-relaxed: 1.625;
     --radius-sm: .25rem;
     --radius-md: .375rem;
@@ -602,10 +600,6 @@
     top: 50%;
   }
 
-  .top-2 {
-    top: calc(var(--spacing) * 2);
-  }
-
   .top-2\.5 {
     top: calc(var(--spacing) * 2.5);
   }
@@ -616,10 +610,6 @@
 
   .top-20 {
     top: calc(var(--spacing) * 20);
-  }
-
-  .top-\[4\.5rem\] {
-    top: 4.5rem;
   }
 
   .top-\[44px\] {
@@ -654,10 +644,6 @@
     right: 0;
   }
 
-  .right-2 {
-    right: calc(var(--spacing) * 2);
-  }
-
   .right-2\.5 {
     right: calc(var(--spacing) * 2.5);
   }
@@ -674,10 +660,6 @@
     right: calc(var(--spacing) * 8);
   }
 
-  .-bottom-1 {
-    bottom: calc(var(--spacing) * -1);
-  }
-
   .-bottom-1\.5 {
     bottom: calc(var(--spacing) * -1.5);
   }
@@ -688,10 +670,6 @@
 
   .bottom-full {
     bottom: 100%;
-  }
-
-  .-left-1 {
-    left: calc(var(--spacing) * -1);
   }
 
   .-left-1\.5 {
@@ -708,10 +686,6 @@
 
   .left-1\/2 {
     left: 50%;
-  }
-
-  .left-3 {
-    left: calc(var(--spacing) * 3);
   }
 
   .left-3\.5 {
@@ -788,10 +762,6 @@
     }
   }
 
-  .mx-0 {
-    margin-inline: 0;
-  }
-
   .mx-0\.5 {
     margin-inline: calc(var(--spacing) * .5);
   }
@@ -840,20 +810,12 @@
     margin-top: calc(var(--spacing) * 3);
   }
 
-  .mr-0 {
-    margin-right: 0;
-  }
-
   .mr-0\.5 {
     margin-right: calc(var(--spacing) * .5);
   }
 
   .mr-2 {
     margin-right: calc(var(--spacing) * 2);
-  }
-
-  .mb-1 {
-    margin-bottom: var(--spacing);
   }
 
   .mb-1\.5 {
@@ -971,10 +933,6 @@
     height: calc(var(--spacing) * 10);
   }
 
-  .h-11 {
-    height: calc(var(--spacing) * 11);
-  }
-
   .h-12 {
     height: calc(var(--spacing) * 12);
   }
@@ -1039,14 +997,6 @@
     max-height: calc(100vh - 7rem);
   }
 
-  .min-h-\[34px\] {
-    min-height: 34px;
-  }
-
-  .min-h-\[36px\] {
-    min-height: 36px;
-  }
-
   .min-h-\[38px\] {
     min-height: 38px;
   }
@@ -1071,6 +1021,10 @@
     min-height: 58px;
   }
 
+  .min-h-\[76px\] {
+    min-height: 76px;
+  }
+
   .min-h-\[96px\] {
     min-height: 96px;
   }
@@ -1081,6 +1035,10 @@
 
   .min-h-\[112px\] {
     min-height: 112px;
+  }
+
+  .min-h-\[146px\] {
+    min-height: 146px;
   }
 
   .min-h-\[300px\] {
@@ -1137,10 +1095,6 @@
 
   .w-10 {
     width: calc(var(--spacing) * 10);
-  }
-
-  .w-11 {
-    width: calc(var(--spacing) * 11);
   }
 
   .w-12 {
@@ -1211,10 +1165,6 @@
     max-width: var(--container-6xl);
   }
 
-  .max-w-\[140px\] {
-    max-width: 140px;
-  }
-
   .max-w-\[176px\] {
     max-width: 176px;
   }
@@ -1229,10 +1179,6 @@
 
   .max-w-md {
     max-width: var(--container-md);
-  }
-
-  .max-w-sm {
-    max-width: var(--container-sm);
   }
 
   .max-w-xl {
@@ -1263,11 +1209,15 @@
     min-width: 140px;
   }
 
+  .min-w-\[170px\] {
+    min-width: 170px;
+  }
+
   .flex-1 {
     flex: 1;
   }
 
-  .flex-shrink, .shrink {
+  .flex-shrink {
     flex-shrink: 1;
   }
 
@@ -1275,7 +1225,7 @@
     flex-shrink: 0;
   }
 
-  .flex-grow, .grow {
+  .grow {
     flex-grow: 1;
   }
 
@@ -1290,11 +1240,6 @@
 
   .-translate-x-1\/2 {
     --tw-translate-x: calc(calc(1 / 2 * 100%) * -1);
-    translate: var(--tw-translate-x) var(--tw-translate-y);
-  }
-
-  .-translate-y-1 {
-    --tw-translate-y: calc(var(--spacing) * -1);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
 
@@ -1471,11 +1416,6 @@
     gap: calc(var(--spacing) * 7);
   }
 
-  :where(.space-y-0 > :not(:last-child)) {
-    --tw-space-y-reverse: 0;
-    margin-block: 0;
-  }
-
   :where(.space-y-0\.5 > :not(:last-child)) {
     --tw-space-y-reverse: 0;
     margin-block-start: calc(calc(var(--spacing) * .5) * var(--tw-space-y-reverse));
@@ -1554,14 +1494,6 @@
 
   .gap-x-1\.5 {
     column-gap: calc(var(--spacing) * 1.5);
-  }
-
-  .gap-x-2 {
-    column-gap: calc(var(--spacing) * 2);
-  }
-
-  .gap-y-0\.5 {
-    row-gap: calc(var(--spacing) * .5);
   }
 
   .gap-y-1 {
@@ -1840,10 +1772,6 @@
 
   .border-emerald-500 {
     border-color: var(--color-emerald-500);
-  }
-
-  .border-pink-400 {
-    border-color: var(--color-pink-400);
   }
 
   .border-pink-400\/50 {
@@ -2232,10 +2160,6 @@
     }
   }
 
-  .bg-red-500 {
-    background-color: var(--color-red-500);
-  }
-
   .bg-red-500\/10 {
     background-color: #fb2c361a;
   }
@@ -2304,10 +2228,6 @@
     }
   }
 
-  .bg-sky-400 {
-    background-color: var(--color-sky-400);
-  }
-
   .bg-sky-400\/75 {
     background-color: #00bcfebf;
   }
@@ -2320,16 +2240,6 @@
 
   .bg-sky-500 {
     background-color: var(--color-sky-500);
-  }
-
-  .bg-sky-500\/12 {
-    background-color: #00a5ef1f;
-  }
-
-  @supports (color: color-mix(in lab, red, red)) {
-    .bg-sky-500\/12 {
-      background-color: color-mix(in oklab, var(--color-sky-500) 12%, transparent);
-    }
   }
 
   .bg-sky-500\/15 {
@@ -2410,10 +2320,6 @@
     }
   }
 
-  .bg-slate-800 {
-    background-color: var(--color-slate-800);
-  }
-
   .bg-slate-800\/85 {
     background-color: #1d293dd9;
   }
@@ -2435,6 +2341,16 @@
   @supports (color: color-mix(in lab, red, red)) {
     .bg-slate-900\/5 {
       background-color: color-mix(in oklab, var(--color-slate-900) 5%, transparent);
+    }
+  }
+
+  .bg-slate-900\/10 {
+    background-color: #0f172b1a;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .bg-slate-900\/10 {
+      background-color: color-mix(in oklab, var(--color-slate-900) 10%, transparent);
     }
   }
 
@@ -2721,11 +2637,6 @@
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
-  .from-emerald-100 {
-    --tw-gradient-from: var(--color-emerald-100);
-    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
-  }
-
   .from-emerald-100\/65 {
     --tw-gradient-from: #d0fae5a6;
   }
@@ -2799,6 +2710,20 @@
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
+  .from-sky-100\/70 {
+    --tw-gradient-from: #dff2feb3;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .from-sky-100\/70 {
+      --tw-gradient-from: color-mix(in oklab, var(--color-sky-100) 70%, transparent);
+    }
+  }
+
+  .from-sky-100\/70 {
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+
   .from-sky-100\/80 {
     --tw-gradient-from: #dff2fecc;
   }
@@ -2818,6 +2743,20 @@
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
+  .from-sky-400\/30 {
+    --tw-gradient-from: #00bcfe4d;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .from-sky-400\/30 {
+      --tw-gradient-from: color-mix(in oklab, var(--color-sky-400) 30%, transparent);
+    }
+  }
+
+  .from-sky-400\/30 {
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+
   .from-sky-500 {
     --tw-gradient-from: var(--color-sky-500);
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
@@ -2834,11 +2773,6 @@
   }
 
   .from-sky-500\/12 {
-    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
-  }
-
-  .from-slate-950 {
-    --tw-gradient-from: var(--color-slate-950);
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
@@ -2897,12 +2831,6 @@
 
   .via-amber-500 {
     --tw-gradient-via: var(--color-amber-500);
-    --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
-    --tw-gradient-stops: var(--tw-gradient-via-stops);
-  }
-
-  .via-emerald-500 {
-    --tw-gradient-via: var(--color-emerald-500);
     --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
     --tw-gradient-stops: var(--tw-gradient-via-stops);
   }
@@ -3021,12 +2949,6 @@
     --tw-gradient-stops: var(--tw-gradient-via-stops);
   }
 
-  .via-slate-950 {
-    --tw-gradient-via: var(--color-slate-950);
-    --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
-    --tw-gradient-stops: var(--tw-gradient-via-stops);
-  }
-
   .via-slate-950\/15 {
     --tw-gradient-via: #02061826;
   }
@@ -3050,6 +2972,21 @@
 
   .via-white {
     --tw-gradient-via: var(--color-white);
+    --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
+    --tw-gradient-stops: var(--tw-gradient-via-stops);
+  }
+
+  .via-white\/55 {
+    --tw-gradient-via: #ffffff8c;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .via-white\/55 {
+      --tw-gradient-via: color-mix(in oklab, var(--color-white) 55%, transparent);
+    }
+  }
+
+  .via-white\/55 {
     --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
     --tw-gradient-stops: var(--tw-gradient-via-stops);
   }
@@ -3129,6 +3066,20 @@
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
+  .to-emerald-100\/50 {
+    --tw-gradient-to: #d0fae580;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .to-emerald-100\/50 {
+      --tw-gradient-to: color-mix(in oklab, var(--color-emerald-100) 50%, transparent);
+    }
+  }
+
+  .to-emerald-100\/50 {
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+
   .to-emerald-100\/70 {
     --tw-gradient-to: #d0fae5b3;
   }
@@ -3145,6 +3096,20 @@
 
   .to-emerald-400 {
     --tw-gradient-to: var(--color-emerald-400);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+
+  .to-emerald-400\/30 {
+    --tw-gradient-to: #00d2944d;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .to-emerald-400\/30 {
+      --tw-gradient-to: color-mix(in oklab, var(--color-emerald-400) 30%, transparent);
+    }
+  }
+
+  .to-emerald-400\/30 {
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
@@ -3200,11 +3165,6 @@
 
   .to-purple-600 {
     --tw-gradient-to: var(--color-purple-600);
-    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
-  }
-
-  .to-red-100 {
-    --tw-gradient-to: var(--color-red-100);
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
@@ -3587,16 +3547,8 @@
     padding-top: calc(var(--spacing) * 9);
   }
 
-  .pr-3 {
-    padding-right: calc(var(--spacing) * 3);
-  }
-
   .pr-3\.5 {
     padding-right: calc(var(--spacing) * 3.5);
-  }
-
-  .pb-0 {
-    padding-bottom: 0;
   }
 
   .pb-0\.5 {
@@ -3625,10 +3577,6 @@
 
   .pb-28 {
     padding-bottom: calc(var(--spacing) * 28);
-  }
-
-  .pb-32 {
-    padding-bottom: calc(var(--spacing) * 32);
   }
 
   .pl-3 {
@@ -3698,11 +3646,6 @@
     line-height: var(--leading-relaxed);
   }
 
-  .leading-snug {
-    --tw-leading: var(--leading-snug);
-    line-height: var(--leading-snug);
-  }
-
   .leading-tight {
     --tw-leading: var(--leading-tight);
     line-height: var(--leading-tight);
@@ -3749,14 +3692,6 @@
 
   .text-wrap {
     text-wrap: wrap;
-  }
-
-  .break-words {
-    overflow-wrap: break-word;
-  }
-
-  .whitespace-normal {
-    white-space: normal;
   }
 
   .whitespace-nowrap {
@@ -4190,8 +4125,18 @@
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
 
+  .shadow-\[0_6px_0_\#0369a1\] {
+    --tw-shadow: 0 6px 0 var(--tw-shadow-color, #0369a1);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+
   .shadow-\[0_6px_0_\#991b1b\] {
     --tw-shadow: 0 6px 0 var(--tw-shadow-color, #991b1b);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+
+  .shadow-\[0_6px_0_\#047857\] {
+    --tw-shadow: 0 6px 0 var(--tw-shadow-color, #047857);
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
 
@@ -4379,6 +4324,10 @@
     filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
   }
 
+  .filter\! {
+    filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, ) !important;
+  }
+
   .backdrop-blur-md {
     --tw-backdrop-blur: blur(var(--blur-md));
     -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
@@ -4482,12 +4431,28 @@
     background-color: var(--color-red-200);
   }
 
+  .selection\:bg-sky-200 ::selection {
+    background-color: var(--color-sky-200);
+  }
+
+  .selection\:bg-sky-200::selection {
+    background-color: var(--color-sky-200);
+  }
+
   .selection\:text-red-950 ::selection {
     color: var(--color-red-950);
   }
 
   .selection\:text-red-950::selection {
     color: var(--color-red-950);
+  }
+
+  .selection\:text-sky-950 ::selection {
+    color: var(--color-sky-950);
+  }
+
+  .selection\:text-sky-950::selection {
+    color: var(--color-sky-950);
   }
 
   @media (hover: hover) {
@@ -4765,6 +4730,10 @@
     outline-color: var(--color-red-500);
   }
 
+  .focus-visible\:outline-sky-500:focus-visible {
+    outline-color: var(--color-sky-500);
+  }
+
   .active\:translate-y-\[2px\]:active {
     --tw-translate-y: 2px;
     translate: var(--tw-translate-x) var(--tw-translate-y);
@@ -4851,22 +4820,6 @@
       display: inline-flex;
     }
 
-    .sm\:h-4 {
-      height: calc(var(--spacing) * 4);
-    }
-
-    .sm\:h-5 {
-      height: calc(var(--spacing) * 5);
-    }
-
-    .sm\:h-6 {
-      height: calc(var(--spacing) * 6);
-    }
-
-    .sm\:h-14 {
-      height: calc(var(--spacing) * 14);
-    }
-
     .sm\:h-44 {
       height: calc(var(--spacing) * 44);
     }
@@ -4887,32 +4840,12 @@
       height: 104px;
     }
 
-    .sm\:min-h-\[38px\] {
-      min-height: 38px;
-    }
-
-    .sm\:min-h-\[40px\] {
-      min-height: 40px;
-    }
-
     .sm\:min-h-\[148px\] {
       min-height: 148px;
     }
 
     .sm\:min-h-\[172px\] {
       min-height: 172px;
-    }
-
-    .sm\:w-4 {
-      width: calc(var(--spacing) * 4);
-    }
-
-    .sm\:w-5 {
-      width: calc(var(--spacing) * 5);
-    }
-
-    .sm\:w-8 {
-      width: calc(var(--spacing) * 8);
     }
 
     .sm\:w-44 {
@@ -4925,6 +4858,10 @@
 
     .sm\:w-56 {
       width: calc(var(--spacing) * 56);
+    }
+
+    .sm\:w-60 {
+      width: calc(var(--spacing) * 60);
     }
 
     .sm\:w-\[88px\] {
@@ -4959,6 +4896,10 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
+    .sm\:grid-cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
     .sm\:grid-cols-6 {
       grid-template-columns: repeat(6, minmax(0, 1fr));
     }
@@ -4985,10 +4926,6 @@
 
     .sm\:gap-1 {
       gap: var(--spacing);
-    }
-
-    .sm\:gap-1\.5 {
-      gap: calc(var(--spacing) * 1.5);
     }
 
     .sm\:gap-2 {
@@ -5047,14 +4984,6 @@
       padding: calc(var(--spacing) * 8);
     }
 
-    .sm\:px-2 {
-      padding-inline: calc(var(--spacing) * 2);
-    }
-
-    .sm\:px-2\.5 {
-      padding-inline: calc(var(--spacing) * 2.5);
-    }
-
     .sm\:px-3 {
       padding-inline: calc(var(--spacing) * 3);
     }
@@ -5083,20 +5012,12 @@
       padding-block: var(--spacing);
     }
 
-    .sm\:py-1\.5 {
-      padding-block: calc(var(--spacing) * 1.5);
-    }
-
     .sm\:py-2\.5 {
       padding-block: calc(var(--spacing) * 2.5);
     }
 
     .sm\:py-4 {
       padding-block: calc(var(--spacing) * 4);
-    }
-
-    .sm\:pt-2\.5 {
-      padding-top: calc(var(--spacing) * 2.5);
     }
 
     .sm\:pt-4 {
@@ -5219,10 +5140,6 @@
     :where(.dark\:divide-slate-700\/50:where(.dark, .dark *) > :not(:last-child)) {
       border-color: color-mix(in oklab, var(--color-slate-700) 50%, transparent);
     }
-  }
-
-  .dark\:border-slate-600:where(.dark, .dark *) {
-    border-color: var(--color-slate-600);
   }
 
   .dark\:border-slate-600\/50:where(.dark, .dark *) {
@@ -5419,6 +5336,16 @@
     }
   }
 
+  .dark\:bg-slate-900\/45:where(.dark, .dark *) {
+    background-color: #0f172b73;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .dark\:bg-slate-900\/45:where(.dark, .dark *) {
+      background-color: color-mix(in oklab, var(--color-slate-900) 45%, transparent);
+    }
+  }
+
   .dark\:bg-slate-900\/50:where(.dark, .dark *) {
     background-color: #0f172b80;
   }
@@ -5511,6 +5438,20 @@
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
+  .dark\:from-slate-800\/65:where(.dark, .dark *) {
+    --tw-gradient-from: #1d293da6;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .dark\:from-slate-800\/65:where(.dark, .dark *) {
+      --tw-gradient-from: color-mix(in oklab, var(--color-slate-800) 65%, transparent);
+    }
+  }
+
+  .dark\:from-slate-800\/65:where(.dark, .dark *) {
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+
   .dark\:from-slate-800\/80:where(.dark, .dark *) {
     --tw-gradient-from: #1d293dcc;
   }
@@ -5544,6 +5485,20 @@
   .dark\:via-slate-900\/55:where(.dark, .dark *) {
     --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
     --tw-gradient-stops: var(--tw-gradient-via-stops);
+  }
+
+  .dark\:to-indigo-950\/55:where(.dark, .dark *) {
+    --tw-gradient-to: #1e1a4d8c;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .dark\:to-indigo-950\/55:where(.dark, .dark *) {
+      --tw-gradient-to: color-mix(in oklab, var(--color-indigo-950) 55%, transparent);
+    }
+  }
+
+  .dark\:to-indigo-950\/55:where(.dark, .dark *) {
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
   .dark\:to-indigo-950\/60:where(.dark, .dark *) {
@@ -47708,11 +47663,11 @@ var TopStatusBar = ({ user, unlimitedHeartsActive, doubleXpActive, onSelectCours
 	}, []);
 	const courseList = Object.values(COURSES);
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("header", {
-		className: "sticky top-0 z-40 px-2.5 sm:px-6 pt-2 sm:pt-2.5 pb-1.5",
+		className: "sticky top-0 z-40 px-3 sm:px-6 pt-2.5 pb-1.5",
 		children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-			className: "max-w-6xl mx-auto liquid-glass rounded-2xl px-2.5 sm:px-5 h-13 sm:h-14 flex items-center justify-between gap-1.5 sm:gap-4",
+			className: "max-w-6xl mx-auto liquid-glass rounded-2xl px-3 sm:px-5 h-14 flex items-center justify-between gap-2 sm:gap-4",
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "relative min-w-0 shrink",
+				className: "relative",
 				ref: dropdownRef,
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 					type: "button",
@@ -47720,11 +47675,11 @@ var TopStatusBar = ({ user, unlimitedHeartsActive, doubleXpActive, onSelectCours
 						soundEngine.playPop(40);
 						setMenuOpen((v) => !v);
 					},
-					className: "flex items-center gap-1.5 sm:gap-2 min-h-[38px] sm:min-h-[40px] px-1.5 sm:px-2.5 py-1 sm:py-1.5 rounded-xl hover:bg-white/60 dark:hover:bg-slate-800/60 transition-colors cursor-pointer whitespace-nowrap max-w-full",
+					className: "flex items-center gap-2 min-h-[40px] px-2.5 py-1.5 rounded-xl hover:bg-white/60 dark:hover:bg-slate-800/60 transition-colors cursor-pointer whitespace-nowrap shrink-0",
 					"aria-label": "Chọn môn học",
 					children: [
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-							className: "w-7 h-5 sm:w-8 sm:h-6 rounded-md flex items-center justify-center text-[11px] sm:text-xs font-extrabold text-white shadow-sm shrink-0",
+							className: "w-8 h-6 rounded-md flex items-center justify-center text-xs font-extrabold text-white shadow-sm",
 							style: { backgroundColor: activeCourse.accentColor },
 							children: activeCourse.flagLabel
 						}),
@@ -47733,13 +47688,10 @@ var TopStatusBar = ({ user, unlimitedHeartsActive, doubleXpActive, onSelectCours
 							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Snowflake, { className: "w-3.5 h-3.5 text-red-500" }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: ["CoperDE · ", activeCourse.shortName] })]
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
-							className: "font-display font-bold text-xs text-slate-900 dark:text-slate-100 sm:hidden inline-flex items-center gap-1 truncate",
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Snowflake, { className: "w-3 h-3 text-red-500 shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-								className: "truncate",
-								children: "CoperDE"
-							})]
+							className: "font-display font-bold text-sm text-slate-900 dark:text-slate-100 sm:hidden inline-flex items-center gap-1",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Snowflake, { className: "w-3.5 h-3.5 text-red-500" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "CoperDE" })]
 						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChevronDown, { className: `w-3.5 h-3.5 sm:w-4 sm:h-4 text-slate-500 transition-transform shrink-0 ${menuOpen ? "rotate-180" : ""}` })
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChevronDown, { className: `w-4 h-4 text-slate-500 transition-transform ${menuOpen ? "rotate-180" : ""}` })
 					]
 				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(AnimatePresence, { children: menuOpen && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(motion.div, {
 					initial: {
@@ -47784,12 +47736,12 @@ var TopStatusBar = ({ user, unlimitedHeartsActive, doubleXpActive, onSelectCours
 					})]
 				}) })]
 			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "flex items-center gap-1 sm:gap-4 shrink-0",
+				className: "flex items-center gap-2 sm:gap-4",
 				children: [
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						className: "flex items-center gap-0.5 sm:gap-1 text-xs sm:text-sm font-bold text-orange-600 dark:text-orange-400 font-mono-num whitespace-nowrap shrink-0",
+						className: "flex items-center gap-1 text-sm font-bold text-orange-600 dark:text-orange-400 font-mono-num whitespace-nowrap",
 						title: "Chuỗi ngày học liên tục",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Flame, { className: "w-4 h-4 sm:w-5 sm:h-5 fill-orange-500 text-orange-500 shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: user.streak })]
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Flame, { className: "w-5 h-5 fill-orange-500 text-orange-500" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: user.streak })]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 						className: "hidden sm:flex items-center gap-1 text-sm font-bold text-amber-600 dark:text-amber-400 font-mono-num whitespace-nowrap",
@@ -47809,9 +47761,9 @@ var TopStatusBar = ({ user, unlimitedHeartsActive, doubleXpActive, onSelectCours
 							soundEngine.playDroplet();
 							onOpenShop();
 						},
-						className: "flex items-center gap-1 min-h-[36px] sm:min-h-[38px] px-1.5 sm:px-2 py-1 rounded-xl hover:bg-sky-500/10 text-xs sm:text-sm font-bold text-sky-600 dark:text-sky-400 font-mono-num whitespace-nowrap cursor-pointer shrink-0",
+						className: "flex items-center gap-1 min-h-[38px] px-2 py-1 rounded-xl hover:bg-sky-500/10 text-sm font-bold text-sky-600 dark:text-sky-400 font-mono-num whitespace-nowrap cursor-pointer",
 						title: "Kim cương CoperDE (Mở Cửa hàng)",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Gem, { className: "w-3.5 h-3.5 sm:w-4 sm:h-4 fill-sky-400 text-sky-500 shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [user.gems, " KC"] })]
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Gem, { className: "w-4 h-4 fill-sky-400 text-sky-500" }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [user.gems, " KC"] })]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 						type: "button",
@@ -47819,10 +47771,10 @@ var TopStatusBar = ({ user, unlimitedHeartsActive, doubleXpActive, onSelectCours
 							soundEngine.playPop();
 							onOpenHeartsModal();
 						},
-						className: `flex items-center gap-1 sm:gap-1.5 min-h-[36px] sm:min-h-[38px] px-2 sm:px-2.5 py-1 rounded-xl transition-colors cursor-pointer font-mono-num whitespace-nowrap shrink-0 ${unlimitedHeartsActive ? "hover:bg-violet-500/15 bg-violet-500/10" : "hover:bg-rose-500/10"}`,
+						className: `flex items-center gap-1.5 min-h-[38px] px-2.5 py-1 rounded-xl transition-colors cursor-pointer font-mono-num whitespace-nowrap ${unlimitedHeartsActive ? "hover:bg-violet-500/15 bg-violet-500/10" : "hover:bg-rose-500/10"}`,
 						title: unlimitedHeartsActive ? "Trái Tim Vô Hạn Tím" : "Tim & Năng lượng học tập",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Heart, { className: `w-4 h-4 sm:w-5 sm:h-5 transition-all shrink-0 ${unlimitedHeartsActive ? "fill-violet-500 text-violet-500 drop-shadow-[0_0_6px_rgba(139,92,246,0.55)]" : "fill-rose-500 text-rose-500"}` }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-							className: `text-xs sm:text-sm font-extrabold ${unlimitedHeartsActive ? "text-violet-600 dark:text-violet-400" : "text-rose-600 dark:text-rose-400"}`,
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Heart, { className: `w-5 h-5 transition-all ${unlimitedHeartsActive ? "fill-violet-500 text-violet-500 drop-shadow-[0_0_6px_rgba(139,92,246,0.55)]" : "fill-rose-500 text-rose-500"}` }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+							className: `text-sm font-extrabold ${unlimitedHeartsActive ? "text-violet-600 dark:text-violet-400" : "text-rose-600 dark:text-rose-400"}`,
 							children: unlimitedHeartsActive ? "∞" : `${user.hearts}/${user.maxHearts}`
 						})]
 					}),
@@ -91106,12 +91058,7 @@ async function signOutFirebase() {
 	await signOut(auth);
 }
 function sanitizeDisplayName(raw, fallback = "Học viên CoperDE") {
-	return (raw || "").trim().slice(0, 40) || fallback;
-}
-function safeInt(raw, max = 1e7) {
-	const n = Number(raw);
-	if (!Number.isFinite(n)) return 0;
-	return Math.min(max, Math.max(0, Math.floor(n)));
+	return raw.trim().slice(0, 40) || fallback;
 }
 function makeAvatarColor(uid) {
 	const palette = [
@@ -91150,26 +91097,23 @@ async function syncUserProfilesToFirestore(authUser, userState) {
 	const accountUsername = normalizeUsername(extractUsernameFromAuth(authUser));
 	const displayName = sanitizeDisplayName(userState.userName === "Học viên CoperDE" && accountUsername ? accountUsername : userState.userName || authUser.displayName || accountUsername || "Học viên CoperDE");
 	const handle = `@${(accountUsername || displayName.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9._-]+/g, "").slice(0, 22) || authUser.uid.slice(0, 8)).slice(0, 24)}`;
-	const petSpecies = userState.pet.species === "fox" || userState.pet.species === "bear" || userState.pet.species === "owl" ? userState.pet.species : "fox";
-	const safeStreak = safeInt(userState.streak, 1e5);
-	const safeStage = Math.min(5, Math.max(1, getPetStage(safeStreak)));
 	const publicPayload = {
 		uid: authUser.uid,
 		displayName,
-		displayNameLower: displayName.toLowerCase().slice(0, 40) || "hocvien",
+		displayNameLower: displayName.toLowerCase(),
 		handle,
-		xp: safeInt(userState.xp),
-		streak: safeStreak,
+		xp: Math.max(0, Math.floor(userState.xp)),
+		streak: Math.max(0, Math.floor(userState.streak)),
 		lastActiveDate: (userState.lastActiveDate || "").slice(0, 20),
 		avatarColor: makeAvatarColor(authUser.uid),
-		petSpecies,
-		petStage: safeStage,
+		petSpecies: userState.pet.species,
+		petStage: getPetStage(userState.streak),
 		petName: sanitizeDisplayName(userState.pet.name || "Coper", "Coper").slice(0, 30),
 		petEquipped: sanitizePetEquipped(userState.pet.equipped),
-		wordsLearnedCount: safeInt(userState.wordsLearnedCount),
-		completedLessonsCount: safeInt(userState.completedLessonsCount),
-		perfectLessonsCount: safeInt(userState.perfectLessonsCount),
-		unitJumpsCount: safeInt(userState.unitJumpsCount),
+		wordsLearnedCount: Math.max(0, Math.floor(userState.wordsLearnedCount || 0)),
+		completedLessonsCount: Math.max(0, Math.floor(userState.completedLessonsCount || 0)),
+		perfectLessonsCount: Math.max(0, Math.floor(userState.perfectLessonsCount || 0)),
+		unitJumpsCount: Math.max(0, Math.floor(userState.unitJumpsCount || 0)),
 		updatedAt: serverTimestamp()
 	};
 	if (accountUsername.length >= 1 && accountUsername.length <= 30) publicPayload.username = accountUsername;
@@ -91295,12 +91239,12 @@ async function sendFriendInvite(myProfile, target, includeDuoInvite = false) {
 			participants: [myProfile.uid, target.uid].sort(),
 			fromUid: myProfile.uid,
 			fromName: sanitizeDisplayName(myProfile.displayName),
-			fromStreak: safeInt(myProfile.streak, 1e5),
-			fromXp: safeInt(myProfile.xp),
+			fromStreak: Math.max(0, Math.floor(myProfile.streak)),
+			fromXp: Math.max(0, Math.floor(myProfile.xp)),
 			toUid: target.uid,
 			toName: sanitizeDisplayName(target.displayName),
-			toStreak: safeInt(target.streak, 1e5),
-			toXp: safeInt(target.xp),
+			toStreak: Math.max(0, Math.floor(target.streak)),
+			toXp: Math.max(0, Math.floor(target.xp)),
 			status: "pending",
 			duoStatus: includeDuoInvite ? "pending" : "none",
 			duoRequesterUid: includeDuoInvite ? myProfile.uid : "",
@@ -91347,10 +91291,6 @@ async function sendFriendInvite(myProfile, target, includeDuoInvite = false) {
 				});
 				return "duo_sent";
 			}
-			if (includeDuoInvite && cur.duoStatus === "pending" && cur.duoRequesterUid !== myProfile.uid) {
-				await respondToDuoInvite(cur, myProfile.uid, true);
-				return "accepted_mutual";
-			}
 			return "already_friends";
 		}
 		return "already_sent";
@@ -91362,15 +91302,13 @@ async function respondToFriendInvite(link, myUid, accept, myStats) {
 	const linkRef = Ye(db, "friendLinks", link.id);
 	if (!(link.toUid === myUid)) return;
 	const activateDuo = accept && link.duoStatus === "pending" && link.duoRequesterUid !== myUid;
-	const mySafeStreak = safeInt(myStats.streak, 1e5);
-	const fromSafeStreak = safeInt(link.fromStreak, 1e5);
-	const computedDuoDays = activateDuo ? Math.min(1e5, Math.max(1, Math.min(fromSafeStreak, mySafeStreak) + 1)) : safeInt(link.duoStreakDays, 1e5);
+	const computedDuoDays = activateDuo ? Math.max(1, Math.min(link.fromStreak, myStats.streak) + 1) : link.duoStreakDays;
 	try {
 		await updateDoc(linkRef, {
 			status: accept ? "accepted" : "declined",
 			toName: sanitizeDisplayName(myStats.displayName),
-			toStreak: mySafeStreak,
-			toXp: safeInt(myStats.xp),
+			toStreak: Math.max(0, Math.floor(myStats.streak)),
+			toXp: Math.max(0, Math.floor(myStats.xp)),
 			duoStatus: activateDuo ? "active" : accept ? link.duoStatus : "none",
 			duoStreakDays: computedDuoDays,
 			updatedAt: serverTimestamp()
@@ -91394,7 +91332,7 @@ async function sendDuoStreakInvite(link, myUid) {
 async function respondToDuoInvite(link, myUid, accept) {
 	if (link.duoStatus !== "pending") return;
 	if (accept && link.duoRequesterUid === myUid) return;
-	const computedDays = accept ? Math.min(1e5, Math.max(1, Math.min(safeInt(link.fromStreak, 1e5), safeInt(link.toStreak, 1e5)) + 1)) : 0;
+	const computedDays = accept ? Math.max(1, Math.min(link.fromStreak, link.toStreak) + 1) : 0;
 	try {
 		await updateDoc(Ye(db, "friendLinks", link.id), {
 			duoStatus: accept ? "active" : "none",
@@ -92719,9 +92657,8 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 	});
 	const unlockedBadgeCount = badgeProgressList.filter((b) => b.unlocked).length;
 	const activePinBadge = badgeProgressList.find((b) => b.id === selectedPinBadgeId) || null;
-	const senderDisplayName = user.userName === "Học viên CoperDE" ? extractUsernameFromAuth(authUser) || user.userName : user.userName;
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-		className: "max-w-5xl mx-auto px-3 sm:px-4 pt-4 pb-32 space-y-6",
+		className: "max-w-5xl mx-auto px-4 pt-4 pb-28 space-y-6",
 		children: [
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
 				ref: avatarInputRef,
@@ -92965,7 +92902,7 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 				})]
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "liquid-glass rounded-3xl p-4 sm:p-6 space-y-5",
+				className: "liquid-glass rounded-3xl p-6 space-y-5",
 				children: [
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 						className: "flex flex-col sm:flex-row sm:items-center justify-between gap-3",
@@ -93136,12 +93073,12 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 								onSubmit: handleSearchCloudFriends,
 								className: "flex flex-col sm:flex-row gap-2",
 								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "relative flex-1 min-w-0",
+									className: "relative flex-1",
 									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Search, { className: "w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
 										type: "text",
 										value: cloudSearchQuery,
 										onChange: (e) => setCloudSearchQuery(e.target.value),
-										placeholder: "Nhập tên bạn bè trên CoperDE...",
+										placeholder: "Tìm bạn theo tên trên CoperDE (để trống để xem gợi ý)...",
 										className: "w-full pl-9 pr-3.5 py-2.5 rounded-xl bg-white/80 dark:bg-slate-800/85 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white"
 									})]
 								}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
@@ -93152,7 +93089,7 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 								})]
 							}),
 							cloudSearchResults && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "space-y-2.5 pt-1",
+								className: "space-y-2 pt-1",
 								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 									className: "flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-400",
 									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
@@ -93169,11 +93106,11 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 									className: "p-4 rounded-2xl bg-white/55 dark:bg-slate-800/55 text-xs text-slate-600 dark:text-slate-300 text-center",
 									children: "Chưa tìm thấy học viên phù hợp. Hãy thử tên khác hoặc mời bạn bè đăng ký tài khoản trên CoperDE!"
 								}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-									className: "grid grid-cols-1 md:grid-cols-2 gap-3",
+									className: "grid grid-cols-1 md:grid-cols-2 gap-2.5",
 									children: cloudSearchResults.map((profile) => {
 										const existing = friendLinks.find((l) => l.participants.includes(profile.uid));
 										return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-											className: "p-3.5 sm:p-4 rounded-2xl bg-white/75 dark:bg-slate-800/75 border border-white/80 dark:border-white/10 flex flex-col gap-3",
+											className: "p-3.5 rounded-2xl bg-white/65 dark:bg-slate-800/65 flex items-center justify-between gap-3",
 											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 												type: "button",
 												onClick: () => openCloudFriendProfile(profile.uid, {
@@ -93184,39 +93121,29 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 													avatarColor: profile.avatarColor,
 													profile
 												}),
-												className: "flex items-center gap-3 min-w-0 w-full text-left cursor-pointer group",
+												className: "flex items-center gap-3 min-w-0 text-left cursor-pointer group",
 												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-													className: "w-11 h-11 rounded-full flex items-center justify-center text-white font-display font-extrabold text-sm shrink-0 shadow-sm group-hover:scale-105 transition-transform",
+													className: "w-10 h-10 rounded-full flex items-center justify-center text-white font-display font-extrabold text-sm shrink-0 group-hover:scale-105 transition-transform",
 													style: { backgroundColor: profile.avatarColor || "#15803d" },
 													children: profile.displayName.charAt(0).toUpperCase()
 												}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-													className: "min-w-0 flex-1",
+													className: "min-w-0",
 													children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-														className: "font-display font-extrabold text-sm text-slate-900 dark:text-white truncate group-hover:text-red-600 dark:group-hover:text-red-400",
+														className: "font-display font-bold text-sm text-slate-900 dark:text-white truncate group-hover:text-red-600 dark:group-hover:text-red-400",
 														children: profile.displayName
 													}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-														className: "flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] text-slate-500 dark:text-slate-400",
+														className: "text-[11px] text-slate-500 dark:text-slate-400 font-mono-num",
 														children: [
-															/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-																className: "truncate max-w-[140px]",
-																children: profile.handle
-															}),
-															/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "·" }),
-															/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
-																className: "font-mono-num whitespace-nowrap",
-																children: [
-																	profile.streak,
-																	" ngày · ",
-																	profile.xp,
-																	" XP"
-																]
-															})
+															profile.streak,
+															" ngày · ",
+															profile.xp,
+															" XP"
 														]
 													})]
 												})]
 											}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-												className: "flex flex-wrap items-center gap-2 pt-2 border-t border-slate-200/60 dark:border-white/10",
-												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+												className: "flex items-center gap-1.5 shrink-0",
+												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 													type: "button",
 													onClick: () => openCloudFriendProfile(profile.uid, {
 														name: profile.displayName,
@@ -93228,10 +93155,10 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 													}),
 													title: "Xem hồ sơ & Linh vật",
 													"aria-label": "Xem hồ sơ & Linh vật",
-													className: "min-h-[34px] px-2.5 py-1.5 rounded-xl bg-sky-500/12 dark:bg-slate-700 text-sky-700 dark:text-slate-200 hover:bg-sky-500 hover:text-white text-xs font-bold flex items-center gap-1 cursor-pointer transition-colors",
-													children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Eye, { className: "w-3.5 h-3.5" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Hồ sơ" })]
+													className: "p-1.5 rounded-xl bg-white/80 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-sky-500 hover:text-white cursor-pointer",
+													children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Eye, { className: "w-3.5 h-3.5" })
 												}), existing?.status === "accepted" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-													className: "text-xs font-bold text-emerald-600 dark:text-emerald-400 px-1.5",
+													className: "text-xs font-bold text-emerald-600 dark:text-emerald-400",
 													children: "Đã kết bạn"
 												}) : existing?.status === "pending" && existing.toUid === myUid ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 													type: "button",
@@ -93240,7 +93167,7 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 														setBusyLinkAction(existing.id);
 														try {
 															await respondToFriendInvite(existing, myUid, true, {
-																displayName: senderDisplayName,
+																displayName: user.userName,
 																streak: user.streak,
 																xp: user.xp
 															});
@@ -93253,10 +93180,10 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 															setBusyLinkAction(null);
 														}
 													},
-													className: "min-h-[34px] px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold cursor-pointer",
+													className: "px-2.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold cursor-pointer",
 													children: "Chấp nhận"
 												}) : existing?.status === "pending" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-													className: "text-xs font-bold text-amber-600 dark:text-amber-400 px-1.5",
+													className: "text-xs font-bold text-amber-600 dark:text-amber-400",
 													children: "Đã gửi lời mời"
 												}) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 													type: "button",
@@ -93266,7 +93193,7 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 														try {
 															const outcome = await sendFriendInvite({
 																uid: authUser.uid,
-																displayName: senderDisplayName,
+																displayName: user.userName,
 																streak: user.streak,
 																xp: user.xp
 															}, profile, false);
@@ -93290,7 +93217,7 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 															setBusyLinkAction(null);
 														}
 													},
-													className: "min-h-[34px] px-3 py-1.5 rounded-xl bg-white dark:bg-slate-700 text-slate-800 dark:text-white border border-slate-200/80 dark:border-slate-600 text-xs font-bold cursor-pointer hover:bg-slate-100",
+													className: "px-2.5 py-1.5 rounded-xl bg-white dark:bg-slate-700 text-slate-800 dark:text-white text-xs font-bold cursor-pointer hover:bg-slate-100",
 													children: "Kết bạn"
 												}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 													type: "button",
@@ -93300,7 +93227,7 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 														try {
 															const outcome = await sendFriendInvite({
 																uid: authUser.uid,
-																displayName: senderDisplayName,
+																displayName: user.userName,
 																streak: user.streak,
 																xp: user.xp
 															}, profile, true);
@@ -93321,7 +93248,7 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 															setBusyLinkAction(null);
 														}
 													},
-													className: "min-h-[34px] px-3 py-1.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold flex items-center gap-1 cursor-pointer",
+													className: "px-2.5 py-1.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold flex items-center gap-1 cursor-pointer",
 													children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Flame, { className: "w-3 h-3" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "+ Giữ chuỗi" })]
 												})] })]
 											})]
@@ -93487,7 +93414,7 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 				]
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "liquid-glass rounded-3xl p-4 sm:p-6 space-y-5",
+				className: "liquid-glass rounded-3xl p-6 space-y-5",
 				children: [
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 						className: "flex flex-col sm:flex-row sm:items-center justify-between gap-2",
@@ -93527,7 +93454,7 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 									className: "p-4 rounded-2xl bg-white/70 dark:bg-slate-800/70 space-y-3 border border-white/80 dark:border-white/10",
 									children: [
 										/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-											className: "flex flex-wrap items-center justify-between gap-2.5",
+											className: "flex items-center justify-between gap-2",
 											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 												type: "button",
 												onClick: () => openCloudFriendProfile(partnerUid, {
@@ -93537,7 +93464,7 @@ var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, fr
 													sharedDays,
 													duoStatus: link.duoStatus
 												}),
-												className: "flex items-center gap-3 min-w-0 flex-1 text-left cursor-pointer group",
+												className: "flex items-center gap-3 min-w-0 text-left cursor-pointer group",
 												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 													className: "w-10 h-10 rounded-full bg-gradient-to-br from-red-600 to-emerald-600 text-white font-display font-extrabold text-sm flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform",
 													children: partnerName.charAt(0).toUpperCase()
@@ -94736,34 +94663,31 @@ var LessonModal = ({ title, isJumpTest = false, lessonNumber = 1, totalLessons =
 					className: "absolute rounded-sm shadow-sm"
 				}, p.id))
 			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(AnimatePresence, { children: comboBurst && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-				className: "fixed top-20 inset-x-0 z-[65] px-3 flex justify-center pointer-events-none",
-				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(motion.div, {
-					initial: {
-						opacity: 0,
-						y: -18,
-						scale: .85
-					},
-					animate: {
-						opacity: 1,
-						y: 0,
-						scale: 1
-					},
-					exit: {
-						opacity: 0,
-						y: -12,
-						scale: .9
-					},
-					className: "max-w-sm w-full sm:w-auto px-4 py-2.5 rounded-2xl bg-gradient-to-r from-sky-500 via-violet-600 to-fuchsia-600 text-white shadow-xl flex items-center justify-center gap-2 font-display font-extrabold text-xs sm:text-sm text-center whitespace-normal break-words",
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Gem, { className: "w-4 h-4 fill-cyan-200 text-white shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
-						"+",
-						comboBurst.kc,
-						" KC · Chuỗi ",
-						comboBurst.combo,
-						" câu đúng liên tiếp!"
-					] })]
-				}, comboBurst.id)
-			}) }),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(AnimatePresence, { children: comboBurst && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(motion.div, {
+				initial: {
+					opacity: 0,
+					y: -18,
+					scale: .85
+				},
+				animate: {
+					opacity: 1,
+					y: 0,
+					scale: 1
+				},
+				exit: {
+					opacity: 0,
+					y: -12,
+					scale: .9
+				},
+				className: "fixed top-20 left-1/2 -translate-x-1/2 z-[65] px-5 py-2.5 rounded-2xl bg-gradient-to-r from-sky-500 via-violet-600 to-fuchsia-600 text-white shadow-xl flex items-center gap-2 font-display font-extrabold text-sm whitespace-nowrap",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Gem, { className: "w-4 h-4 fill-cyan-200 text-white" }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
+					"+",
+					comboBurst.kc,
+					" KC · Chuỗi ",
+					comboBurst.combo,
+					" câu đúng liên tiếp!"
+				] })]
+			}, comboBurst.id) }),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 				className: "px-3 sm:px-8 pt-3 sm:pt-4 pb-1.5 sm:pb-2",
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
@@ -96603,24 +96527,21 @@ function App() {
 					})
 				})
 			}) }),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(AnimatePresence, { children: toast && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-				className: "fixed top-[4.5rem] inset-x-0 z-50 px-3 sm:px-6 flex justify-center pointer-events-none",
-				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(motion.div, {
-					initial: {
-						opacity: 0,
-						y: -16
-					},
-					animate: {
-						opacity: 1,
-						y: 0
-					},
-					exit: {
-						opacity: 0,
-						y: -16
-					},
-					className: "pointer-events-auto max-w-md w-full sm:w-auto liquid-glass px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-display font-bold text-slate-900 dark:text-white shadow-xl text-center whitespace-normal break-words leading-snug",
-					children: toast
-				})
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(AnimatePresence, { children: toast && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(motion.div, {
+				initial: {
+					opacity: 0,
+					y: -16
+				},
+				animate: {
+					opacity: 1,
+					y: 0
+				},
+				exit: {
+					opacity: 0,
+					y: -16
+				},
+				className: "fixed top-20 left-1/2 -translate-x-1/2 z-50 liquid-glass px-5 py-2.5 rounded-2xl text-xs sm:text-sm font-display font-bold text-slate-900 dark:text-white shadow-lg whitespace-nowrap",
+				children: toast
 			}) })
 		]
 	});
