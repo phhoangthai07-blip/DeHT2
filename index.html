@@ -600,6 +600,10 @@
     top: 100%;
   }
 
+  .-right-1 {
+    right: calc(var(--spacing) * -1);
+  }
+
   .-right-1\.5 {
     right: calc(var(--spacing) * -1.5);
   }
@@ -730,6 +734,10 @@
     margin-inline: auto;
   }
 
+  .-mt-9 {
+    margin-top: calc(var(--spacing) * -9);
+  }
+
   .-mt-14 {
     margin-top: calc(var(--spacing) * -14);
   }
@@ -756,6 +764,10 @@
 
   .mt-2 {
     margin-top: calc(var(--spacing) * 2);
+  }
+
+  .mt-2\.5 {
+    margin-top: calc(var(--spacing) * 2.5);
   }
 
   .mt-3 {
@@ -912,6 +924,10 @@
 
   .max-h-\[82vh\] {
     max-height: 82vh;
+  }
+
+  .max-h-\[90vh\] {
+    max-height: 90vh;
   }
 
   .max-h-\[calc\(100vh-7rem\)\] {
@@ -1143,6 +1159,13 @@
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
 
+  .scale-105 {
+    --tw-scale-x: 105%;
+    --tw-scale-y: 105%;
+    --tw-scale-z: 105%;
+    scale: var(--tw-scale-x) var(--tw-scale-y);
+  }
+
   .scale-110 {
     --tw-scale-x: 110%;
     --tw-scale-y: 110%;
@@ -1176,6 +1199,10 @@
 
   .resize {
     resize: both;
+  }
+
+  .list-decimal {
+    list-style-type: decimal;
   }
 
   .grid-cols-1 {
@@ -1216,6 +1243,10 @@
 
   .items-center {
     align-items: center;
+  }
+
+  .items-end {
+    align-items: flex-end;
   }
 
   .items-start {
@@ -1744,6 +1775,16 @@
     }
   }
 
+  .border-slate-200\/80 {
+    border-color: #e2e8f0cc;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .border-slate-200\/80 {
+      border-color: color-mix(in oklab, var(--color-slate-200) 80%, transparent);
+    }
+  }
+
   .border-slate-300 {
     border-color: var(--color-slate-300);
   }
@@ -1948,6 +1989,16 @@
     }
   }
 
+  .bg-rose-500\/12 {
+    background-color: #ff23571f;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .bg-rose-500\/12 {
+      background-color: color-mix(in oklab, var(--color-rose-500) 12%, transparent);
+    }
+  }
+
   .bg-rose-500\/15 {
     background-color: #ff235726;
   }
@@ -2085,6 +2136,16 @@
   @supports (color: color-mix(in lab, red, red)) {
     .bg-slate-950\/45 {
       background-color: color-mix(in oklab, var(--color-slate-950) 45%, transparent);
+    }
+  }
+
+  .bg-slate-950\/55 {
+    background-color: #0206188c;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .bg-slate-950\/55 {
+      background-color: color-mix(in oklab, var(--color-slate-950) 55%, transparent);
     }
   }
 
@@ -2462,6 +2523,20 @@
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
+  .from-sky-500\/12 {
+    --tw-gradient-from: #00a5ef1f;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .from-sky-500\/12 {
+      --tw-gradient-from: color-mix(in oklab, var(--color-sky-500) 12%, transparent);
+    }
+  }
+
+  .from-sky-500\/12 {
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+
   .from-slate-950\/55 {
     --tw-gradient-from: #0206188c;
   }
@@ -2517,6 +2592,21 @@
 
   .via-amber-500 {
     --tw-gradient-via: var(--color-amber-500);
+    --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
+    --tw-gradient-stops: var(--tw-gradient-via-stops);
+  }
+
+  .via-emerald-500\/8 {
+    --tw-gradient-via: #00bb7f14;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .via-emerald-500\/8 {
+      --tw-gradient-via: color-mix(in oklab, var(--color-emerald-500) 8%, transparent);
+    }
+  }
+
+  .via-emerald-500\/8 {
     --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
     --tw-gradient-stops: var(--tw-gradient-via-stops);
   }
@@ -2858,6 +2948,20 @@
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
+  .to-red-500\/12 {
+    --tw-gradient-to: #fb2c361f;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .to-red-500\/12 {
+      --tw-gradient-to: color-mix(in oklab, var(--color-red-500) 12%, transparent);
+    }
+  }
+
+  .to-red-500\/12 {
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+
   .to-red-500\/25 {
     --tw-gradient-to: #fb2c3640;
   }
@@ -3052,6 +3156,10 @@
     padding: calc(var(--spacing) * 2);
   }
 
+  .p-2\.5 {
+    padding: calc(var(--spacing) * 2.5);
+  }
+
   .p-3 {
     padding: calc(var(--spacing) * 3);
   }
@@ -3160,6 +3268,10 @@
     padding-block: calc(var(--spacing) * 6);
   }
 
+  .py-10 {
+    padding-block: calc(var(--spacing) * 10);
+  }
+
   .pt-0 {
     padding-top: 0;
   }
@@ -3188,8 +3300,16 @@
     padding-top: calc(var(--spacing) * 4);
   }
 
+  .pt-5 {
+    padding-top: calc(var(--spacing) * 5);
+  }
+
   .pr-3\.5 {
     padding-right: calc(var(--spacing) * 3.5);
+  }
+
+  .pb-0\.5 {
+    padding-bottom: calc(var(--spacing) * .5);
   }
 
   .pb-1 {
@@ -3208,12 +3328,20 @@
     padding-bottom: calc(var(--spacing) * 6);
   }
 
+  .pb-12 {
+    padding-bottom: calc(var(--spacing) * 12);
+  }
+
   .pb-28 {
     padding-bottom: calc(var(--spacing) * 28);
   }
 
   .pl-3 {
     padding-left: calc(var(--spacing) * 3);
+  }
+
+  .pl-4 {
+    padding-left: calc(var(--spacing) * 4);
   }
 
   .pl-9 {
@@ -3608,8 +3736,16 @@
     opacity: .35;
   }
 
+  .opacity-45 {
+    opacity: .45;
+  }
+
   .opacity-60 {
     opacity: .6;
+  }
+
+  .opacity-65 {
+    opacity: .65;
   }
 
   .opacity-75 {
@@ -3630,6 +3766,11 @@
 
   .shadow {
     --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, #0000001a), 0 1px 2px -1px var(--tw-shadow-color, #0000001a);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+
+  .shadow-2xl {
+    --tw-shadow: 0 25px 50px -12px var(--tw-shadow-color, #00000040);
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
 
@@ -3811,6 +3952,10 @@
     --tw-ring-color: var(--color-emerald-500);
   }
 
+  .ring-red-500 {
+    --tw-ring-color: var(--color-red-500);
+  }
+
   .ring-rose-500 {
     --tw-ring-color: var(--color-rose-500);
   }
@@ -3849,6 +3994,11 @@
     .ring-white\/80 {
       --tw-ring-color: color-mix(in oklab, var(--color-white) 80%, transparent);
     }
+  }
+
+  .ring-offset-2 {
+    --tw-ring-offset-width: 2px;
+    --tw-ring-offset-shadow: var(--tw-ring-inset, ) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
   }
 
   .outline {
@@ -3985,6 +4135,19 @@
     user-select: none;
   }
 
+  @media (hover: hover) {
+    :is(:where(.group):hover .group-hover\:scale-105) {
+      --tw-scale-x: 105%;
+      --tw-scale-y: 105%;
+      --tw-scale-z: 105%;
+      scale: var(--tw-scale-x) var(--tw-scale-y);
+    }
+
+    :is(:where(.group):hover .group-hover\:text-red-600) {
+      color: var(--color-red-600);
+    }
+  }
+
   .selection\:bg-red-200 ::selection {
     background-color: var(--color-red-200);
   }
@@ -4018,6 +4181,13 @@
   }
 
   @media (hover: hover) {
+    .hover\:scale-105:hover {
+      --tw-scale-x: 105%;
+      --tw-scale-y: 105%;
+      --tw-scale-z: 105%;
+      scale: var(--tw-scale-x) var(--tw-scale-y);
+    }
+
     .hover\:scale-\[1\.03\]:hover {
       scale: 1.03;
     }
@@ -4126,6 +4296,16 @@
       background-color: var(--color-slate-300);
     }
 
+    .hover\:bg-slate-950\/70:hover {
+      background-color: #020618b3;
+    }
+
+    @supports (color: color-mix(in lab, red, red)) {
+      .hover\:bg-slate-950\/70:hover {
+        background-color: color-mix(in oklab, var(--color-slate-950) 70%, transparent);
+      }
+    }
+
     .hover\:bg-slate-950\/80:hover {
       background-color: #020618cc;
     }
@@ -4218,6 +4398,10 @@
       color: var(--color-rose-500);
     }
 
+    .hover\:text-slate-600:hover {
+      color: var(--color-slate-600);
+    }
+
     .hover\:text-white:hover {
       color: var(--color-white);
     }
@@ -4230,6 +4414,10 @@
       -webkit-text-decoration-color: var(--color-sky-500);
       -webkit-text-decoration-color: var(--color-sky-500);
       text-decoration-color: var(--color-sky-500);
+    }
+
+    .hover\:opacity-90:hover {
+      opacity: .9;
     }
   }
 
@@ -4744,6 +4932,16 @@
     }
   }
 
+  .dark\:bg-slate-900\/70:where(.dark, .dark *) {
+    background-color: #0f172bb3;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .dark\:bg-slate-900\/70:where(.dark, .dark *) {
+      background-color: color-mix(in oklab, var(--color-slate-900) 70%, transparent);
+    }
+  }
+
   .dark\:bg-slate-900\/85:where(.dark, .dark *) {
     background-color: #0f172bd9;
   }
@@ -5052,7 +5250,15 @@
     --tw-ring-color: var(--color-slate-900);
   }
 
+  .dark\:ring-offset-slate-900:where(.dark, .dark *) {
+    --tw-ring-offset-color: var(--color-slate-900);
+  }
+
   @media (hover: hover) {
+    :is(:where(.group):hover .dark\:group-hover\:text-red-400:where(.dark, .dark *)) {
+      color: var(--color-red-400);
+    }
+
     .dark\:hover\:bg-slate-800:where(.dark, .dark *):hover {
       background-color: var(--color-slate-800);
     }
@@ -5085,6 +5291,10 @@
       .dark\:hover\:bg-slate-800\/85:where(.dark, .dark *):hover {
         background-color: color-mix(in oklab, var(--color-slate-800) 85%, transparent);
       }
+    }
+
+    .dark\:hover\:text-slate-200:where(.dark, .dark *):hover {
+      color: var(--color-slate-200);
     }
   }
 }
@@ -26824,6 +27034,26 @@ var Download = createLucideIcon("download", [
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
+var ExternalLink = createLucideIcon("external-link", [
+	["path", {
+		d: "M15 3h6v6",
+		key: "1q9fwt"
+	}],
+	["path", {
+		d: "M10 14 21 3",
+		key: "gplh6r"
+	}],
+	["path", {
+		d: "M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6",
+		key: "a6xqqp"
+	}]
+]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
 var EyeOff = createLucideIcon("eye-off", [
 	["path", {
 		d: "M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49",
@@ -26842,6 +27072,21 @@ var EyeOff = createLucideIcon("eye-off", [
 		key: "1ooewy"
 	}]
 ]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
+var Eye = createLucideIcon("eye", [["path", {
+	d: "M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0",
+	key: "1nclc0"
+}], ["circle", {
+	cx: "12",
+	cy: "12",
+	r: "3",
+	key: "1v7zrd"
+}]]);
 /**
 * @license lucide-react v0.546.0 - ISC
 *
@@ -27213,6 +27458,19 @@ var Send = createLucideIcon("send", [["path", {
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
+var ShieldCheck = createLucideIcon("shield-check", [["path", {
+	d: "M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z",
+	key: "oel41y"
+}], ["path", {
+	d: "m9 12 2 2 4-4",
+	key: "dzmm74"
+}]]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
 var Shield = createLucideIcon("shield", [["path", {
 	d: "M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z",
 	key: "oel41y"
@@ -27445,6 +27703,26 @@ var Trash2 = createLucideIcon("trash-2", [
 	["path", {
 		d: "M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2",
 		key: "e791ji"
+	}]
+]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
+var TriangleAlert = createLucideIcon("triangle-alert", [
+	["path", {
+		d: "m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3",
+		key: "wmoenq"
+	}],
+	["path", {
+		d: "M12 9v4",
+		key: "juzpu7"
+	}],
+	["path", {
+		d: "M12 17h.01",
+		key: "p32p05"
 	}]
 ]);
 /**
@@ -53653,6 +53931,33 @@ async function _signInWithCredential(auth, credential, bypassAuthState = false) 
 * limitations under the License.
 */
 /**
+* Changes the type of persistence on the {@link Auth} instance for the currently saved
+* `Auth` session and applies this type of persistence for future sign-in requests, including
+* sign-in with redirect requests.
+*
+* @remarks
+* This makes it easy for a user signing in to specify whether their session should be
+* remembered or not. It also makes it easier to never persist the `Auth` state for applications
+* that are shared by other users or have sensitive data.
+*
+* This method does not work in a Node.js environment or with {@link Auth} instances created with a
+* {@link @firebase/app#FirebaseServerApp}.
+*
+* @example
+* ```javascript
+* setPersistence(auth, browserSessionPersistence);
+* ```
+*
+* @param auth - The {@link Auth} instance.
+* @param persistence - The {@link Persistence} to use.
+* @returns A `Promise` that resolves once the persistence change has completed
+*
+* @public
+*/
+function setPersistence(auth, persistence) {
+	return getModularInstance(auth).setPersistence(persistence);
+}
+/**
 * Adds an observer for changes to the signed-in user's ID token.
 *
 * @remarks
@@ -55762,6 +56067,9 @@ async function _getAndClearPendingRedirectStatus(resolver, auth) {
 	await persistence._remove(key);
 	return hasPendingRedirect;
 }
+async function _setPendingRedirectStatus(resolver, auth) {
+	return resolverPersistence(resolver)._set(pendingRedirectKey(auth), "true");
+}
 function _overrideRedirectResult(auth, result) {
 	redirectOutcomeMap.set(auth._key(), result);
 }
@@ -55787,6 +56095,107 @@ function pendingRedirectKey(auth) {
 * See the License for the specific language governing permissions and
 * limitations under the License.
 */
+/**
+* Authenticates a Firebase client using a full-page redirect flow.
+*
+* @remarks
+* To handle the results and errors for this operation, refer to {@link getRedirectResult}.
+* Follow the {@link https://firebase.google.com/docs/auth/web/redirect-best-practices
+* | best practices} when using {@link signInWithRedirect}.
+*
+* This method does not work in a Node.js environment or with {@link Auth} instances created with a
+* {@link @firebase/app#FirebaseServerApp}.
+*
+* @example
+* ```javascript
+* // Sign in using a redirect.
+* const provider = new FacebookAuthProvider();
+* // You can add additional scopes to the provider:
+* provider.addScope('user_birthday');
+* // Start a sign in process for an unauthenticated user.
+* await signInWithRedirect(auth, provider);
+* // This will trigger a full page redirect away from your app
+*
+* // After returning from the redirect when your app initializes you can obtain the result
+* const result = await getRedirectResult(auth);
+* if (result) {
+*   // This is the signed-in user
+*   const user = result.user;
+*   // This gives you a Facebook Access Token.
+*   const credential = provider.credentialFromResult(auth, result);
+*   const token = credential.accessToken;
+* }
+* // As this API can be used for sign-in, linking and reauthentication,
+* // check the operationType to determine what triggered this redirect
+* // operation.
+* const operationType = result.operationType;
+* ```
+*
+* @param auth - The {@link Auth} instance.
+* @param provider - The provider to authenticate. The provider has to be an {@link OAuthProvider}.
+* Non-OAuth providers like {@link EmailAuthProvider} will throw an error.
+* @param resolver - An instance of {@link PopupRedirectResolver}, optional
+* if already supplied to {@link initializeAuth} or provided by {@link getAuth}.
+*
+* @public
+*/
+function signInWithRedirect(auth, provider, resolver) {
+	return _signInWithRedirect(auth, provider, resolver);
+}
+async function _signInWithRedirect(auth, provider, resolver) {
+	if (_isFirebaseServerApp(auth.app)) return Promise.reject(_serverAppCurrentUserOperationNotSupportedError(auth));
+	const authInternal = _castAuth(auth);
+	_assertInstanceOf(auth, provider, FederatedAuthProvider);
+	await authInternal._initializationPromise;
+	const resolverInternal = _withDefaultResolver(authInternal, resolver);
+	await _setPendingRedirectStatus(resolverInternal, authInternal);
+	return resolverInternal._openRedirect(authInternal, provider, "signInViaRedirect");
+}
+/**
+* Returns a {@link UserCredential} from the redirect-based sign-in flow.
+*
+* @remarks
+* If sign-in succeeded, returns the signed in user. If sign-in was unsuccessful, fails with an
+* error. If no redirect operation was called, returns `null`.
+*
+* This method does not work in a Node.js environment or with {@link Auth} instances created with a
+* {@link @firebase/app#FirebaseServerApp}.
+*
+* @example
+* ```javascript
+* // Sign in using a redirect.
+* const provider = new FacebookAuthProvider();
+* // You can add additional scopes to the provider:
+* provider.addScope('user_birthday');
+* // Start a sign in process for an unauthenticated user.
+* await signInWithRedirect(auth, provider);
+* // This will trigger a full page redirect away from your app
+*
+* // After returning from the redirect when your app initializes you can obtain the result
+* const result = await getRedirectResult(auth);
+* if (result) {
+*   // This is the signed-in user
+*   const user = result.user;
+*   // This gives you a Facebook Access Token.
+*   const credential = provider.credentialFromResult(auth, result);
+*   const token = credential.accessToken;
+* }
+* // As this API can be used for sign-in, linking and reauthentication,
+* // check the operationType to determine what triggered this redirect
+* // operation.
+* const operationType = result.operationType;
+* ```
+*
+* @param auth - The {@link Auth} instance.
+* @param resolver - An instance of {@link PopupRedirectResolver}, optional
+* if already supplied to {@link initializeAuth} or provided by {@link getAuth}.
+*
+* @public
+*/
+async function getRedirectResult(auth, resolver) {
+	await _castAuth(auth)._initializationPromise;
+	return _getRedirectResult(auth, resolver, false);
+}
 async function _getRedirectResult(auth, resolverExtern, bypassAuthState = false) {
 	if (_isFirebaseServerApp(auth.app)) return Promise.reject(_serverAppCurrentUserOperationNotSupportedError(auth));
 	const authInternal = _castAuth(auth);
@@ -84145,6 +84554,44 @@ var db = getFirestore(app, firebase_applet_config_default.firestoreDatabaseId);
 var auth = getAuth(app);
 var googleProvider = new GoogleAuthProvider();
 googleProvider.setCustomParameters({ prompt: "select_account" });
+setPersistence(auth, browserLocalPersistence).catch(() => {});
+var FIREBASE_AUTH_SETTINGS_URL = `https://console.firebase.google.com/project/${firebase_applet_config_default.projectId}/authentication/settings`;
+var GoogleAuthSignInError = class extends Error {
+	constructor(info) {
+		super(info.message);
+		this.name = "GoogleAuthSignInError";
+		this.info = info;
+	}
+};
+function detectInAppBrowser() {
+	if (typeof navigator === "undefined") return false;
+	const ua = navigator.userAgent || "";
+	return /FBAN|FBAV|Messenger|Zalo|Instagram|Line\/|MicroMessenger/i.test(ua);
+}
+function buildAuthTroubleshootingInfo(err) {
+	const code = typeof err === "object" && err !== null && "code" in err && typeof err.code === "string" ? err.code : "auth/unknown";
+	const hostname = typeof window !== "undefined" ? window.location.hostname || "(local)" : "";
+	const protocol = typeof window !== "undefined" ? window.location.protocol : "https:";
+	const isFileProtocol = protocol === "file:";
+	const isInAppBrowser = detectInAppBrowser();
+	let message = "Không thể đăng nhập Google lúc này.";
+	if (isFileProtocol || code === "auth/file-protocol") message = "File HTML đang mở trực tiếp từ máy (file://) nên Google không cho phép đăng nhập. Hãy tải file lên GitHub Pages (https://...) để đăng nhập.";
+	else if (code === "auth/unauthorized-domain") message = `Tên miền "${hostname}" chưa được cấp phép trong Firebase Console (Authorized domains).`;
+	else if (isInAppBrowser) message = "Trình duyệt bên trong ứng dụng (Messenger/Zalo/Facebook) thường chặn đăng nhập Google. Hãy mở trang bằng Safari hoặc Chrome.";
+	else if (code === "auth/popup-blocked") message = "Trình duyệt đã chặn cửa sổ đăng nhập Google. Đang chuyển sang chế độ đăng nhập chuyển hướng...";
+	else if (code === "auth/popup-closed-by-user" || code === "auth/cancelled-popup-request") message = "Bạn đã đóng cửa sổ đăng nhập Google trước khi hoàn tất.";
+	else if (code === "auth/network-request-failed") message = "Lỗi kết nối mạng khi liên hệ Google / Firebase. Hãy kiểm tra lại Internet.";
+	else if (code === "auth/operation-not-supported-in-this-environment") message = "Môi trường trình duyệt hiện tại không hỗ trợ lưu phiên đăng nhập popup. Hãy mở bằng Chrome/Safari trên GitHub Pages HTTPS.";
+	return {
+		code,
+		hostname,
+		protocol,
+		isFileProtocol,
+		isInAppBrowser,
+		message,
+		firebaseAuthSettingsUrl: FIREBASE_AUTH_SETTINGS_URL
+	};
+}
 function handleFirestoreError(error, operationType, path) {
 	const errInfo = {
 		error: error instanceof Error ? error.message : String(error),
@@ -84210,8 +84657,35 @@ var DUO_STREAK_REWARD_TIERS = [
 function subscribeAuth(cb) {
 	return onAuthStateChanged(auth, cb);
 }
+async function consumeGoogleRedirectResult() {
+	if (typeof window !== "undefined" && window.location.protocol === "file:") return null;
+	try {
+		return (await getRedirectResult(auth))?.user || null;
+	} catch (err) {
+		throw new GoogleAuthSignInError(buildAuthTroubleshootingInfo(err));
+	}
+}
 async function signInWithGooglePopup() {
-	return (await signInWithPopup(auth, googleProvider)).user;
+	if (typeof window !== "undefined" && window.location.protocol === "file:") throw new GoogleAuthSignInError(buildAuthTroubleshootingInfo({ code: "auth/file-protocol" }));
+	try {
+		await setPersistence(auth, browserLocalPersistence).catch(() => {});
+		return {
+			user: (await signInWithPopup(auth, googleProvider)).user,
+			redirected: false
+		};
+	} catch (err) {
+		const code = typeof err === "object" && err !== null && "code" in err && typeof err.code === "string" ? err.code : "";
+		if (code === "auth/popup-blocked" || code === "auth/operation-not-supported-in-this-environment") try {
+			await signInWithRedirect(auth, googleProvider);
+			return {
+				user: null,
+				redirected: true
+			};
+		} catch (redirectErr) {
+			throw new GoogleAuthSignInError(buildAuthTroubleshootingInfo(redirectErr));
+		}
+		throw new GoogleAuthSignInError(buildAuthTroubleshootingInfo(err));
+	}
 }
 async function signOutFirebase() {
 	await signOut(auth);
@@ -84235,6 +84709,23 @@ function makeAvatarColor(uid) {
 function makeDeterministicLinkId(uidA, uidB) {
 	return [uidA, uidB].sort().join("__");
 }
+var VALID_PET_SLOTS = [
+	"head",
+	"eyes",
+	"neck",
+	"back",
+	"hand",
+	"aura"
+];
+function sanitizePetEquipped(equipped) {
+	const clean = {};
+	if (!equipped) return clean;
+	for (const slot of VALID_PET_SLOTS) {
+		const val = equipped[slot];
+		if (typeof val === "string" && val.trim().length > 0) clean[slot] = val.trim().slice(0, 40);
+	}
+	return clean;
+}
 async function syncUserProfilesToFirestore(authUser, userState) {
 	const displayName = sanitizeDisplayName(userState.userName || authUser.displayName || "Học viên CoperDE");
 	const handle = `@${displayName.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "").slice(0, 22) || authUser.uid.slice(0, 8)}`;
@@ -84249,10 +84740,16 @@ async function syncUserProfilesToFirestore(authUser, userState) {
 		avatarColor: makeAvatarColor(authUser.uid),
 		petSpecies: userState.pet.species,
 		petStage: getPetStage(userState.streak),
+		petName: sanitizeDisplayName(userState.pet.name || "Coper", "Coper").slice(0, 30),
+		petEquipped: sanitizePetEquipped(userState.pet.equipped),
+		wordsLearnedCount: Math.max(0, Math.floor(userState.wordsLearnedCount || 0)),
+		completedLessonsCount: Math.max(0, Math.floor(userState.completedLessonsCount || 0)),
+		perfectLessonsCount: Math.max(0, Math.floor(userState.perfectLessonsCount || 0)),
+		unitJumpsCount: Math.max(0, Math.floor(userState.unitJumpsCount || 0)),
 		updatedAt: serverTimestamp()
 	};
 	try {
-		await setDoc(Ye(db, "publicProfiles", authUser.uid), publicPayload, { merge: true });
+		await setDoc(Ye(db, "publicProfiles", authUser.uid), publicPayload);
 	} catch (err) {
 		handleFirestoreError(err, "write", `publicProfiles/${authUser.uid}`);
 	}
@@ -84270,6 +84767,17 @@ async function syncUserProfilesToFirestore(authUser, userState) {
 		await setDoc(Ye(db, "users", authUser.uid), privatePayload, { merge: true });
 	} catch (err) {
 		handleFirestoreError(err, "write", `users/${authUser.uid}`);
+	}
+}
+async function getPublicProfileByUid(uid) {
+	if (!uid) return null;
+	const path = `publicProfiles/${uid}`;
+	try {
+		const snap = await getDoc(Ye(db, "publicProfiles", uid));
+		if (!snap.exists()) return null;
+		return snap.data();
+	} catch (err) {
+		handleFirestoreError(err, "get", path);
 	}
 }
 async function searchLearnersByName(searchTerm, myUid) {
@@ -84416,7 +84924,34 @@ async function deleteFriendLinkById(linkId) {
 	}
 }
 // src/components/ProfileView.tsx
-var ProfileView = ({ user, authUser, authBusy, friendLinks, onSignInGoogle, onSignOutGoogle, onClaimDuoReward, onUpdateSettings, onUpdateName, onUploadAvatar, onResetAvatar, onUploadCover, onResetCover, onAddFriend, onNudgeFriend, onImportState, onExportGitHubHtml, exportingHtml, onResetProgress, onNotify }) => {
+function getBadgeIcon(badgeId, className = "w-4 h-4") {
+	if (badgeId === "b-flame") return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Flame, { className });
+	if (badgeId === "b-xp") return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Zap, { className });
+	if (badgeId === "b-perfect") return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ShieldCheck, { className });
+	if (badgeId === "b-jump") return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Crown, { className });
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Award, { className });
+}
+function seedOfflineMascot(name, streak) {
+	const speciesList = [
+		"fox",
+		"bear",
+		"owl"
+	];
+	let hash = 0;
+	for (let i = 0; i < name.length; i++) hash += name.charCodeAt(i);
+	const species = speciesList[hash % speciesList.length];
+	const equipped = {};
+	if (streak >= 3) equipped.head = "head-santa";
+	if (streak >= 7) equipped.neck = "neck-scarf";
+	if (streak >= 14) equipped.back = "back-angel";
+	if (streak >= 20) equipped.aura = "aura-snow";
+	return {
+		species,
+		equipped,
+		petName: `${PET_SPECIES_INFO[species].name} của ${name.split(" ")[0] || name}`
+	};
+}
+var ProfileView = ({ user, authUser, authBusy, authError, onDismissAuthError, friendLinks, onSignInGoogle, onSignOutGoogle, onClaimDuoReward, onUpdateSettings, onUpdateName, onUploadAvatar, onResetAvatar, onUploadCover, onResetCover, onAddFriend, onNudgeFriend, onImportState, onExportGitHubHtml, exportingHtml, onResetProgress, onNotify }) => {
 	const [friendName, setFriendName] = (0, import_react$1.useState)("");
 	const [cloudSearchQuery, setCloudSearchQuery] = (0, import_react$1.useState)("");
 	const [cloudSearchResults, setCloudSearchResults] = (0, import_react$1.useState)(null);
@@ -84424,9 +84959,12 @@ var ProfileView = ({ user, authUser, authBusy, friendLinks, onSignInGoogle, onSi
 	const [busyLinkAction, setBusyLinkAction] = (0, import_react$1.useState)(null);
 	const [syncInput, setSyncInput] = (0, import_react$1.useState)("");
 	const [copiedSync, setCopiedSync] = (0, import_react$1.useState)(false);
+	const [copiedDomain, setCopiedDomain] = (0, import_react$1.useState)(false);
 	const [syncMessage, setSyncMessage] = (0, import_react$1.useState)(null);
 	const [editingName, setEditingName] = (0, import_react$1.useState)(false);
 	const [tempName, setTempName] = (0, import_react$1.useState)(user.userName);
+	const [selectedPinBadgeId, setSelectedPinBadgeId] = (0, import_react$1.useState)(null);
+	const [friendModal, setFriendModal] = (0, import_react$1.useState)(null);
 	const avatarInputRef = (0, import_react$1.useRef)(null);
 	const coverInputRef = (0, import_react$1.useRef)(null);
 	const handleSelectAvatarFile = async (e) => {
@@ -84519,11 +85057,95 @@ var ProfileView = ({ user, authUser, authBusy, friendLinks, onSignInGoogle, onSi
 		onUpdateSettings({ reminderEnabled: !user.settings.reminderEnabled });
 		if (!user.settings.reminderEnabled && "Notification" in window && Notification.permission === "default") Notification.requestPermission().catch(() => {});
 	};
+	const openCloudFriendProfile = async (uid, fallback) => {
+		soundEngine.playDroplet();
+		const initialProfile = fallback.profile;
+		const seeded = seedOfflineMascot(fallback.name, fallback.streak);
+		setFriendModal({
+			uid,
+			name: initialProfile?.displayName || fallback.name,
+			handle: initialProfile?.handle || fallback.handle || `@${fallback.name.toLowerCase().replace(/\s+/g, "")}`,
+			streak: initialProfile?.streak ?? fallback.streak,
+			xp: initialProfile?.xp ?? fallback.xp,
+			avatarColor: initialProfile?.avatarColor || fallback.avatarColor || "#dc2626",
+			sharedDays: fallback.sharedDays,
+			duoStatus: fallback.duoStatus,
+			petSpecies: initialProfile?.petSpecies || seeded.species,
+			petStage: initialProfile?.petStage || getPetStage(initialProfile?.streak ?? fallback.streak),
+			petName: initialProfile?.petName || seeded.petName,
+			petEquipped: initialProfile?.petEquipped || {},
+			wordsLearnedCount: initialProfile?.wordsLearnedCount ?? 0,
+			completedLessonsCount: initialProfile?.completedLessonsCount ?? 0,
+			perfectLessonsCount: initialProfile?.perfectLessonsCount ?? 0,
+			unitJumpsCount: initialProfile?.unitJumpsCount ?? 0,
+			loadingCloud: !initialProfile
+		});
+		try {
+			const fresh = await getPublicProfileByUid(uid);
+			if (fresh) setFriendModal((prev) => prev && prev.uid === uid ? {
+				...prev,
+				name: fresh.displayName,
+				handle: fresh.handle,
+				streak: fresh.streak,
+				xp: fresh.xp,
+				avatarColor: fresh.avatarColor || prev.avatarColor,
+				petSpecies: fresh.petSpecies,
+				petStage: fresh.petStage || getPetStage(fresh.streak),
+				petName: fresh.petName || PET_SPECIES_INFO[fresh.petSpecies].name,
+				petEquipped: fresh.petEquipped || {},
+				wordsLearnedCount: fresh.wordsLearnedCount ?? 0,
+				completedLessonsCount: fresh.completedLessonsCount ?? 0,
+				perfectLessonsCount: fresh.perfectLessonsCount ?? 0,
+				unitJumpsCount: fresh.unitJumpsCount ?? 0,
+				loadingCloud: false
+			} : prev);
+			else setFriendModal((prev) => prev ? {
+				...prev,
+				loadingCloud: false
+			} : prev);
+		} catch {
+			setFriendModal((prev) => prev ? {
+				...prev,
+				loadingCloud: false
+			} : prev);
+		}
+	};
+	const openLocalFriendProfile = (friend) => {
+		soundEngine.playDroplet();
+		const seeded = seedOfflineMascot(friend.name, friend.streak);
+		setFriendModal({
+			name: friend.name,
+			handle: friend.handle,
+			streak: friend.streak,
+			xp: friend.xp,
+			avatarColor: friend.avatarColor,
+			petSpecies: seeded.species,
+			petStage: getPetStage(friend.streak),
+			petName: seeded.petName,
+			petEquipped: seeded.equipped,
+			wordsLearnedCount: Math.max(0, Math.round(friend.xp / 15)),
+			completedLessonsCount: Math.max(0, Math.round(friend.xp / 35)),
+			perfectLessonsCount: friend.streak >= 10 ? 3 : friend.streak >= 5 ? 2 : 0,
+			unitJumpsCount: friend.xp >= 800 ? 1 : 0,
+			loadingCloud: false
+		});
+	};
 	const myUid = authUser?.uid || "";
 	const incomingFriendRequests = friendLinks.filter((l) => l.status === "pending" && l.toUid === myUid);
 	const outgoingFriendRequests = friendLinks.filter((l) => l.status === "pending" && l.fromUid === myUid);
 	const acceptedCloudFriends = friendLinks.filter((l) => l.status === "accepted");
 	const incomingDuoInvites = acceptedCloudFriends.filter((l) => l.duoStatus === "pending" && l.duoRequesterUid !== myUid);
+	const activeDuoCount = acceptedCloudFriends.filter((l) => l.duoStatus === "active").length;
+	const badgeProgressList = BADGES.map((badge) => {
+		const current = badge.metric === "xp" ? user.xp : badge.metric === "streak" ? user.streak : badge.metric === "perfect" ? user.perfectLessonsCount : badge.metric === "jumps" ? user.unitJumpsCount : user.completedLessonsCount;
+		return {
+			...badge,
+			current,
+			unlocked: current >= badge.target
+		};
+	});
+	const unlockedBadgeCount = badgeProgressList.filter((b) => b.unlocked).length;
+	const activePinBadge = badgeProgressList.find((b) => b.id === selectedPinBadgeId) || null;
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 		className: "max-w-5xl mx-auto px-4 pt-4 pb-28 space-y-6",
 		children: [
@@ -84631,48 +85253,105 @@ var ProfileView = ({ user, authUser, authBusy, friendLinks, onSignInGoogle, onSi
 							]
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 							className: "pb-1",
-							children: [editingName ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "flex items-center justify-center sm:justify-start gap-2",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
-									type: "text",
-									value: tempName,
-									onChange: (e) => setTempName(e.target.value),
-									className: "px-3 py-1.5 rounded-xl bg-white/85 dark:bg-slate-800 border border-red-400 text-sm font-bold text-slate-900 dark:text-white",
-									maxLength: 24
-								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-									type: "button",
-									onClick: () => {
-										if (tempName.trim()) onUpdateName(tempName.trim());
-										setEditingName(false);
-										soundEngine.playCorrect();
-									},
-									className: "px-3 py-1.5 rounded-xl bg-emerald-600 text-white text-xs font-bold cursor-pointer",
-									children: "Lưu"
-								})]
-							}) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "flex items-center justify-center sm:justify-start gap-2",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", {
-									className: "font-display text-2xl font-extrabold text-slate-900 dark:text-white",
-									children: user.userName
-								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-									type: "button",
-									onClick: () => {
-										setTempName(user.userName);
-										setEditingName(true);
-									},
-									className: "text-xs font-bold text-red-600 dark:text-red-400 hover:underline cursor-pointer",
-									children: "Đổi tên"
-								})]
-							}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "text-xs text-slate-500 dark:text-slate-400 mt-1 flex flex-wrap items-center justify-center sm:justify-start gap-2",
-								children: [
-									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [user.wordsLearnedCount, " từ vựng đã học"] }),
-									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "·" }),
-									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [user.completedLessonsCount, " bài hoàn thành"] }),
-									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "·" }),
-									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: ["Gói ", user.settings.planMode === "plus" ? "CoperDE Plus" : "Miễn phí"] })
-								]
-							})]
+							children: [
+								editingName ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "flex items-center justify-center sm:justify-start gap-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+										type: "text",
+										value: tempName,
+										onChange: (e) => setTempName(e.target.value),
+										className: "px-3 py-1.5 rounded-xl bg-white/85 dark:bg-slate-800 border border-red-400 text-sm font-bold text-slate-900 dark:text-white",
+										maxLength: 24
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+										type: "button",
+										onClick: () => {
+											if (tempName.trim()) onUpdateName(tempName.trim());
+											setEditingName(false);
+											soundEngine.playCorrect();
+										},
+										className: "px-3 py-1.5 rounded-xl bg-emerald-600 text-white text-xs font-bold cursor-pointer",
+										children: "Lưu"
+									})]
+								}) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "flex items-center justify-center sm:justify-start gap-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", {
+										className: "font-display text-2xl font-extrabold text-slate-900 dark:text-white",
+										children: user.userName
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+										type: "button",
+										onClick: () => {
+											setTempName(user.userName);
+											setEditingName(true);
+										},
+										className: "text-xs font-bold text-red-600 dark:text-red-400 hover:underline cursor-pointer",
+										children: "Đổi tên"
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "text-xs text-slate-500 dark:text-slate-400 mt-1 flex flex-wrap items-center justify-center sm:justify-start gap-2",
+									children: [
+										/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [user.wordsLearnedCount, " từ vựng đã học"] }),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "·" }),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [user.completedLessonsCount, " bài hoàn thành"] }),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "·" }),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: ["Gói ", user.settings.planMode === "plus" ? "CoperDE Plus" : "Miễn phí"] })
+									]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "mt-3 flex flex-wrap items-center justify-center sm:justify-start gap-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+										className: "text-[11px] font-extrabold text-slate-500 dark:text-slate-400",
+										children: [
+											"Logo thành tích (",
+											unlockedBadgeCount,
+											"/",
+											BADGES.length,
+											"):"
+										]
+									}), badgeProgressList.map((badge) => {
+										const isSelected = selectedPinBadgeId === badge.id;
+										return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+											type: "button",
+											onClick: () => {
+												soundEngine.playPop();
+												setSelectedPinBadgeId(isSelected ? null : badge.id);
+											},
+											title: `${badge.title} (${Math.min(badge.current, badge.target)}/${badge.target})`,
+											"aria-label": badge.title,
+											className: `relative w-9 h-9 rounded-xl flex items-center justify-center transition-all cursor-pointer ${badge.unlocked ? `bg-gradient-to-br ${badge.color} text-white shadow-md hover:scale-105` : "bg-slate-200/80 dark:bg-slate-800/80 text-slate-400 dark:text-slate-500 opacity-65 hover:opacity-90"} ${isSelected ? "ring-2 ring-red-500 ring-offset-2 dark:ring-offset-slate-900 scale-105" : ""}`,
+											children: [getBadgeIcon(badge.id, "w-4 h-4"), badge.unlocked && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "absolute -top-1 -right-1 w-3 h-3 rounded-full bg-emerald-500 border-2 border-white dark:border-slate-900" })]
+										}, badge.id);
+									})]
+								}),
+								activePinBadge && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "mt-2.5 p-2.5 rounded-2xl bg-white/75 dark:bg-slate-800/85 border border-slate-200/80 dark:border-white/10 text-left flex items-center justify-between gap-3 max-w-md",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "min-w-0",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+											className: "text-xs font-extrabold text-slate-900 dark:text-white flex items-center gap-1.5",
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: activePinBadge.title }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+												className: "font-mono-num text-[11px] text-emerald-600 dark:text-emerald-400",
+												children: [
+													"(",
+													Math.min(activePinBadge.current, activePinBadge.target),
+													"/",
+													activePinBadge.target,
+													")"
+												]
+											})]
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: "text-[11px] text-slate-600 dark:text-slate-300",
+											children: activePinBadge.description
+										})]
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+										type: "button",
+										onClick: () => setSelectedPinBadgeId(null),
+										"aria-label": "Đóng chi tiết thành tích",
+										className: "text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 p-1 cursor-pointer shrink-0",
+										children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(X$1, { className: "w-3.5 h-3.5" })
+									})]
+								})
+							]
 						})]
 					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 						className: "grid grid-cols-3 gap-3 w-full sm:w-auto text-center",
@@ -84713,328 +85392,513 @@ var ProfileView = ({ user, authUser, authBusy, friendLinks, onSignInGoogle, onSi
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 				className: "liquid-glass rounded-3xl p-6 space-y-5",
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: "flex flex-col sm:flex-row sm:items-center justify-between gap-3",
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						className: "space-y-0.5",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "flex flex-col sm:flex-row sm:items-center justify-between gap-3",
 						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-							className: "flex items-center gap-2",
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Users, { className: "w-5 h-5 text-red-600 dark:text-red-400" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
-								className: "font-display text-lg font-extrabold text-slate-900 dark:text-white",
-								children: "Kết bạn qua tên & Giữ chuỗi cùng nhau"
-							})]
-						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
-							className: "text-xs text-slate-600 dark:text-slate-300",
-							children: [
-								"Tìm bạn theo tên trên Firebase, gửi lời mời giữ chuỗi cùng nhau để nhận thưởng từ",
-								" ",
-								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", {
-									className: "text-emerald-600 dark:text-emerald-400",
-									children: "+50 KC & +100 XP"
-								}),
-								"!"
-							]
-						})]
-					}), authUser ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						className: "flex items-center gap-2.5 shrink-0",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-							className: "text-right",
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-								className: "text-xs font-extrabold text-emerald-700 dark:text-emerald-300",
-								children: authUser.displayName || user.userName
-							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-								className: "text-[11px] text-slate-500 dark:text-slate-400",
-								children: "Đã liên kết Firebase"
-							})]
-						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-							type: "button",
-							disabled: authBusy,
-							onClick: onSignOutGoogle,
-							className: "min-h-[38px] px-3 py-1.5 rounded-xl bg-white/75 dark:bg-slate-800 text-xs font-bold text-slate-700 dark:text-slate-200 flex items-center gap-1.5 cursor-pointer hover:bg-rose-500/15",
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(LogOut, { className: "w-3.5 h-3.5" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Đăng xuất" })]
-						})]
-					}) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-						type: "button",
-						disabled: authBusy,
-						onClick: onSignInGoogle,
-						className: "min-h-[42px] px-4 py-2 rounded-2xl bg-red-600 hover:bg-red-700 disabled:opacity-60 text-white font-display font-extrabold text-xs shadow-[0_4px_0_#991b1b] active:translate-y-[3px] active:shadow-none flex items-center justify-center gap-2 cursor-pointer shrink-0 transition-all",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(LogIn, { className: "w-4 h-4" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: authBusy ? "Đang kết nối..." : "Đăng nhập Google (Firebase)" })]
-					})]
-				}), authUser ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: "space-y-4",
-					children: [
-						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("form", {
-							onSubmit: handleSearchCloudFriends,
-							className: "flex flex-col sm:flex-row gap-2",
+							className: "space-y-0.5",
 							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "relative flex-1",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Search, { className: "w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
-									type: "text",
-									value: cloudSearchQuery,
-									onChange: (e) => setCloudSearchQuery(e.target.value),
-									placeholder: "Tìm bạn theo tên trên CoperDE (để trống để xem gợi ý)...",
-									className: "w-full pl-9 pr-3.5 py-2.5 rounded-xl bg-white/80 dark:bg-slate-800/85 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white"
+								className: "flex items-center gap-2",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Users, { className: "w-5 h-5 text-red-600 dark:text-red-400" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
+									className: "font-display text-lg font-extrabold text-slate-900 dark:text-white",
+									children: "Kết bạn qua tên & Giữ chuỗi cùng nhau"
+								})]
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+								className: "text-xs text-slate-600 dark:text-slate-300",
+								children: [
+									"Tìm bạn theo tên trên Firebase, gửi lời mời giữ chuỗi cùng nhau để nhận thưởng từ",
+									" ",
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", {
+										className: "text-emerald-600 dark:text-emerald-400",
+										children: "+50 KC & +100 XP"
+									}),
+									"!"
+								]
+							})]
+						}), authUser ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "flex items-center gap-2.5 shrink-0",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "text-right",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+									className: "text-xs font-extrabold text-emerald-700 dark:text-emerald-300",
+									children: authUser.displayName || user.userName
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+									className: "text-[11px] text-slate-500 dark:text-slate-400",
+									children: "Đã liên kết Firebase"
 								})]
 							}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-								type: "submit",
-								disabled: cloudSearching,
-								className: "min-h-[42px] px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 disabled:opacity-60 text-white text-xs font-extrabold flex items-center justify-center gap-1.5 cursor-pointer shrink-0",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Search, { className: "w-4 h-4" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: cloudSearching ? "Đang tìm..." : "Tìm theo tên" })]
+								type: "button",
+								disabled: authBusy,
+								onClick: onSignOutGoogle,
+								className: "min-h-[38px] px-3 py-1.5 rounded-xl bg-white/75 dark:bg-slate-800 text-xs font-bold text-slate-700 dark:text-slate-200 flex items-center gap-1.5 cursor-pointer hover:bg-rose-500/15",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(LogOut, { className: "w-3.5 h-3.5" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Đăng xuất" })]
 							})]
-						}),
-						cloudSearchResults && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-							className: "space-y-2 pt-1",
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-400",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
-									"Kết quả tìm kiếm (",
-									cloudSearchResults.length,
-									")"
-								] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-									type: "button",
-									onClick: () => setCloudSearchResults(null),
-									className: "text-red-600 dark:text-red-400 hover:underline cursor-pointer",
-									children: "Đóng"
-								})]
-							}), cloudSearchResults.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-								className: "p-4 rounded-2xl bg-white/55 dark:bg-slate-800/55 text-xs text-slate-600 dark:text-slate-300 text-center",
-								children: "Chưa tìm thấy người học phù hợp. Hãy thử tên khác hoặc mời bạn bè đăng nhập Google vào CoperDE!"
-							}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-								className: "grid grid-cols-1 md:grid-cols-2 gap-2.5",
-								children: cloudSearchResults.map((profile) => {
-									const existing = friendLinks.find((l) => l.participants.includes(profile.uid));
-									return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-										className: "p-3.5 rounded-2xl bg-white/65 dark:bg-slate-800/65 flex items-center justify-between gap-3",
-										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-											className: "flex items-center gap-3 min-w-0",
-											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-												className: "w-10 h-10 rounded-full flex items-center justify-center text-white font-display font-extrabold text-sm shrink-0",
-												style: { backgroundColor: profile.avatarColor || "#15803d" },
-												children: profile.displayName.charAt(0).toUpperCase()
-											}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-												className: "min-w-0",
-												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-													className: "font-display font-bold text-sm text-slate-900 dark:text-white truncate",
-													children: profile.displayName
-												}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-													className: "text-[11px] text-slate-500 dark:text-slate-400 font-mono-num",
-													children: [
-														profile.streak,
-														" ngày · ",
-														profile.xp,
-														" XP"
-													]
-												})]
-											})]
-										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-											className: "flex items-center gap-1.5 shrink-0",
-											children: existing?.status === "accepted" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-												className: "text-xs font-bold text-emerald-600 dark:text-emerald-400",
-												children: "Đã kết bạn"
-											}) : existing?.status === "pending" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-												className: "text-xs font-bold text-amber-600 dark:text-amber-400",
-												children: "Đang chờ"
-											}) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-												type: "button",
-												disabled: busyLinkAction === profile.uid,
-												onClick: async () => {
-													setBusyLinkAction(profile.uid);
-													try {
-														await sendFriendInvite({
-															uid: authUser.uid,
-															displayName: user.userName,
-															streak: user.streak,
-															xp: user.xp
-														}, profile, false);
-														soundEngine.playCorrect();
-														onNotify(`Đã gửi lời mời kết bạn tới ${profile.displayName}!`);
-													} finally {
-														setBusyLinkAction(null);
-													}
-												},
-												className: "px-2.5 py-1.5 rounded-xl bg-white dark:bg-slate-700 text-slate-800 dark:text-white text-xs font-bold cursor-pointer hover:bg-slate-100",
-												children: "Kết bạn"
-											}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-												type: "button",
-												disabled: busyLinkAction === profile.uid,
-												onClick: async () => {
-													setBusyLinkAction(profile.uid);
-													try {
-														await sendFriendInvite({
-															uid: authUser.uid,
-															displayName: user.userName,
-															streak: user.streak,
-															xp: user.xp
-														}, profile, true);
-														soundEngine.playChest();
-														onNotify(`Đã gửi lời mời kết bạn + giữ chuỗi cùng ${profile.displayName}!`);
-													} finally {
-														setBusyLinkAction(null);
-													}
-												},
-												className: "px-2.5 py-1.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold flex items-center gap-1 cursor-pointer",
-												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Flame, { className: "w-3 h-3" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "+ Giữ chuỗi" })]
-											})] })
-										})]
-									}, profile.uid);
-								})
-							})]
-						}),
-						(incomingFriendRequests.length > 0 || incomingDuoInvites.length > 0) && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-							className: "space-y-2.5",
-							children: [
-								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "text-xs font-extrabold text-red-600 dark:text-red-400",
-									children: [
-										"LỜI MỜI ĐẾN (",
-										incomingFriendRequests.length + incomingDuoInvites.length,
-										")"
-									]
-								}),
-								incomingFriendRequests.map((req) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "p-3.5 rounded-2xl bg-red-500/10 border border-red-400/35 flex flex-col sm:flex-row sm:items-center justify-between gap-3",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-										className: "font-display font-extrabold text-sm text-slate-900 dark:text-white",
-										children: [req.fromName, " muốn kết bạn với bạn"]
-									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-										className: "text-xs text-slate-600 dark:text-slate-300",
-										children: req.duoStatus === "pending" ? "Kèm lời mời Giữ Chuỗi Cùng Nhau (Thưởng ngay +50 KC & +100 XP khi đồng ý!)" : `${req.fromStreak} ngày chuỗi · ${req.fromXp} XP`
-									})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-										className: "flex items-center gap-2 shrink-0",
-										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-											type: "button",
-											disabled: busyLinkAction === req.id,
-											onClick: async () => {
-												setBusyLinkAction(req.id);
-												try {
-													await respondToFriendInvite(req, myUid, true, {
-														displayName: user.userName,
-														streak: user.streak,
-														xp: user.xp
-													});
-													soundEngine.playFanfare();
-													onNotify(`Đã trở thành bạn bè với ${req.fromName}!`);
-												} finally {
-													setBusyLinkAction(null);
-												}
-											},
-											className: "px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold cursor-pointer",
-											children: "Chấp nhận"
-										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-											type: "button",
-											disabled: busyLinkAction === req.id,
-											onClick: async () => {
-												setBusyLinkAction(req.id);
-												try {
-													await respondToFriendInvite(req, myUid, false, {
-														displayName: user.userName,
-														streak: user.streak,
-														xp: user.xp
-													});
-													soundEngine.playPop();
-												} finally {
-													setBusyLinkAction(null);
-												}
-											},
-											className: "px-3 py-2 rounded-xl bg-white/75 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-bold cursor-pointer",
-											children: "Từ chối"
+						}) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+							type: "button",
+							disabled: authBusy,
+							onClick: onSignInGoogle,
+							className: "min-h-[42px] px-4 py-2 rounded-2xl bg-red-600 hover:bg-red-700 disabled:opacity-60 text-white font-display font-extrabold text-xs shadow-[0_4px_0_#991b1b] active:translate-y-[3px] active:shadow-none flex items-center justify-center gap-2 cursor-pointer shrink-0 transition-all",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(LogIn, { className: "w-4 h-4" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: authBusy ? "Đang kết nối..." : "Đăng nhập Google (Firebase)" })]
+						})]
+					}),
+					authError && !authUser && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "rounded-2xl bg-rose-500/12 border border-rose-400/45 p-4 space-y-3",
+						children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "flex items-start justify-between gap-2",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "flex items-start gap-2.5",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TriangleAlert, { className: "w-5 h-5 text-rose-600 dark:text-rose-400 shrink-0 mt-0.5" }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "space-y-1",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: "font-display font-extrabold text-sm text-rose-800 dark:text-rose-200",
+											children: "Cần cấp phép tên miền để đăng nhập Google trên GitHub Pages"
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+											className: "text-xs text-slate-700 dark:text-slate-200",
+											children: authError.message
 										})]
 									})]
-								}, req.id)),
-								incomingDuoInvites.map((link) => {
-									const partnerName = link.fromUid === myUid ? link.toName : link.fromName;
-									return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-										className: "p-3.5 rounded-2xl bg-amber-500/15 border border-amber-400/45 flex flex-col sm:flex-row sm:items-center justify-between gap-3",
-										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-											className: "flex items-center gap-2.5",
-											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Flame, { className: "w-5 h-5 text-orange-500 fill-orange-500 shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-												className: "font-display font-extrabold text-sm text-slate-900 dark:text-white",
-												children: [partnerName, " mời bạn Giữ Chuỗi Cùng Nhau!"]
-											}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-												className: "text-xs text-slate-700 dark:text-slate-200",
-												children: "Chấp nhận để mở khóa quà khởi đầu +50 KC & +100 XP cho cả hai!"
-											})] })]
-										}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+									type: "button",
+									onClick: onDismissAuthError,
+									"aria-label": "Đóng thông báo lỗi",
+									className: "text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 p-1 cursor-pointer shrink-0",
+									children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(X$1, { className: "w-4 h-4" })
+								})]
+							}),
+							authError.code === "auth/unauthorized-domain" && authError.hostname && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "rounded-xl bg-white/80 dark:bg-slate-900/70 p-3 space-y-2 text-xs text-slate-700 dark:text-slate-200",
+								children: [
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "flex flex-wrap items-center justify-between gap-2",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
+											"Tên miền GitHub Pages hiện tại:",
+											" ",
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("code", {
+												className: "px-2 py-0.5 rounded bg-slate-200/80 dark:bg-slate-800 font-mono font-bold text-rose-700 dark:text-rose-300",
+												children: authError.hostname
+											})
+										] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+											type: "button",
+											onClick: () => {
+												navigator.clipboard?.writeText(authError.hostname);
+												soundEngine.playCorrect();
+												setCopiedDomain(true);
+												setTimeout(() => setCopiedDomain(false), 2e3);
+											},
+											className: "px-2.5 py-1 rounded-lg bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-[11px] font-bold flex items-center gap-1 cursor-pointer",
+											children: [copiedDomain ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Check, { className: "w-3 h-3" }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Copy, { className: "w-3 h-3" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: copiedDomain ? "Đã chép" : "Chép tên miền" })]
+										})]
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("ol", {
+										className: "list-decimal pl-4 space-y-1 text-[11px] text-slate-600 dark:text-slate-300",
+										children: [
+											/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", { children: [
+												"Mở ",
+												/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "Firebase Console → Authentication → Settings → Authorized domains" }),
+												"."
+											] }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", { children: [
+												"Nhấn ",
+												/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "Add domain" }),
+												", dán ",
+												/* @__PURE__ */ (0, import_jsx_runtime.jsx)("code", {
+													className: "font-mono font-bold",
+													children: authError.hostname
+												}),
+												" và lưu lại."
+											] }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", { children: [
+												"Quay lại trang này và nhấn ",
+												/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "Đăng nhập Google" }),
+												"."
+											] })
+										]
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "flex flex-wrap gap-2 pt-1",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", {
+											href: authError.firebaseAuthSettingsUrl,
+											target: "_blank",
+											rel: "noopener noreferrer",
+											className: "px-3 py-1.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold inline-flex items-center gap-1.5",
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(ExternalLink, { className: "w-3.5 h-3.5" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Mở Firebase Authorized Domains" })]
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+											type: "button",
+											disabled: authBusy,
+											onClick: onSignInGoogle,
+											className: "px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold cursor-pointer",
+											children: "Thử đăng nhập lại"
+										})]
+									})
+								]
+							}),
+							authError.isInAppBrowser && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "rounded-xl bg-white/80 dark:bg-slate-900/70 p-3 text-[11px] text-slate-700 dark:text-slate-200",
+								children: [
+									"Mẹo: Bạn đang mở bằng trình duyệt tích hợp (Messenger/Zalo/Facebook). Hãy bấm biểu tượng ",
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "⋯" }),
+									" ở góc màn hình và chọn ",
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "Mở bằng Safari / Chrome" }),
+									" để đăng nhập Google thành công."
+								]
+							})
+						]
+					}),
+					authUser ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "space-y-4",
+						children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("form", {
+								onSubmit: handleSearchCloudFriends,
+								className: "flex flex-col sm:flex-row gap-2",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "relative flex-1",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Search, { className: "w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+										type: "text",
+										value: cloudSearchQuery,
+										onChange: (e) => setCloudSearchQuery(e.target.value),
+										placeholder: "Tìm bạn theo tên trên CoperDE (để trống để xem gợi ý)...",
+										className: "w-full pl-9 pr-3.5 py-2.5 rounded-xl bg-white/80 dark:bg-slate-800/85 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white"
+									})]
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+									type: "submit",
+									disabled: cloudSearching,
+									className: "min-h-[42px] px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 disabled:opacity-60 text-white text-xs font-extrabold flex items-center justify-center gap-1.5 cursor-pointer shrink-0",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Search, { className: "w-4 h-4" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: cloudSearching ? "Đang tìm..." : "Tìm theo tên" })]
+								})]
+							}),
+							cloudSearchResults && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "space-y-2 pt-1",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-400",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
+										"Kết quả tìm kiếm (",
+										cloudSearchResults.length,
+										")"
+									] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+										type: "button",
+										onClick: () => setCloudSearchResults(null),
+										className: "text-red-600 dark:text-red-400 hover:underline cursor-pointer",
+										children: "Đóng"
+									})]
+								}), cloudSearchResults.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+									className: "p-4 rounded-2xl bg-white/55 dark:bg-slate-800/55 text-xs text-slate-600 dark:text-slate-300 text-center",
+									children: "Chưa tìm thấy người học phù hợp. Hãy thử tên khác hoặc mời bạn bè đăng nhập Google vào CoperDE!"
+								}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+									className: "grid grid-cols-1 md:grid-cols-2 gap-2.5",
+									children: cloudSearchResults.map((profile) => {
+										const existing = friendLinks.find((l) => l.participants.includes(profile.uid));
+										return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+											className: "p-3.5 rounded-2xl bg-white/65 dark:bg-slate-800/65 flex items-center justify-between gap-3",
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+												type: "button",
+												onClick: () => openCloudFriendProfile(profile.uid, {
+													name: profile.displayName,
+													handle: profile.handle,
+													streak: profile.streak,
+													xp: profile.xp,
+													avatarColor: profile.avatarColor,
+													profile
+												}),
+												className: "flex items-center gap-3 min-w-0 text-left cursor-pointer group",
+												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+													className: "w-10 h-10 rounded-full flex items-center justify-center text-white font-display font-extrabold text-sm shrink-0 group-hover:scale-105 transition-transform",
+													style: { backgroundColor: profile.avatarColor || "#15803d" },
+													children: profile.displayName.charAt(0).toUpperCase()
+												}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+													className: "min-w-0",
+													children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+														className: "font-display font-bold text-sm text-slate-900 dark:text-white truncate group-hover:text-red-600 dark:group-hover:text-red-400",
+														children: profile.displayName
+													}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+														className: "text-[11px] text-slate-500 dark:text-slate-400 font-mono-num",
+														children: [
+															profile.streak,
+															" ngày · ",
+															profile.xp,
+															" XP"
+														]
+													})]
+												})]
+											}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+												className: "flex items-center gap-1.5 shrink-0",
+												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+													type: "button",
+													onClick: () => openCloudFriendProfile(profile.uid, {
+														name: profile.displayName,
+														handle: profile.handle,
+														streak: profile.streak,
+														xp: profile.xp,
+														avatarColor: profile.avatarColor,
+														profile
+													}),
+													title: "Xem hồ sơ & Linh vật",
+													"aria-label": "Xem hồ sơ & Linh vật",
+													className: "p-1.5 rounded-xl bg-white/80 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-sky-500 hover:text-white cursor-pointer",
+													children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Eye, { className: "w-3.5 h-3.5" })
+												}), existing?.status === "accepted" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+													className: "text-xs font-bold text-emerald-600 dark:text-emerald-400",
+													children: "Đã kết bạn"
+												}) : existing?.status === "pending" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+													className: "text-xs font-bold text-amber-600 dark:text-amber-400",
+													children: "Đang chờ"
+												}) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+													type: "button",
+													disabled: busyLinkAction === profile.uid,
+													onClick: async () => {
+														setBusyLinkAction(profile.uid);
+														try {
+															await sendFriendInvite({
+																uid: authUser.uid,
+																displayName: user.userName,
+																streak: user.streak,
+																xp: user.xp
+															}, profile, false);
+															soundEngine.playCorrect();
+															onNotify(`Đã gửi lời mời kết bạn tới ${profile.displayName}!`);
+														} finally {
+															setBusyLinkAction(null);
+														}
+													},
+													className: "px-2.5 py-1.5 rounded-xl bg-white dark:bg-slate-700 text-slate-800 dark:text-white text-xs font-bold cursor-pointer hover:bg-slate-100",
+													children: "Kết bạn"
+												}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+													type: "button",
+													disabled: busyLinkAction === profile.uid,
+													onClick: async () => {
+														setBusyLinkAction(profile.uid);
+														try {
+															await sendFriendInvite({
+																uid: authUser.uid,
+																displayName: user.userName,
+																streak: user.streak,
+																xp: user.xp
+															}, profile, true);
+															soundEngine.playChest();
+															onNotify(`Đã gửi lời mời kết bạn + giữ chuỗi cùng ${profile.displayName}!`);
+														} finally {
+															setBusyLinkAction(null);
+														}
+													},
+													className: "px-2.5 py-1.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold flex items-center gap-1 cursor-pointer",
+													children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Flame, { className: "w-3 h-3" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "+ Giữ chuỗi" })]
+												})] })]
+											})]
+										}, profile.uid);
+									})
+								})]
+							}),
+							(incomingFriendRequests.length > 0 || incomingDuoInvites.length > 0) && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "space-y-2.5",
+								children: [
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "text-xs font-extrabold text-red-600 dark:text-red-400",
+										children: [
+											"LỜI MỜI ĐẾN (",
+											incomingFriendRequests.length + incomingDuoInvites.length,
+											")"
+										]
+									}),
+									incomingFriendRequests.map((req) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "p-3.5 rounded-2xl bg-red-500/10 border border-red-400/35 flex flex-col sm:flex-row sm:items-center justify-between gap-3",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+											className: "font-display font-extrabold text-sm text-slate-900 dark:text-white",
+											children: [req.fromName, " muốn kết bạn với bạn"]
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: "text-xs text-slate-600 dark:text-slate-300",
+											children: req.duoStatus === "pending" ? "Kèm lời mời Giữ Chuỗi Cùng Nhau (Thưởng ngay +50 KC & +100 XP khi đồng ý!)" : `${req.fromStreak} ngày chuỗi · ${req.fromXp} XP`
+										})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 											className: "flex items-center gap-2 shrink-0",
 											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 												type: "button",
-												disabled: busyLinkAction === link.id,
+												disabled: busyLinkAction === req.id,
 												onClick: async () => {
-													setBusyLinkAction(link.id);
+													setBusyLinkAction(req.id);
 													try {
-														await respondToDuoInvite(link, myUid, true);
+														await respondToFriendInvite(req, myUid, true, {
+															displayName: user.userName,
+															streak: user.streak,
+															xp: user.xp
+														});
 														soundEngine.playFanfare();
-														onNotify(`Đã bật Giữ Chuỗi Cùng Nhau với ${partnerName}! Hãy bấm Nhận thưởng!`);
+														onNotify(`Đã trở thành bạn bè với ${req.fromName}!`);
 													} finally {
 														setBusyLinkAction(null);
 													}
 												},
-												className: "px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-extrabold cursor-pointer",
-												children: "Đồng ý giữ chuỗi"
+												className: "px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold cursor-pointer",
+												children: "Chấp nhận"
 											}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 												type: "button",
-												disabled: busyLinkAction === link.id,
+												disabled: busyLinkAction === req.id,
 												onClick: async () => {
-													setBusyLinkAction(link.id);
+													setBusyLinkAction(req.id);
 													try {
-														await respondToDuoInvite(link, myUid, false);
+														await respondToFriendInvite(req, myUid, false, {
+															displayName: user.userName,
+															streak: user.streak,
+															xp: user.xp
+														});
+														soundEngine.playPop();
 													} finally {
 														setBusyLinkAction(null);
 													}
 												},
 												className: "px-3 py-2 rounded-xl bg-white/75 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-bold cursor-pointer",
-												children: "Để sau"
+												children: "Từ chối"
 											})]
 										})]
-									}, `duo-${link.id}`);
-								})
-							]
-						}),
-						acceptedCloudFriends.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-							className: "space-y-2.5",
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "text-xs font-extrabold text-emerald-700 dark:text-emerald-300",
-								children: [
-									"BẠN BÈ & CHUỖI CÙNG HỌC (",
-									acceptedCloudFriends.length,
-									")"
+									}, req.id)),
+									incomingDuoInvites.map((link) => {
+										const partnerName = link.fromUid === myUid ? link.toName : link.fromName;
+										return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+											className: "p-3.5 rounded-2xl bg-amber-500/15 border border-amber-400/45 flex flex-col sm:flex-row sm:items-center justify-between gap-3",
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+												className: "flex items-center gap-2.5",
+												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Flame, { className: "w-5 h-5 text-orange-500 fill-orange-500 shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+													className: "font-display font-extrabold text-sm text-slate-900 dark:text-white",
+													children: [partnerName, " mời bạn Giữ Chuỗi Cùng Nhau!"]
+												}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+													className: "text-xs text-slate-700 dark:text-slate-200",
+													children: "Chấp nhận để mở khóa quà khởi đầu +50 KC & +100 XP cho cả hai!"
+												})] })]
+											}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+												className: "flex items-center gap-2 shrink-0",
+												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+													type: "button",
+													disabled: busyLinkAction === link.id,
+													onClick: async () => {
+														setBusyLinkAction(link.id);
+														try {
+															await respondToDuoInvite(link, myUid, true);
+															soundEngine.playFanfare();
+															onNotify(`Đã bật Giữ Chuỗi Cùng Nhau với ${partnerName}! Hãy bấm Nhận thưởng!`);
+														} finally {
+															setBusyLinkAction(null);
+														}
+													},
+													className: "px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-extrabold cursor-pointer",
+													children: "Đồng ý giữ chuỗi"
+												}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+													type: "button",
+													disabled: busyLinkAction === link.id,
+													onClick: async () => {
+														setBusyLinkAction(link.id);
+														try {
+															await respondToDuoInvite(link, myUid, false);
+														} finally {
+															setBusyLinkAction(null);
+														}
+													},
+													className: "px-3 py-2 rounded-xl bg-white/75 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-bold cursor-pointer",
+													children: "Để sau"
+												})]
+											})]
+										}, `duo-${link.id}`);
+									})
 								]
-							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-								className: "grid grid-cols-1 md:grid-cols-2 gap-3",
-								children: acceptedCloudFriends.map((link) => {
-									const amFrom = link.fromUid === myUid;
-									const partnerName = amFrom ? link.toName : link.fromName;
-									const partnerStreak = amFrom ? link.toStreak : link.fromStreak;
-									const partnerXp = amFrom ? link.toXp : link.fromXp;
-									const myClaimedTier = amFrom ? link.fromClaimedTier : link.toClaimedTier;
-									const sharedDays = Math.max(link.duoStreakDays, link.duoStatus === "active" ? Math.min(user.streak, partnerStreak) + 1 : 0);
-									const nextTier = DUO_STREAK_REWARD_TIERS.find((t) => t.tier > myClaimedTier);
-									const canClaimNext = link.duoStatus === "active" && nextTier && sharedDays >= nextTier.minDays;
-									return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-										className: "p-4 rounded-2xl bg-white/70 dark:bg-slate-800/70 space-y-3 border border-white/80 dark:border-white/10",
-										children: [
-											/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-												className: "flex items-center justify-between gap-2",
-												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-													className: "flex items-center gap-3 min-w-0",
+							}),
+							outgoingFriendRequests.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "text-xs text-slate-500 dark:text-slate-400",
+								children: [
+									"Đang chờ phản hồi kết bạn từ:",
+									" ",
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", {
+										className: "text-slate-700 dark:text-slate-200",
+										children: outgoingFriendRequests.map((r) => r.toName).join(", ")
+									})
+								]
+							})
+						]
+					}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+						className: "rounded-2xl bg-amber-500/10 border border-amber-400/35 p-4 text-xs text-slate-700 dark:text-slate-200",
+						children: "Đăng nhập tài khoản Google ở góc trên bên phải để tìm kiếm người học khác theo tên thật, xem linh vật của bạn bè và nhận thưởng KC + XP khi giữ chuỗi chung!"
+					})
+				]
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "liquid-glass rounded-3xl p-6 space-y-5",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "flex flex-col sm:flex-row sm:items-center justify-between gap-2",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "flex items-center gap-2",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Users, { className: "w-5 h-5 text-emerald-600 dark:text-emerald-400" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
+								className: "font-display text-lg font-extrabold text-slate-900 dark:text-white",
+								children: "Bạn bè"
+							})]
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "flex items-center gap-1.5 text-xs font-bold text-orange-600 dark:text-orange-400",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Flame, { className: "w-4 h-4 fill-orange-500" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: activeDuoCount > 0 ? `${activeDuoCount} chuỗi chung đang hoạt động` : "Chuỗi chung & hồ sơ linh vật bạn bè" })]
+						})]
+					}),
+					authUser && acceptedCloudFriends.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "space-y-2.5",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "text-xs font-extrabold text-emerald-700 dark:text-emerald-300",
+							children: [
+								"CHUỖI CHUNG TRÊN FIREBASE (",
+								acceptedCloudFriends.length,
+								")"
+							]
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+							className: "grid grid-cols-1 md:grid-cols-2 gap-3",
+							children: acceptedCloudFriends.map((link) => {
+								const amFrom = link.fromUid === myUid;
+								const partnerUid = amFrom ? link.toUid : link.fromUid;
+								const partnerName = amFrom ? link.toName : link.fromName;
+								const partnerStreak = amFrom ? link.toStreak : link.fromStreak;
+								const partnerXp = amFrom ? link.toXp : link.fromXp;
+								const myClaimedTier = amFrom ? link.fromClaimedTier : link.toClaimedTier;
+								const sharedDays = Math.max(link.duoStreakDays, link.duoStatus === "active" ? Math.min(user.streak, partnerStreak) + 1 : 0);
+								const nextTier = DUO_STREAK_REWARD_TIERS.find((t) => t.tier > myClaimedTier);
+								const canClaimNext = link.duoStatus === "active" && nextTier && sharedDays >= nextTier.minDays;
+								return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "p-4 rounded-2xl bg-white/70 dark:bg-slate-800/70 space-y-3 border border-white/80 dark:border-white/10",
+									children: [
+										/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+											className: "flex items-center justify-between gap-2",
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+												type: "button",
+												onClick: () => openCloudFriendProfile(partnerUid, {
+													name: partnerName,
+													streak: partnerStreak,
+													xp: partnerXp,
+													sharedDays,
+													duoStatus: link.duoStatus
+												}),
+												className: "flex items-center gap-3 min-w-0 text-left cursor-pointer group",
+												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+													className: "w-10 h-10 rounded-full bg-gradient-to-br from-red-600 to-emerald-600 text-white font-display font-extrabold text-sm flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform",
+													children: partnerName.charAt(0).toUpperCase()
+												}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+													className: "min-w-0",
 													children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-														className: "w-10 h-10 rounded-full bg-gradient-to-br from-red-600 to-emerald-600 text-white font-display font-extrabold text-sm flex items-center justify-center shrink-0",
-														children: partnerName.charAt(0).toUpperCase()
+														className: "font-display font-extrabold text-sm text-slate-900 dark:text-white truncate group-hover:text-red-600 dark:group-hover:text-red-400",
+														children: partnerName
 													}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-														className: "min-w-0",
-														children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-															className: "font-display font-extrabold text-sm text-slate-900 dark:text-white truncate",
-															children: partnerName
-														}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-															className: "text-xs text-slate-500 dark:text-slate-400 font-mono-num",
-															children: [
-																partnerStreak,
-																" ngày · ",
-																partnerXp,
-																" XP"
-															]
-														})]
+														className: "text-xs text-slate-500 dark:text-slate-400 font-mono-num",
+														children: [
+															partnerStreak,
+															" ngày · ",
+															partnerXp,
+															" XP"
+														]
 													})]
+												})]
+											}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+												className: "flex items-center gap-1.5 shrink-0",
+												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+													type: "button",
+													onClick: () => openCloudFriendProfile(partnerUid, {
+														name: partnerName,
+														streak: partnerStreak,
+														xp: partnerXp,
+														sharedDays,
+														duoStatus: link.duoStatus
+													}),
+													className: "px-2.5 py-1.5 rounded-xl bg-sky-500/15 hover:bg-sky-500 hover:text-white text-sky-700 dark:text-sky-300 text-xs font-bold flex items-center gap-1 cursor-pointer transition-colors",
+													children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Eye, { className: "w-3.5 h-3.5" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Hồ sơ" })]
 												}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 													type: "button",
 													onClick: () => deleteFriendLinkById(link.id),
@@ -85043,411 +85907,353 @@ var ProfileView = ({ user, authUser, authBusy, friendLinks, onSignInGoogle, onSi
 													className: "w-8 h-8 rounded-xl hover:bg-rose-500/15 text-slate-400 hover:text-rose-500 flex items-center justify-center cursor-pointer",
 													children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Trash2, { className: "w-3.5 h-3.5" })
 												})]
-											}),
-											link.duoStatus === "none" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+											})]
+										}),
+										link.duoStatus === "none" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+											type: "button",
+											disabled: busyLinkAction === link.id,
+											onClick: async () => {
+												setBusyLinkAction(link.id);
+												try {
+													await sendDuoStreakInvite(link, myUid);
+													soundEngine.playChest();
+													onNotify(`Đã gửi lời mời giữ chuỗi tới ${partnerName}!`);
+												} finally {
+													setBusyLinkAction(null);
+												}
+											},
+											className: "w-full py-2 px-3 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-extrabold flex items-center justify-center gap-1.5 cursor-pointer",
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Flame, { className: "w-3.5 h-3.5" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Mời giữ chuỗi cùng nhau (+50 KC · +100 XP)" })]
+										}),
+										link.duoStatus === "pending" && link.duoRequesterUid === myUid && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+											className: "text-xs font-bold text-amber-600 dark:text-amber-400 py-1",
+											children: [
+												"Đã gửi lời mời giữ chuỗi — đang chờ ",
+												partnerName,
+												" đồng ý..."
+											]
+										}),
+										link.duoStatus === "active" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+											className: "space-y-2 pt-1 border-t border-slate-200/60 dark:border-white/10",
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+												className: "flex items-center justify-between text-xs font-bold",
+												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+													className: "text-orange-600 dark:text-orange-400 flex items-center gap-1",
+													children: [
+														/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Flame, { className: "w-3.5 h-3.5 fill-orange-500" }),
+														"Chuỗi chung: ",
+														sharedDays,
+														" ngày"
+													]
+												}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+													className: "text-slate-500 dark:text-slate-400 font-mono-num",
+													children: [
+														"Đã nhận ",
+														myClaimedTier,
+														"/",
+														DUO_STREAK_REWARD_TIERS.length,
+														" mốc"
+													]
+												})]
+											}), canClaimNext && nextTier ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 												type: "button",
 												disabled: busyLinkAction === link.id,
 												onClick: async () => {
 													setBusyLinkAction(link.id);
 													try {
-														await sendDuoStreakInvite(link, myUid);
-														soundEngine.playChest();
-														onNotify(`Đã gửi lời mời giữ chuỗi tới ${partnerName}!`);
+														await claimDuoStreakRewardTier(link, myUid, nextTier.tier);
+														soundEngine.playFanfare();
+														onClaimDuoReward(nextTier.kc, nextTier.xp, `Thưởng giữ chuỗi cùng ${partnerName}: +${nextTier.kc} KC & +${nextTier.xp} XP!`);
 													} finally {
 														setBusyLinkAction(null);
 													}
 												},
-												className: "w-full py-2 px-3 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-extrabold flex items-center justify-center gap-1.5 cursor-pointer",
-												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Flame, { className: "w-3.5 h-3.5" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Mời giữ chuỗi cùng nhau (+50 KC · +100 XP)" })]
-											}),
-											link.duoStatus === "pending" && link.duoRequesterUid === myUid && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-												className: "text-xs font-bold text-amber-600 dark:text-amber-400 py-1",
+												className: "w-full py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-display font-extrabold text-xs shadow-[0_3px_0_#047857] active:translate-y-[2px] active:shadow-none flex items-center justify-center gap-1.5 cursor-pointer",
+												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Gem, { className: "w-3.5 h-3.5" }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
+													"Nhận thưởng ",
+													nextTier.title,
+													" (+",
+													nextTier.kc,
+													" KC · +",
+													nextTier.xp,
+													" XP)"
+												] })]
+											}) : nextTier ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+												className: "text-[11px] text-slate-600 dark:text-slate-300",
 												children: [
-													"Đã gửi lời mời giữ chuỗi — đang chờ ",
-													partnerName,
-													" đồng ý..."
+													"Mốc thưởng tiếp theo (",
+													nextTier.minDays,
+													" ngày): +",
+													nextTier.kc,
+													" KC & +",
+													nextTier.xp,
+													" XP"
 												]
-											}),
-											link.duoStatus === "active" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-												className: "space-y-2 pt-1 border-t border-slate-200/60 dark:border-white/10",
-												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-													className: "flex items-center justify-between text-xs font-bold",
-													children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
-														className: "text-orange-600 dark:text-orange-400 flex items-center gap-1",
-														children: [
-															/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Flame, { className: "w-3.5 h-3.5 fill-orange-500" }),
-															"Chuỗi chung: ",
-															sharedDays,
-															" ngày"
-														]
-													}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
-														className: "text-slate-500 dark:text-slate-400 font-mono-num",
-														children: [
-															"Đã nhận ",
-															myClaimedTier,
-															"/",
-															DUO_STREAK_REWARD_TIERS.length,
-															" mốc"
-														]
-													})]
-												}), canClaimNext && nextTier ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-													type: "button",
-													disabled: busyLinkAction === link.id,
-													onClick: async () => {
-														setBusyLinkAction(link.id);
-														try {
-															await claimDuoStreakRewardTier(link, myUid, nextTier.tier);
-															soundEngine.playFanfare();
-															onClaimDuoReward(nextTier.kc, nextTier.xp, `Thưởng giữ chuỗi cùng ${partnerName}: +${nextTier.kc} KC & +${nextTier.xp} XP!`);
-														} finally {
-															setBusyLinkAction(null);
-														}
-													},
-													className: "w-full py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-display font-extrabold text-xs shadow-[0_3px_0_#047857] active:translate-y-[2px] active:shadow-none flex items-center justify-center gap-1.5 cursor-pointer",
-													children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Gem, { className: "w-3.5 h-3.5" }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
-														"Nhận thưởng ",
-														nextTier.title,
-														" (+",
-														nextTier.kc,
-														" KC · +",
-														nextTier.xp,
-														" XP)"
-													] })]
-												}) : nextTier ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-													className: "text-[11px] text-slate-600 dark:text-slate-300",
-													children: [
-														"Mốc thưởng tiếp theo (",
-														nextTier.minDays,
-														" ngày): +",
-														nextTier.kc,
-														" KC & +",
-														nextTier.xp,
-														" XP"
-													]
-												}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-													className: "text-[11px] font-bold text-emerald-600 dark:text-emerald-400",
-													children: "Đã hoàn thành toàn bộ mốc thưởng giữ chuỗi!"
-												})]
-											})
-										]
-									}, link.id);
-								})
-							})]
-						}),
-						outgoingFriendRequests.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-							className: "text-xs text-slate-500 dark:text-slate-400",
-							children: [
-								"Đang chờ phản hồi kết bạn từ:",
-								" ",
-								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", {
-									className: "text-slate-700 dark:text-slate-200",
-									children: outgoingFriendRequests.map((r) => r.toName).join(", ")
-								})
-							]
-						})
-					]
-				}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-					className: "rounded-2xl bg-amber-500/10 border border-amber-400/35 p-4 text-xs text-slate-700 dark:text-slate-200",
-					children: "Đăng nhập tài khoản Google ở góc trên bên phải để tìm kiếm người học khác theo tên thật, gửi lời mời kết bạn và nhận thưởng KC + XP khi giữ chuỗi cùng nhau!"
-				})]
-			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "grid grid-cols-1 lg:grid-cols-2 gap-6",
-				children: [
-					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						className: "liquid-glass rounded-3xl p-6 space-y-4",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-							className: "flex items-center gap-2",
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Award, { className: "w-5 h-5 text-amber-500" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
-								className: "font-display text-lg font-extrabold text-slate-900 dark:text-white",
-								children: "Huy hiệu thành tích"
-							})]
-						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-							className: "space-y-3",
-							children: BADGES.map((badge) => {
-								const current = badge.metric === "xp" ? user.xp : badge.metric === "streak" ? user.streak : badge.metric === "perfect" ? user.perfectLessonsCount : badge.metric === "jumps" ? user.unitJumpsCount : user.completedLessonsCount;
-								const unlocked = current >= badge.target;
-								const pct = Math.min(100, Math.round(current / badge.target * 100));
-								return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "p-3.5 rounded-2xl bg-white/60 dark:bg-slate-800/60 flex items-center gap-3.5",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-										className: `w-12 h-12 rounded-2xl bg-gradient-to-br ${badge.color} flex items-center justify-center text-white shrink-0 ${unlocked ? "opacity-100 shadow-md" : "opacity-35 grayscale"}`,
-										children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Award, { className: "w-6 h-6" })
-									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-										className: "flex-1 min-w-0 space-y-1",
-										children: [
-											/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-												className: "flex items-center justify-between gap-2",
-												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-													className: "font-display font-bold text-sm text-slate-900 dark:text-white truncate",
-													children: badge.title
-												}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
-													className: "font-mono-num text-xs font-bold text-slate-500 dark:text-slate-400",
-													children: [
-														Math.min(current, badge.target),
-														"/",
-														badge.target
-													]
-												})]
-											}),
-											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-												className: "text-xs text-slate-500 dark:text-slate-400",
-												children: badge.description
-											}),
-											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-												className: "h-2 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden",
-												children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-													className: `h-full rounded-full bg-gradient-to-r ${badge.color}`,
-													style: { width: `${pct}%` }
-												})
-											})
-										]
-									})]
-								}, badge.id);
+											}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+												className: "text-[11px] font-bold text-emerald-600 dark:text-emerald-400",
+												children: "Đã hoàn thành toàn bộ mốc thưởng giữ chuỗi!"
+											})]
+										})
+									]
+								}, link.id);
 							})
 						})]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						className: "liquid-glass rounded-3xl p-6 space-y-4",
-						children: [
-							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "flex items-center gap-2",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Users, { className: "w-5 h-5 text-emerald-600 dark:text-emerald-400" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
-									className: "font-display text-lg font-extrabold text-slate-900 dark:text-white",
-									children: "Nhóm học cá nhân"
-								})]
-							}),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("form", {
-								onSubmit: (e) => {
-									e.preventDefault();
-									if (!friendName.trim()) return;
-									soundEngine.playCorrect();
-									onAddFriend(friendName.trim());
-									setFriendName("");
-								},
-								className: "flex gap-2",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
-									type: "text",
-									value: friendName,
-									onChange: (e) => setFriendName(e.target.value),
-									placeholder: "Thêm nhanh bạn vào danh sách...",
-									className: "flex-1 px-3.5 py-2.5 rounded-xl bg-white/75 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white"
-								}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-									type: "submit",
-									className: "px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center gap-1.5 cursor-pointer shrink-0",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(UserPlus, { className: "w-4 h-4" }), "Thêm"]
-								})]
-							}),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-								className: "space-y-2.5",
-								children: user.friends.map((friend) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "p-3 rounded-2xl bg-white/60 dark:bg-slate-800/60 flex items-center justify-between gap-3",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-										className: "flex items-center gap-3 min-w-0",
+						className: "space-y-3",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("form", {
+							onSubmit: (e) => {
+								e.preventDefault();
+								if (!friendName.trim()) return;
+								soundEngine.playCorrect();
+								onAddFriend(friendName.trim());
+								setFriendName("");
+							},
+							className: "flex gap-2",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+								type: "text",
+								value: friendName,
+								onChange: (e) => setFriendName(e.target.value),
+								placeholder: "Thêm nhanh bạn vào danh sách...",
+								className: "flex-1 px-3.5 py-2.5 rounded-xl bg-white/75 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white"
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+								type: "submit",
+								className: "px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center gap-1.5 cursor-pointer shrink-0",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(UserPlus, { className: "w-4 h-4" }), "Thêm"]
+							})]
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+							className: "grid grid-cols-1 md:grid-cols-2 gap-2.5",
+							children: user.friends.map((friend) => {
+								const estSharedDays = Math.max(0, Math.min(user.streak, friend.streak));
+								return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "p-3 rounded-2xl bg-white/60 dark:bg-slate-800/60 flex items-center justify-between gap-2.5",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+										type: "button",
+										onClick: () => openLocalFriendProfile(friend),
+										className: "flex items-center gap-3 min-w-0 text-left cursor-pointer group",
 										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-											className: "w-10 h-10 rounded-full flex items-center justify-center text-white font-display font-bold text-sm shrink-0",
+											className: "w-10 h-10 rounded-full flex items-center justify-center text-white font-display font-bold text-sm shrink-0 group-hover:scale-105 transition-transform",
 											style: { backgroundColor: friend.avatarColor },
 											children: friend.name.charAt(0).toUpperCase()
 										}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 											className: "min-w-0",
 											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-												className: "font-display font-bold text-sm text-slate-900 dark:text-white truncate",
+												className: "font-display font-bold text-sm text-slate-900 dark:text-white truncate group-hover:text-red-600 dark:group-hover:text-red-400",
 												children: friend.name
 											}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-												className: "text-xs text-slate-500 dark:text-slate-400 font-mono-num",
-												children: [
+												className: "text-xs text-slate-500 dark:text-slate-400 font-mono-num flex items-center gap-1.5",
+												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
 													friend.streak,
 													" ngày · ",
 													friend.xp,
 													" XP"
-												]
+												] }), estSharedDays > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+													className: "text-orange-600 dark:text-orange-400 font-bold",
+													children: [
+														"· Chuỗi chung ",
+														estSharedDays,
+														"d"
+													]
+												})]
 											})]
 										})]
-									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-										type: "button",
-										disabled: friend.nudgedToday,
-										onClick: () => {
-											soundEngine.playDroplet();
-											onNudgeFriend(friend.id);
-										},
-										className: `px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1 cursor-pointer shrink-0 ${friend.nudgedToday ? "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 cursor-default" : "bg-white/80 dark:bg-slate-700 hover:bg-red-600 hover:text-white text-slate-700 dark:text-slate-200"}`,
-										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Send, { className: "w-3 h-3" }), friend.nudgedToday ? "Đã nhắc" : "Nhắc học"]
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "flex items-center gap-1.5 shrink-0",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+											type: "button",
+											onClick: () => openLocalFriendProfile(friend),
+											title: "Xem hồ sơ & Linh vật",
+											"aria-label": "Xem hồ sơ & Linh vật",
+											className: "px-2.5 py-1.5 rounded-xl bg-sky-500/15 hover:bg-sky-500 hover:text-white text-sky-700 dark:text-sky-300 text-xs font-bold flex items-center gap-1 cursor-pointer transition-colors",
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Eye, { className: "w-3.5 h-3.5" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Hồ sơ" })]
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+											type: "button",
+											disabled: friend.nudgedToday,
+											onClick: () => {
+												soundEngine.playDroplet();
+												onNudgeFriend(friend.id);
+											},
+											className: `px-2.5 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1 cursor-pointer shrink-0 ${friend.nudgedToday ? "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 cursor-default" : "bg-white/80 dark:bg-slate-700 hover:bg-red-600 hover:text-white text-slate-700 dark:text-slate-200"}`,
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Send, { className: "w-3 h-3" }), friend.nudgedToday ? "Đã nhắc" : "Nhắc"]
+										})]
 									})]
-								}, friend.id))
+								}, friend.id);
 							})
-						]
-					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						className: "liquid-glass rounded-3xl p-6 space-y-4",
-						children: [
-							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "flex items-center gap-2",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Smartphone, { className: "w-5 h-5 text-emerald-500" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
-									className: "font-display text-lg font-extrabold text-slate-900 dark:text-white",
-									children: "Đồng bộ Điện thoại & Web"
-								})]
-							}),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-								className: "text-xs text-slate-600 dark:text-slate-300",
-								children: "Sao chép Mã đồng bộ CoperDE để chuyển toàn bộ chuỗi Streak, XP, bài đã học sang điện thoại hoặc trình duyệt khác tức thì."
-							}),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "flex flex-wrap gap-2",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-									type: "button",
-									onClick: handleCopySyncCode,
-									className: "px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center gap-1.5 cursor-pointer",
-									children: [copiedSync ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Check, { className: "w-4 h-4" }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Copy, { className: "w-4 h-4" }), copiedSync ? "Đã sao chép mã!" : "Sao chép Mã đồng bộ"]
-								}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-									type: "button",
-									onClick: handleDownloadJsonBackup,
-									className: "px-4 py-2.5 rounded-xl bg-white/75 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold flex items-center gap-1.5 cursor-pointer",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Download, { className: "w-4 h-4" }), "Tải JSON sao lưu"]
-								})]
-							}),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "flex gap-2",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
-									type: "text",
-									value: syncInput,
-									onChange: (e) => setSyncInput(e.target.value),
-									placeholder: "Dán Mã đồng bộ từ thiết bị khác...",
-									className: "flex-1 px-3.5 py-2.5 rounded-xl bg-white/75 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-xs font-mono text-slate-900 dark:text-white"
-								}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-									type: "button",
-									onClick: handleApplySyncCode,
-									className: "px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold flex items-center gap-1 cursor-pointer shrink-0",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Upload, { className: "w-3.5 h-3.5" }), "Khôi phục"]
-								})]
-							}),
-							syncMessage && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-								className: "text-xs font-bold text-emerald-600 dark:text-emerald-400",
-								children: syncMessage
-							})
-						]
-					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						className: "liquid-glass rounded-3xl p-6 space-y-4",
-						children: [
-							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "flex items-center gap-2",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Bell, { className: "w-5 h-5 text-red-500" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
-									className: "font-display text-lg font-extrabold text-slate-900 dark:text-white",
-									children: "Cài đặt & Nhắc nhở học"
-								})]
-							}),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "space-y-2",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-									className: "text-xs font-bold text-slate-600 dark:text-slate-300",
-									children: "Mục tiêu XP hằng ngày"
-								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-									className: "grid grid-cols-4 gap-2",
-									children: [
-										10,
-										20,
-										30,
-										50
-									].map((goal) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-										type: "button",
-										onClick: () => {
-											soundEngine.playPop();
-											onUpdateSettings({ dailyXpGoal: goal });
-										},
-										className: `py-2 rounded-xl font-mono-num text-xs font-extrabold cursor-pointer transition-all ${user.settings.dailyXpGoal === goal ? "bg-red-600 text-white shadow-sm" : "bg-white/60 dark:bg-slate-800/60 text-slate-700 dark:text-slate-300"}`,
-										children: [goal, " XP"]
-									}, goal))
-								})]
-							}),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "flex items-center justify-between gap-3 p-3 rounded-2xl bg-white/60 dark:bg-slate-800/60",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-									className: "text-sm font-bold text-slate-900 dark:text-white",
-									children: "Giờ nhắc nhở hằng ngày"
-								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-									className: "text-xs text-slate-500 dark:text-slate-400",
-									children: "Giữ chuỗi Streak không bị đứt"
-								})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "flex items-center gap-2",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
-										type: "time",
-										value: user.settings.reminderTime,
-										onChange: (e) => onUpdateSettings({ reminderTime: e.target.value }),
-										className: "px-2.5 py-1.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 font-mono-num text-xs font-bold text-slate-900 dark:text-white"
-									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-										type: "button",
-										onClick: handleTestReminder,
-										className: `px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer ${user.settings.reminderEnabled ? "bg-emerald-600 text-white" : "bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300"}`,
-										children: user.settings.reminderEnabled ? "Đang bật" : "Tắt"
-									})]
-								})]
-							}),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "grid grid-cols-2 gap-2.5",
-								children: [
-									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-										type: "button",
-										onClick: () => {
-											const next = !user.settings.soundEnabled;
-											onUpdateSettings({ soundEnabled: next });
-											if (next) soundEngine.playDroplet();
-										},
-										className: "p-3 rounded-2xl bg-white/60 dark:bg-slate-800/60 flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer",
-										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
-											className: "flex items-center gap-1.5",
-											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Volume2, { className: "w-4 h-4 text-red-500" }), "Âm thanh"]
-										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: user.settings.soundEnabled ? "Bật" : "Tắt" })]
-									}),
-									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-										type: "button",
-										onClick: () => {
-											soundEngine.playPop();
-											onUpdateSettings({ hapticsEnabled: !user.settings.hapticsEnabled });
-										},
-										className: "p-3 rounded-2xl bg-white/60 dark:bg-slate-800/60 flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer",
-										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
-											className: "flex items-center gap-1.5",
-											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Vibrate, { className: "w-4 h-4 text-emerald-500" }), "Rung vật lý"]
-										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: user.settings.hapticsEnabled ? "Bật" : "Tắt" })]
-									}),
-									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-										type: "button",
-										onClick: () => {
-											soundEngine.playPop();
-											onUpdateSettings({ darkMode: !user.settings.darkMode });
-										},
-										className: "p-3 rounded-2xl bg-white/60 dark:bg-slate-800/60 flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer",
-										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
-											className: "flex items-center gap-1.5",
-											children: [user.settings.darkMode ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Moon, { className: "w-4 h-4 text-amber-400" }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Sun, { className: "w-4 h-4 text-amber-500" }), "Giao diện"]
-										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: user.settings.darkMode ? "Đêm Noel" : "Tuyết Sáng" })]
-									}),
-									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-										type: "button",
-										onClick: () => {
-											soundEngine.playDroplet();
-											onUpdateSettings({ planMode: user.settings.planMode === "free" ? "plus" : "free" });
-										},
-										className: "p-3 rounded-2xl bg-white/60 dark:bg-slate-800/60 flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer",
-										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
-											className: "flex items-center gap-1.5",
-											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Sparkles, { className: "w-4 h-4 text-violet-500" }), "Gói học"]
-										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: user.settings.planMode === "plus" ? "Plus ∞" : "Free" })]
-									})
-								]
-							}),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-								type: "button",
-								onClick: () => {
-									soundEngine.playPop();
-									onResetProgress();
-								},
-								className: "w-full p-3 rounded-2xl bg-rose-500/10 hover:bg-rose-500/20 border border-rose-400/30 flex items-center justify-center gap-2 text-xs font-bold text-rose-600 dark:text-rose-300 cursor-pointer transition-colors",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(RotateCcw, { className: "w-4 h-4" }), "Đặt lại tiến độ về 0 (Học lại từ đầu)"]
-							})
-						]
+						})]
 					})
 				]
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "grid grid-cols-1 lg:grid-cols-2 gap-6",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "liquid-glass rounded-3xl p-6 space-y-4",
+					children: [
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "flex items-center gap-2",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Smartphone, { className: "w-5 h-5 text-emerald-500" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
+								className: "font-display text-lg font-extrabold text-slate-900 dark:text-white",
+								children: "Đồng bộ Điện thoại & Web"
+							})]
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+							className: "text-xs text-slate-600 dark:text-slate-300",
+							children: "Sao chép Mã đồng bộ CoperDE để chuyển toàn bộ chuỗi Streak, XP, bài đã học sang điện thoại hoặc trình duyệt khác tức thì."
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "flex flex-wrap gap-2",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+								type: "button",
+								onClick: handleCopySyncCode,
+								className: "px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center gap-1.5 cursor-pointer",
+								children: [copiedSync ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Check, { className: "w-4 h-4" }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Copy, { className: "w-4 h-4" }), copiedSync ? "Đã sao chép mã!" : "Sao chép Mã đồng bộ"]
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+								type: "button",
+								onClick: handleDownloadJsonBackup,
+								className: "px-4 py-2.5 rounded-xl bg-white/75 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold flex items-center gap-1.5 cursor-pointer",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Download, { className: "w-4 h-4" }), "Tải JSON sao lưu"]
+							})]
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "flex gap-2",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+								type: "text",
+								value: syncInput,
+								onChange: (e) => setSyncInput(e.target.value),
+								placeholder: "Dán Mã đồng bộ từ thiết bị khác...",
+								className: "flex-1 px-3.5 py-2.5 rounded-xl bg-white/75 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-xs font-mono text-slate-900 dark:text-white"
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+								type: "button",
+								onClick: handleApplySyncCode,
+								className: "px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold flex items-center gap-1 cursor-pointer shrink-0",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Upload, { className: "w-3.5 h-3.5" }), "Khôi phục"]
+							})]
+						}),
+						syncMessage && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+							className: "text-xs font-bold text-emerald-600 dark:text-emerald-400",
+							children: syncMessage
+						})
+					]
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "liquid-glass rounded-3xl p-6 space-y-4",
+					children: [
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "flex items-center gap-2",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Bell, { className: "w-5 h-5 text-red-500" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
+								className: "font-display text-lg font-extrabold text-slate-900 dark:text-white",
+								children: "Cài đặt & Nhắc nhở học"
+							})]
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "space-y-2",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+								className: "text-xs font-bold text-slate-600 dark:text-slate-300",
+								children: "Mục tiêu XP hằng ngày"
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+								className: "grid grid-cols-4 gap-2",
+								children: [
+									10,
+									20,
+									30,
+									50
+								].map((goal) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+									type: "button",
+									onClick: () => {
+										soundEngine.playPop();
+										onUpdateSettings({ dailyXpGoal: goal });
+									},
+									className: `py-2 rounded-xl font-mono-num text-xs font-extrabold cursor-pointer transition-all ${user.settings.dailyXpGoal === goal ? "bg-red-600 text-white shadow-sm" : "bg-white/60 dark:bg-slate-800/60 text-slate-700 dark:text-slate-300"}`,
+									children: [goal, " XP"]
+								}, goal))
+							})]
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "flex items-center justify-between gap-3 p-3 rounded-2xl bg-white/60 dark:bg-slate-800/60",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+								className: "text-sm font-bold text-slate-900 dark:text-white",
+								children: "Giờ nhắc nhở hằng ngày"
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+								className: "text-xs text-slate-500 dark:text-slate-400",
+								children: "Giữ chuỗi Streak không bị đứt"
+							})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "flex items-center gap-2",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+									type: "time",
+									value: user.settings.reminderTime,
+									onChange: (e) => onUpdateSettings({ reminderTime: e.target.value }),
+									className: "px-2.5 py-1.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 font-mono-num text-xs font-bold text-slate-900 dark:text-white"
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+									type: "button",
+									onClick: handleTestReminder,
+									className: `px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer ${user.settings.reminderEnabled ? "bg-emerald-600 text-white" : "bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300"}`,
+									children: user.settings.reminderEnabled ? "Đang bật" : "Tắt"
+								})]
+							})]
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "grid grid-cols-2 gap-2.5",
+							children: [
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+									type: "button",
+									onClick: () => {
+										const next = !user.settings.soundEnabled;
+										onUpdateSettings({ soundEnabled: next });
+										if (next) soundEngine.playDroplet();
+									},
+									className: "p-3 rounded-2xl bg-white/60 dark:bg-slate-800/60 flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+										className: "flex items-center gap-1.5",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Volume2, { className: "w-4 h-4 text-red-500" }), "Âm thanh"]
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: user.settings.soundEnabled ? "Bật" : "Tắt" })]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+									type: "button",
+									onClick: () => {
+										soundEngine.playPop();
+										onUpdateSettings({ hapticsEnabled: !user.settings.hapticsEnabled });
+									},
+									className: "p-3 rounded-2xl bg-white/60 dark:bg-slate-800/60 flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+										className: "flex items-center gap-1.5",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Vibrate, { className: "w-4 h-4 text-emerald-500" }), "Rung vật lý"]
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: user.settings.hapticsEnabled ? "Bật" : "Tắt" })]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+									type: "button",
+									onClick: () => {
+										soundEngine.playPop();
+										onUpdateSettings({ darkMode: !user.settings.darkMode });
+									},
+									className: "p-3 rounded-2xl bg-white/60 dark:bg-slate-800/60 flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+										className: "flex items-center gap-1.5",
+										children: [user.settings.darkMode ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Moon, { className: "w-4 h-4 text-amber-400" }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Sun, { className: "w-4 h-4 text-amber-500" }), "Giao diện"]
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: user.settings.darkMode ? "Đêm Noel" : "Tuyết Sáng" })]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+									type: "button",
+									onClick: () => {
+										soundEngine.playDroplet();
+										onUpdateSettings({ planMode: user.settings.planMode === "free" ? "plus" : "free" });
+									},
+									className: "p-3 rounded-2xl bg-white/60 dark:bg-slate-800/60 flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+										className: "flex items-center gap-1.5",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Sparkles, { className: "w-4 h-4 text-violet-500" }), "Gói học"]
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: user.settings.planMode === "plus" ? "Plus ∞" : "Free" })]
+								})
+							]
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+							type: "button",
+							onClick: () => {
+								soundEngine.playPop();
+								onResetProgress();
+							},
+							className: "w-full p-3 rounded-2xl bg-rose-500/10 hover:bg-rose-500/20 border border-rose-400/30 flex items-center justify-center gap-2 text-xs font-bold text-rose-600 dark:text-rose-300 cursor-pointer transition-colors",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(RotateCcw, { className: "w-4 h-4" }), "Đặt lại tiến độ về 0 (Học lại từ đầu)"]
+						})
+					]
+				})]
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 				className: "liquid-glass rounded-2xl px-4 py-3 flex flex-wrap items-center justify-between gap-3",
@@ -85470,6 +86276,156 @@ var ProfileView = ({ user, authUser, authBusy, friendLinks, onSignInGoogle, onSi
 					className: "px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-display font-bold text-xs flex items-center gap-1.5 cursor-pointer shrink-0 transition-colors",
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Download, { className: "w-3.5 h-3.5" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: exportingHtml ? "Đang đóng gói..." : "Tải index.html" })]
 				})]
+			}),
+			friendModal && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+				className: "fixed inset-0 z-50 bg-slate-950/55 backdrop-blur-sm flex items-center justify-center p-4",
+				onClick: () => setFriendModal(null),
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					onClick: (e) => e.stopPropagation(),
+					className: "max-w-lg w-full liquid-glass rounded-3xl overflow-hidden shadow-2xl border border-white/60 dark:border-white/15 max-h-[90vh] overflow-y-auto",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+						className: "relative px-6 pt-5 pb-12 bg-gradient-to-r from-red-700 via-emerald-800 to-teal-900 text-white",
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "flex items-center justify-between",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "flex items-center gap-1.5 text-xs font-extrabold text-amber-200",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Snowflake, { className: "w-3.5 h-3.5" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "HỒ SƠ BẠN BÈ COPERDE" })]
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+								type: "button",
+								onClick: () => setFriendModal(null),
+								"aria-label": "Đóng hồ sơ bạn bè",
+								className: "w-8 h-8 rounded-xl bg-slate-950/45 hover:bg-slate-950/70 text-white flex items-center justify-center cursor-pointer",
+								children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(X$1, { className: "w-4 h-4" })
+							})]
+						})
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "px-6 pb-6 -mt-9 space-y-5",
+						children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "flex items-end justify-between gap-3",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "flex items-end gap-3.5 min-w-0",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+										className: "w-16 h-16 rounded-2xl ring-4 ring-white dark:ring-slate-900 text-white font-display font-extrabold text-2xl flex items-center justify-center shadow-lg shrink-0",
+										style: { backgroundColor: friendModal.avatarColor },
+										children: friendModal.name.charAt(0).toUpperCase()
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "pb-0.5 min-w-0",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", {
+											className: "font-display text-xl font-extrabold text-slate-900 dark:text-white truncate",
+											children: friendModal.name
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: "text-xs font-semibold text-slate-500 dark:text-slate-400 truncate",
+											children: friendModal.handle
+										})]
+									})]
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+									className: "flex items-center gap-1.5 shrink-0 pb-1",
+									children: BADGES.map((badge) => {
+										const unlocked = (badge.metric === "xp" ? friendModal.xp : badge.metric === "streak" ? friendModal.streak : badge.metric === "perfect" ? friendModal.perfectLessonsCount : friendModal.unitJumpsCount) >= badge.target;
+										return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											title: badge.title,
+											className: `w-7 h-7 rounded-lg flex items-center justify-center ${unlocked ? `bg-gradient-to-br ${badge.color} text-white shadow-sm` : "bg-slate-200/80 dark:bg-slate-800 text-slate-400 opacity-45"}`,
+											children: getBadgeIcon(badge.id, "w-3.5 h-3.5")
+										}, badge.id);
+									})
+								})]
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "grid grid-cols-3 gap-2.5 text-center",
+								children: [
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "rounded-2xl bg-white/70 dark:bg-slate-800/70 p-2.5",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: "font-mono-num text-base font-extrabold text-orange-500",
+											children: friendModal.streak
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: "text-[11px] font-semibold text-slate-500 dark:text-slate-400",
+											children: "Chuỗi ngày"
+										})]
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "rounded-2xl bg-white/70 dark:bg-slate-800/70 p-2.5",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: "font-mono-num text-base font-extrabold text-amber-500",
+											children: friendModal.xp
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: "text-[11px] font-semibold text-slate-500 dark:text-slate-400",
+											children: "Tổng XP"
+										})]
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "rounded-2xl bg-white/70 dark:bg-slate-800/70 p-2.5",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: "font-mono-num text-base font-extrabold text-red-600 dark:text-red-400",
+											children: friendModal.duoStatus === "active" ? `${friendModal.sharedDays || 1}d` : `${friendModal.completedLessonsCount} bài`
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: "text-[11px] font-semibold text-slate-500 dark:text-slate-400",
+											children: friendModal.duoStatus === "active" ? "Chuỗi chung" : "Bài đã học"
+										})]
+									})
+								]
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "rounded-3xl bg-gradient-to-b from-sky-500/12 via-emerald-500/8 to-red-500/12 border border-white/70 dark:border-white/10 p-5 text-center space-y-3",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "flex items-center justify-between text-xs font-extrabold",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+										className: "text-emerald-700 dark:text-emerald-300 flex items-center gap-1.5",
+										children: [
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Sparkles, { className: "w-3.5 h-3.5" }),
+											"LINH VẬT CỦA ",
+											friendModal.name.toUpperCase()
+										]
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+										className: "font-mono-num text-slate-600 dark:text-slate-300",
+										children: [
+											"Cấp ",
+											friendModal.petStage,
+											"/5"
+										]
+									})]
+								}), friendModal.loadingCloud ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+									className: "py-10 text-xs font-bold text-slate-500 dark:text-slate-400",
+									children: "Đang tải linh vật từ Firebase..."
+								}) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "flex flex-col items-center",
+									children: [
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)(RealisticMascot, {
+											species: friendModal.petSpecies,
+											stage: friendModal.petStage,
+											equipped: friendModal.petEquipped,
+											size: 172,
+											interactive: true
+										}),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: "mt-1 font-display text-base font-extrabold text-slate-900 dark:text-white",
+											children: friendModal.petName
+										}),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+											className: "text-xs text-slate-500 dark:text-slate-400",
+											children: [PET_SPECIES_INFO[friendModal.petSpecies].name, " · Nhấn vào linh vật để tương tác"]
+										}),
+										Object.values(friendModal.petEquipped).filter(Boolean).length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+											className: "mt-2.5 text-[11px] text-slate-600 dark:text-slate-300",
+											children: [
+												"Phụ kiện đang lắp:",
+												" ",
+												/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", {
+													className: "text-slate-900 dark:text-white",
+													children: Object.values(friendModal.petEquipped).map((partId) => PET_PARTS_CATALOG.find((p) => p.id === partId)?.name).filter(Boolean).join(" · ")
+												})
+											]
+										}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: "mt-2 text-[11px] text-slate-500 dark:text-slate-400",
+											children: "Chưa lắp phụ kiện bổ sung"
+										})
+									]
+								})]
+							})
+						]
+					})]
+				})
 			})
 		]
 	});
@@ -86671,6 +87627,7 @@ function App() {
 	const [mysteryBoxModal, setMysteryBoxModal] = (0, import_react$1.useState)(null);
 	const [authUser, setAuthUser] = (0, import_react$1.useState)(null);
 	const [authBusy, setAuthBusy] = (0, import_react$1.useState)(false);
+	const [authError, setAuthError] = (0, import_react$1.useState)(null);
 	const [friendLinks, setFriendLinks] = (0, import_react$1.useState)([]);
 	const nowMs = Date.now();
 	const isPlusPlan = user.settings.planMode === "plus";
@@ -86698,11 +87655,27 @@ function App() {
 	]);
 	(0, import_react$1.useEffect)(() => {
 		testFirestoreConnection();
+		consumeGoogleRedirectResult().then((redirectUser) => {
+			if (redirectUser) {
+				setAuthError(null);
+				soundEngine.playFanfare();
+				if (redirectUser.displayName) setUser((prev) => prev.userName === "Học viên CoperDE" ? {
+					...prev,
+					userName: redirectUser.displayName.slice(0, 24)
+				} : prev);
+				showToast("Đã kết nối tài khoản Google với Firebase!");
+			}
+		}).catch((err) => {
+			const info = err instanceof GoogleAuthSignInError ? err.info : buildAuthTroubleshootingInfo(err);
+			setAuthError(info);
+			showToast(info.message);
+		});
 		const unsubAuth = subscribeAuth((nextUser) => {
 			setAuthUser(nextUser);
+			if (nextUser) setAuthError(null);
 		});
 		return () => unsubAuth();
-	}, []);
+	}, [showToast]);
 	(0, import_react$1.useEffect)(() => {
 		if (!authUser) {
 			setFriendLinks([]);
@@ -86711,6 +87684,7 @@ function App() {
 		const unsubLinks = subscribeMyFriendLinks(authUser.uid, (links) => setFriendLinks(links), () => {});
 		return () => unsubLinks();
 	}, [authUser]);
+	const serializedPetEquipped = JSON.stringify(user.pet.equipped || {});
 	(0, import_react$1.useEffect)(() => {
 		if (!authUser) return;
 		const timer = setTimeout(() => {
@@ -86724,7 +87698,13 @@ function App() {
 		user.gems,
 		user.streak,
 		user.lastActiveDate,
-		user.pet.species
+		user.pet.species,
+		user.pet.name,
+		serializedPetEquipped,
+		user.wordsLearnedCount,
+		user.completedLessonsCount,
+		user.perfectLessonsCount,
+		user.unitJumpsCount
 	]);
 	(0, import_react$1.useEffect)(() => {
 		if (adCountdown === null) return;
@@ -87168,20 +88148,31 @@ function App() {
 					user,
 					authUser,
 					authBusy,
+					authError,
+					onDismissAuthError: () => setAuthError(null),
 					friendLinks,
 					onSignInGoogle: async () => {
 						setAuthBusy(true);
+						setAuthError(null);
 						try {
-							const signedUser = await signInWithGooglePopup();
-							soundEngine.playFanfare();
-							if (signedUser.displayName && user.userName === "Học viên CoperDE") setUser((prev) => ({
-								...prev,
-								userName: signedUser.displayName.slice(0, 24)
-							}));
-							showToast("Đã kết nối tài khoản Google với Firebase!");
-						} catch {
+							const { user: signedUser, redirected } = await signInWithGooglePopup();
+							if (redirected) {
+								showToast("Đang chuyển hướng sang Google để đăng nhập...");
+								return;
+							}
+							if (signedUser) {
+								soundEngine.playFanfare();
+								if (signedUser.displayName && user.userName === "Học viên CoperDE") setUser((prev) => ({
+									...prev,
+									userName: signedUser.displayName.slice(0, 24)
+								}));
+								showToast("Đã kết nối tài khoản Google với Firebase!");
+							}
+						} catch (err) {
 							soundEngine.playWrong();
-							showToast("Không thể đăng nhập Google lúc này.");
+							const info = err instanceof GoogleAuthSignInError ? err.info : buildAuthTroubleshootingInfo(err);
+							setAuthError(info);
+							showToast(info.message);
 						} finally {
 							setAuthBusy(false);
 						}
@@ -87190,6 +88181,7 @@ function App() {
 						setAuthBusy(true);
 						try {
 							await signOutFirebase();
+							setAuthError(null);
 							soundEngine.playPop();
 							showToast("Đã đăng xuất Firebase.");
 						} finally {
